@@ -1,0 +1,2 @@
+# Sorgenti — Claudio Terzi, Dimensione ∞
+Template HTML, testi nuovi multilingui, interfaccia e strumenti di generazione e test. I programmi di build e test sono snapshot dell’ambiente di produzione: i percorsi assoluti vanno adattati alla cartella di lavoro prima di eseguirli. La distribuzione già compilata non richiede build, Node, Python o dipendenze esterne per la lettura. Python e Playwright sono facoltativi per la riproduzione dei test. I dati precedenti sono nella biblioteca v2.1 e i nuovi dati integrati in ../dati.

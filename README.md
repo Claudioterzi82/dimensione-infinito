@@ -31,3 +31,7 @@ Stato: fondazione pubblica v0.1.0; prototipo statico. Non rivendichiamo coscienz
 ## Biblioteca dell'Umanita - v2.1.0
 
 [Five-language library](docs/biblioteca/index.html) | [Complete offline ZIP](docs/downloads/Dimensione_Infinito_Biblioteca_5_Lingue_v2.1.0.zip). Italian original preserved; English, French, Spanish and Russian are educational adaptations with 30 chapters, 150 activities and 7 worksheets each, not full translations.
+
+## Universita dell'Essere 3.0.0
+
+[Open the University of Being](docs/universita/index.html) | [Complete offline archive](docs/downloads/Dimensione_Infinito_Universita_dell_Essere_v3.0.0.zip). Seven territories, 35 chapters, 175 activities per language, five languages, six scripted narrative perspectives and local journal. The original workbook and prior public library are preserved. Independent language and pedagogical review pending; no accredited degree or therapeutic claim.

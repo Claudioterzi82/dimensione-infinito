@@ -1,10 +1,10 @@
 {
   "schema": "dimensione-infinito/public-release/1",
-  "version": "2.1.0",
+  "version": "3.0.0",
   "author": "Claudio Terzi",
   "date": "2026-12-08",
-  "scope": "public educational material; prior release preserved in history and original archive",
-  "previous_commit": "3fd055e29e4424897c68830c5be476a9d50e8c74",
+  "scope": "public education only; earlier library preserved",
+  "previous_commit": "f62b785a014d236ee0f6ad65f8a5c13723ac551c",
   "files": [
     {
       "path": ".gitignore",
@@ -48,8 +48,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "172cc45903c2f3ca57ff3742857b17baceb54eef9a4a9c2085d4c1120c30ebbc",
-      "bytes": 2437
+      "sha256": "e9ff5243739cafa5ec284dd54b343f555141dc7c3828be24f53a7a173b2f4fd4",
+      "bytes": 2920
     },
     {
       "path": "ROADMAP.md",
@@ -282,9 +282,129 @@
       "bytes": 3007764
     },
     {
+      "path": "docs/downloads/Dimensione_Infinito_Universita_dell_Essere_v3.0.0.zip",
+      "sha256": "158bb706abdb8e9d747a62831ed40fa38ed8162d2c9136b225f065ac4c30d22b",
+      "bytes": 6641739
+    },
+    {
       "path": "docs/index.html",
-      "sha256": "7514a0cee0140004a8a209a550eae8f8d5694a544fab81b98d804c0f6f77fdd0",
-      "bytes": 18463
+      "sha256": "17ec01aa32578928c2abfdc6493bcb4676aad54e0560c575f28c1e86e2f6655c",
+      "bytes": 19228
+    },
+    {
+      "path": "docs/universita/CONTINUITA.md",
+      "sha256": "ed08ec71a5f9e22cd797b9d38e93630e81d2d848426b46af115ad883ad2a83a7",
+      "bytes": 2837
+    },
+    {
+      "path": "docs/universita/MANIFEST.json",
+      "sha256": "263396efd5870976fa8e309bc547d745fc27789150b2f594c629557381761653",
+      "bytes": 3551
+    },
+    {
+      "path": "docs/universita/dati/en.json",
+      "sha256": "a97cae26215685bba4ec4bae024e933db496dc864720f687a7c9f3a180897360",
+      "bytes": 67233
+    },
+    {
+      "path": "docs/universita/dati/es.json",
+      "sha256": "77f72f47aaf9b182060e3c256d2671ea5d1e94aa171c2b9d8c25e8cc5db8dfff",
+      "bytes": 68322
+    },
+    {
+      "path": "docs/universita/dati/fr.json",
+      "sha256": "c0f84f4988cd11a3925e880cd30306644da9bda17757a11ef134d23fcc7f809c",
+      "bytes": 69781
+    },
+    {
+      "path": "docs/universita/dati/it.json",
+      "sha256": "951b4ff814a23da8a8b99c5938544f27c0887dedd8fccfdf339a1de5a593d96d",
+      "bytes": 133975
+    },
+    {
+      "path": "docs/universita/dati/ru.json",
+      "sha256": "47f8d3c00670f10820194c6b72711703c67051cdd147332df4870c2de4cb3f15",
+      "bytes": 94677
+    },
+    {
+      "path": "docs/universita/index.html",
+      "sha256": "8863c4f5d0a53a5994901e6ac96b2b8a546a67c3a1a15d5819124cb5424cbd9c",
+      "bytes": 361695
+    },
+    {
+      "path": "docs/universita/moduli/en.pdf",
+      "sha256": "9ae9accbb66d1f581d044b0b2c5d2ae55f5f33211b33e96f8f92628011310733",
+      "bytes": 53288
+    },
+    {
+      "path": "docs/universita/moduli/es.pdf",
+      "sha256": "d9a5e35a9af7cc53b279f7d94a64fff8d00b2539c5f55d3d56c1cabde5d499a7",
+      "bytes": 54259
+    },
+    {
+      "path": "docs/universita/moduli/fr.pdf",
+      "sha256": "90f4eeb7ce006358ad2eac18ddd436af14b8ddd061fde32693c903b0064daaa7",
+      "bytes": 55089
+    },
+    {
+      "path": "docs/universita/moduli/it.pdf",
+      "sha256": "0e691d2f29357e779f1d6c37715a08c83a1f9e307be5d947b564773e38153b73",
+      "bytes": 54124
+    },
+    {
+      "path": "docs/universita/moduli/ru.pdf",
+      "sha256": "651a812303b2c1b70c2fc7c9bbb9be30398b3d454e3fd4007d4b18173bc579cb",
+      "bytes": 62507
+    },
+    {
+      "path": "docs/universita/originali/Convergenza_Infinito_Public_v1.1.0.zip",
+      "sha256": "4c990cf5acba8c72e412640929ae382037c75e33823621eec86df2f9d25d92d0",
+      "bytes": 17472
+    },
+    {
+      "path": "docs/universita/originali/Dimensione_Infinito_KIT_PUBBLICO_AUTONOMO_1.0.0.zip",
+      "sha256": "2691617c95b018e85017e02e0518b566300f073e8706b9d97f603d8ab8f02ecc",
+      "bytes": 71279
+    },
+    {
+      "path": "docs/universita/originali/Dimensione_Umanita_2.0.0_originale.html",
+      "sha256": "0b396a00adbcf448370b5e9c87f8327a65cd17cacc882f8861ff0352bca7c7b7",
+      "bytes": 236126
+    },
+    {
+      "path": "docs/universita/sorgenti/LEGGIMI.md",
+      "sha256": "0d524eeadce2a424da77a4a462cca63ac547538a4bc6dae65c9799eeac5c033c",
+      "bytes": 535
+    },
+    {
+      "path": "docs/universita/sorgenti/app.html",
+      "sha256": "0ccd291e167dc69f4cf4f7d157e7a906550704effd629ce70ac8cf12838349b2",
+      "bytes": 28581
+    },
+    {
+      "path": "docs/universita/sorgenti/build.py",
+      "sha256": "c121327d70c4e59e366de25a425fe963620ef713633d93861afeb3c29a70cde3",
+      "bytes": 12679
+    },
+    {
+      "path": "docs/universita/sorgenti/consciousness.tsv",
+      "sha256": "3f84cb8bf487678f15e96b86633b2bc85338c7205bff481ddba97cc2d320d6f2",
+      "bytes": 28093
+    },
+    {
+      "path": "docs/universita/sorgenti/test_browser.py",
+      "sha256": "c66fd6823bc58ad00d1ac7c26d5701c6d2c3ef8b6c78eb5a3d2ae85a87fceb2d",
+      "bytes": 6975
+    },
+    {
+      "path": "docs/universita/sorgenti/ui.json",
+      "sha256": "64901c5989db08bb621897d94fe4bbfdab990c9267fc693dc26ad42511278c47",
+      "bytes": 18615
+    },
+    {
+      "path": "docs/universita/sorgenti/voices.tsv",
+      "sha256": "b4989c76a1c5ec986995b6bc5dc9c6e1749bb7b1b5bf7d7e1a4557d44e708b0b",
+      "bytes": 6856
     }
   ]
 }
