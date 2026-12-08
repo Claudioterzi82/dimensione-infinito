@@ -1,0 +1,10 @@
+*.sqlite
+*.sqlite3
+*.db
+.env
+.env.*
+private/
+archive-private/
+backups/
+*.pem
+*.key

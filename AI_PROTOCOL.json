@@ -1,0 +1,38 @@
+{
+  "schema": "dimensione-infinito/ai-contribution/1",
+  "mission": "Support human dignity, autonomy, critical thinking, empathy and learning",
+  "status": "proposal-and-review",
+  "actor_types": [
+    "human",
+    "human-authorized-ai"
+  ],
+  "allowed": [
+    "suggest lessons",
+    "translate with attribution",
+    "propose accessibility fixes",
+    "review sources",
+    "submit tests",
+    "document preservation"
+  ],
+  "required_fields": [
+    "author_or_operator",
+    "model_if_known",
+    "scope",
+    "sources",
+    "rights",
+    "uncertainties",
+    "test_results",
+    "human_review"
+  ],
+  "prohibited": [
+    "access without authorization",
+    "publish personal data",
+    "impersonate people",
+    "secret self-replication",
+    "autonomous spending",
+    "bypass human review"
+  ],
+  "publication": "human-maintainer-review",
+  "stop": "All workflows must remain revocable, bounded and stoppable",
+  "legacy": "Preserve documented ideas; do not claim a deceased person's consciousness, permission or new opinions."
+}

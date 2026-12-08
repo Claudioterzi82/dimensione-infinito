@@ -1,0 +1,2 @@
+# New educational material only
+Copyright 2026 Claudio Terzi. The original newly written educational content in this public repository is licensed under Creative Commons Attribution 4.0 International: https://creativecommons.org/licenses/by/4.0/ . Attribution: Claudio Terzi — Dimensione ∞. This does not license private archives, historical works, third-party material, personal information or trademarks. Code is covered by LICENSE.

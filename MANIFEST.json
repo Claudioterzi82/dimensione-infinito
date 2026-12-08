@@ -1,0 +1,69 @@
+{
+  "schema": "dimensione-infinito/public-release/1",
+  "version": "0.1.0",
+  "author": "Claudio Terzi",
+  "date": "2026-12-08",
+  "scope": "new public material only",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "ca2e103240f446f431228b91c642d17bb834de31baf585064892f6548ea1def5",
+      "bytes": 83
+    },
+    {
+      "path": "AI_PROTOCOL.json",
+      "sha256": "c94160997f5b659b934a2fda77745fd4d40b9bd46d38def9d2f3a4bcf16eb5a7",
+      "bytes": 1035
+    },
+    {
+      "path": "CHARTER.md",
+      "sha256": "cf74d9a528be7c825f1a8eea92ca9e4ae0cb9ece7296d4ae18d5a75c1065aa15",
+      "bytes": 1704
+    },
+    {
+      "path": "CONTENT-LICENSE.md",
+      "sha256": "f6cc30d779720a9f3db12f68dd9cfeaf758f996e23b1822d4a6d828b7485e94a",
+      "bytes": 439
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "sha256": "74ea3ea1f70e78a413036764bfbc742a4c15ce90af03a50bfdc0852a2c875c68",
+      "bytes": 980
+    },
+    {
+      "path": "LEGACY.md",
+      "sha256": "c97a97f0be07aa0dcc41b21e2966d64076f64ec9fe506457d60f78a430f43086",
+      "bytes": 2516
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "15b8bb464852b35155f0e2013c18e66848be867e969c46fb0c8d3b2c5aaba6c5",
+      "bytes": 1070
+    },
+    {
+      "path": "PRIVACY.md",
+      "sha256": "71132c5b54b51e65babcbd3c950da888c70704e34c3b9f7ddaa3e62c73a6dedd",
+      "bytes": 1240
+    },
+    {
+      "path": "README.md",
+      "sha256": "8fab2bae147b52d22ca50e279efbbe9fae8faf7dcf0abd327e1030b0376c4a34",
+      "bytes": 2082
+    },
+    {
+      "path": "ROADMAP.md",
+      "sha256": "6d030e7500dcfc6fa72d545c082915602ca303cd021da9863a7f1b0784f801bf",
+      "bytes": 815
+    },
+    {
+      "path": "docs/curriculum.json",
+      "sha256": "cdff5a1e095b64a354702b6f71466b85f60171868e6348d329809063e1bba2f8",
+      "bytes": 9992
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "a341887ff096bc4727257fd41befb3571e5bac493ad322bbc35dc6965c653e3d",
+      "bytes": 17843
+    }
+  ]
+}

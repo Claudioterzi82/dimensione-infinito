@@ -1,0 +1,215 @@
+{
+  "schema": "dimensione-infinito/curriculum/1",
+  "languages": [
+    "it",
+    "en"
+  ],
+  "levels": [
+    {
+      "id": "01",
+      "it": "Scoprire",
+      "en": "Discover",
+      "itDesc": "Una domanda semplice, adatta anche ai più giovani con un adulto di fiducia.",
+      "enDesc": "One simple question, suitable for younger learners with a trusted adult."
+    },
+    {
+      "id": "02",
+      "it": "Comprendere",
+      "en": "Understand",
+      "itDesc": "Impara il concetto e cerca esempi e controesempi.",
+      "enDesc": "Learn the concept and find examples and counterexamples."
+    },
+    {
+      "id": "03",
+      "it": "Praticare",
+      "en": "Practice",
+      "itDesc": "Scegli un piccolo gesto verificabile nella vita quotidiana.",
+      "enDesc": "Choose one small, observable action in everyday life."
+    },
+    {
+      "id": "04",
+      "it": "Approfondire",
+      "en": "Explore deeply",
+      "itDesc": "Confronta prospettive e prove; riconosci tensioni e limiti.",
+      "enDesc": "Compare perspectives and evidence; acknowledge tensions and limits."
+    },
+    {
+      "id": "05",
+      "it": "Contribuire",
+      "en": "Contribute",
+      "itDesc": "Crea una risorsa utile, sottoposta a revisione e rispettosa degli altri.",
+      "enDesc": "Create a useful resource for review that respects others."
+    }
+  ],
+  "topics": [
+    {
+      "id": "dignita",
+      "it": "Dignità",
+      "en": "Dignity",
+      "principleIT": "Il rispetto non è un premio per chi ci assomiglia.",
+      "principleEN": "Respect is not a reward for people who resemble us.",
+      "questionsIT": [
+        "Quando ti sei sentito ascoltato?",
+        "Qual è la differenza tra giudicare un gesto e giudicare una persona?",
+        "Scegli un'interazione in cui puoi ascoltare senza interrompere.",
+        "Quando due diritti entrano in tensione, quali conseguenze e alternative consideri?",
+        "Progetta un esercizio accessibile sul rispetto e chiedi un parere a una persona consenziente."
+      ],
+      "questionsEN": [
+        "When did you feel heard?",
+        "What is the difference between judging an action and judging a person?",
+        "Choose one interaction where you can listen without interrupting.",
+        "When two rights conflict, which consequences and alternatives matter?",
+        "Design an accessible exercise on respect and ask a consenting person for feedback."
+      ]
+    },
+    {
+      "id": "pensiero",
+      "it": "Pensiero critico",
+      "en": "Critical thinking",
+      "principleIT": "Una convinzione può cambiare senza che la persona perda valore.",
+      "principleEN": "A belief can change without diminishing the person.",
+      "questionsIT": [
+        "Che cosa sai e che cosa stai immaginando?",
+        "Distingui una prova da un'opinione in una notizia.",
+        "Verifica una notizia con due fonti indipendenti.",
+        "Quale evidenza potrebbe cambiare la tua convinzione? Cerca anche una spiegazione alternativa.",
+        "Prepara una scheda con fonti, incertezze e una correzione possibile."
+      ],
+      "questionsEN": [
+        "What do you know, and what are you imagining?",
+        "Distinguish evidence from opinion in a news story.",
+        "Check a news claim against two independent sources.",
+        "What evidence could change your belief? Look for an alternative explanation.",
+        "Prepare a brief with sources, uncertainties and a possible correction."
+      ]
+    },
+    {
+      "id": "empatia",
+      "it": "Empatia e relazione",
+      "en": "Empathy and relationships",
+      "principleIT": "Comprendere non significa approvare tutto né rinunciare ai propri confini.",
+      "principleEN": "Understanding does not mean approving everything or abandoning boundaries.",
+      "questionsIT": [
+        "Come puoi capire come si sente un'altra persona senza indovinarlo?",
+        "Distingui ciò che senti tu da ciò che l'altro dice di sentire.",
+        "Chiedi a qualcuno, se vuole, come puoi ascoltarlo meglio.",
+        "Come conciliare cura, consenso e confini quando i bisogni divergono?",
+        "Scrivi una guida al dialogo che lasci a ciascuno la possibilità di dire no."
+      ],
+      "questionsEN": [
+        "How can you learn how someone feels without guessing?",
+        "Distinguish your feelings from what the other person says they feel.",
+        "Ask someone, if they wish, how you can listen better.",
+        "How can care, consent and boundaries coexist when needs diverge?",
+        "Write a dialogue guide that leaves everyone free to say no."
+      ]
+    },
+    {
+      "id": "responsabilita",
+      "it": "Responsabilità e scelte",
+      "en": "Responsibility and choices",
+      "principleIT": "Una scelta si valuta anche attraverso le conseguenze per gli altri.",
+      "principleEN": "A choice can also be evaluated through its effects on others.",
+      "questionsIT": [
+        "Chi potrebbe essere toccato da una tua scelta?",
+        "Distingui intenzione, azione e conseguenza.",
+        "Ripara un piccolo errore, se è possibile e appropriato.",
+        "Confronta una regola, un'eccezione e i loro effetti su chi ha meno potere.",
+        "Proponi una decisione documentata con alternative e possibilità di revisione."
+      ],
+      "questionsEN": [
+        "Who might be affected by your choice?",
+        "Distinguish intention, action and consequence.",
+        "Repair a small mistake when possible and appropriate.",
+        "Compare a rule, an exception and their effects on people with less power.",
+        "Propose a documented decision with alternatives and review."
+      ]
+    },
+    {
+      "id": "liberta",
+      "it": "Libertà e pluralità",
+      "en": "Freedom and pluralism",
+      "principleIT": "La libertà comprende il diritto di dissentire e di non partecipare.",
+      "principleEN": "Freedom includes the right to disagree and not participate.",
+      "questionsIT": [
+        "Quale scelta vorresti poter fare da solo?",
+        "Come cambia una scelta se è fatta sotto pressione?",
+        "Esprimi un dissenso rispettoso senza cercare di vincere.",
+        "Quando il dissenso diventa danno? Confronta criteri e casi limite.",
+        "Progetta una discussione in cui il rifiuto e le opinioni minoritarie siano rispettati."
+      ],
+      "questionsEN": [
+        "What choice would you like to make yourself?",
+        "How does a choice change under pressure?",
+        "Express respectful disagreement without trying to win.",
+        "When does disagreement become harm? Compare criteria and edge cases.",
+        "Design a discussion that respects refusal and minority views."
+      ]
+    },
+    {
+      "id": "digitale",
+      "it": "Tecnologia e IA",
+      "en": "Technology and AI",
+      "principleIT": "Uno strumento potente non è una fonte infallibile né un'autorità sulla tua vita.",
+      "principleEN": "A powerful tool is neither infallible nor an authority over your life.",
+      "questionsIT": [
+        "Che cosa può sbagliare un computer?",
+        "Distingui una risposta plausibile da una risposta verificata.",
+        "Controlla un fatto suggerito da un'IA senza caricare dati personali.",
+        "Valuta un sistema per errori, controllo umano, accessibilità e privacy.",
+        "Proponi un miglioramento IA verificabile con test e revisione umana."
+      ],
+      "questionsEN": [
+        "What can a computer get wrong?",
+        "Distinguish a plausible response from a verified response.",
+        "Check one AI claim without uploading personal data.",
+        "Evaluate a system for errors, human control, accessibility and privacy.",
+        "Propose a verifiable AI improvement with tests and human review."
+      ]
+    },
+    {
+      "id": "natura",
+      "it": "Natura e futuro",
+      "en": "Nature and the future",
+      "principleIT": "Le scelte di oggi possono avere effetti su chi verrà dopo di noi.",
+      "principleEN": "Today's choices can affect those who come after us.",
+      "questionsIT": [
+        "Che cosa della natura vorresti proteggere?",
+        "Confronta ciò che usi, ciò che sprechi e ciò che puoi riutilizzare.",
+        "Scegli un piccolo gesto sostenibile adatto alla tua situazione.",
+        "Confronta costi ambientali, sociali e alternative di una decisione.",
+        "Progetta un esperimento locale misurabile senza imporlo agli altri."
+      ],
+      "questionsEN": [
+        "What part of nature would you like to protect?",
+        "Compare what you use, waste and can reuse.",
+        "Choose one small sustainable action suited to your situation.",
+        "Compare environmental and social costs and alternatives for a decision.",
+        "Design a measurable local experiment without imposing it on others."
+      ]
+    },
+    {
+      "id": "creazione",
+      "it": "Apprendimento ed eredità",
+      "en": "Learning and legacy",
+      "principleIT": "Una creazione può diventare utile ad altri senza appartenere a tutti indiscriminatamente.",
+      "principleEN": "A creation can benefit others without making every work or memory public.",
+      "questionsIT": [
+        "Che cosa ti piacerebbe insegnare a qualcuno?",
+        "Quale idea vorresti conservare e perché?",
+        "Documenta un piccolo insegnamento con la tua voce e una data.",
+        "Come distingui un originale, una derivazione e una nuova interpretazione?",
+        "Crea una risorsa con licenza, fonti, versione e istruzioni di ripristino."
+      ],
+      "questionsEN": [
+        "What would you like to teach someone?",
+        "Which idea would you like to preserve, and why?",
+        "Document one small lesson in your own words and date it.",
+        "How do you distinguish an original, a derivative and a new interpretation?",
+        "Create a resource with a license, sources, version and recovery instructions."
+      ]
+    }
+  ],
+  "notes": "Original reflection exercises. No moral scores, diagnosis or claims of educational efficacy. Voluntary use."
+}
