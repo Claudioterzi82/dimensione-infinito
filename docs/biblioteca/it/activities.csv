@@ -1,0 +1,151 @@
+chapter_id,activity_id,level,title,prompt
+UM-01,UM-01-01,01,Dignità: valere prima di riuscire,Pensa a una situazione in cui ti sei sentito rispettato. Quale gesto concreto ha fatto la differenza?
+UM-01,UM-01-02,02,Dignità: valere prima di riuscire,Riscrivi «sei incapace» come descrizione osservabile di un comportamento e richiesta precisa.
+UM-01,UM-01-03,03,Dignità: valere prima di riuscire,"In una conversazione, lascia finire chi parla e verifica di aver compreso prima di rispondere."
+UM-01,UM-01-04,04,Dignità: valere prima di riuscire,Confronta merito e pari dignità in un caso di accesso a un servizio essenziale.
+UM-01,UM-01-05,05,Dignità: valere prima di riuscire,"Prepara una scheda contro l’umiliazione per un gruppo, scuola o luogo di lavoro. Chiedi una revisione volontaria."
+UM-02,UM-02-01,01,Il corpo e le condizioni per vivere,Elenca tre cose che aiutano il corpo nella vita quotidiana.
+UM-02,UM-02-02,02,Il corpo e le condizioni per vivere,"Separa in una giornata immaginaria bisogni essenziali, preferenze e obblighi esterni."
+UM-02,UM-02-03,03,Il corpo e le condizioni per vivere,"Scegli un adattamento semplice e sicuro: una pausa, maggiore comodità o un aiuto accessibile."
+UM-02,UM-02-04,04,Il corpo e le condizioni per vivere,Analizza perché una stessa routine può essere possibile per una persona e difficile per un’altra.
+UM-02,UM-02-05,05,Il corpo e le condizioni per vivere,Crea una guida di accessibilità per una breve attività formativa.
+UM-03,UM-03-01,01,Emozioni: ascoltare senza obbedire a tutto,Nomina un’emozione che riconosci facilmente e un possibile bisogno associato.
+UM-03,UM-03-02,02,Emozioni: ascoltare senza obbedire a tutto,"Scrivi tre colonne: fatto osservato, interpretazione, emozione. Usa un esempio neutro."
+UM-03,UM-03-03,03,Emozioni: ascoltare senza obbedire a tutto,"Prima di inviare un messaggio non urgente in un momento di tensione, prova a rileggere il testo e togli le accuse non verificate."
+UM-03,UM-03-04,04,Emozioni: ascoltare senza obbedire a tutto,"Esamina come cultura, stanchezza e informazioni mancanti cambiano l’interpretazione della stessa scena."
+UM-03,UM-03-05,05,Emozioni: ascoltare senza obbedire a tutto,"Crea un esercizio facoltativo di alfabetizzazione emotiva, non diagnostico."
+UM-04,UM-04-01,01,"Paura, incertezza e cambiamento",Ricorda un cambiamento piccolo e sicuro. Che cosa lo rendeva difficile?
+UM-04,UM-04-02,02,"Paura, incertezza e cambiamento","Disegna tre cerchi: posso influire, dipende anche dagli altri, non so ancora. Colloca un problema non urgente."
+UM-04,UM-04-03,03,"Paura, incertezza e cambiamento",Sperimenta una piccola scelta reversibile e concorda una condizione per interromperla.
+UM-04,UM-04-04,04,"Paura, incertezza e cambiamento",Confronta il costo di non agire con quello di un’azione prudente.
+UM-04,UM-04-05,05,"Paura, incertezza e cambiamento",Prepara una scheda di decisione per cambiamenti quotidiani con spazio per chiedere aiuto.
+UM-05,UM-05-01,01,"Senso, valori e identità personale","Scegli tre qualità che vorresti esprimere con i tuoi gesti, non con i tuoi beni."
+UM-05,UM-05-02,02,"Senso, valori e identità personale","Distingui un valore, un obiettivo e un’abitudine."
+UM-05,UM-05-03,03,"Senso, valori e identità personale","Dedica un breve spazio a un valore scelto, compatibile con i tuoi obblighi."
+UM-05,UM-05-04,04,"Senso, valori e identità personale","Esamina un conflitto fra due valori, come autonomia e solidarietà."
+UM-05,UM-05-05,05,"Senso, valori e identità personale","Scrivi una carta personale provvisoria di cinque principi, con una data di revisione."
+UM-06,UM-06-01,01,"Il bisogno, il desiderio e il senso del sufficiente","Scegli un oggetto. È utile, piacevole, necessario o legato a un ricordo? Può appartenere a più categorie."
+UM-06,UM-06-02,02,"Il bisogno, il desiderio e il senso del sufficiente",Scrivi bisogni protetti e desideri flessibili per un bilancio immaginario.
+UM-06,UM-06-03,03,"Il bisogno, il desiderio e il senso del sufficiente","Per un acquisto non urgente, prova a registrare motivo e costo, poi rivaluta in un momento scelto."
+UM-06,UM-06-04,04,"Il bisogno, il desiderio e il senso del sufficiente","Analizza come pubblicità, reddito, disabilità e disponibilità locale influenzano ciò che è «sufficiente»."
+UM-06,UM-06-05,05,"Il bisogno, il desiderio e il senso del sufficiente",Progetta un laboratorio sul consumo consapevole che non colpevolizzi né richieda spese.
+UM-07,UM-07-01,01,Il denaro che non misura la persona,Indica una cosa importante che il denaro può comprare e una che non misura.
+UM-07,UM-07-02,02,Il denaro che non misura la persona,Calcola il margine dell’esempio: 1.800 − 1.250 − 250.
+UM-07,UM-07-03,03,Il denaro che non misura la persona,"Crea, se lo desideri, un bilancio privato o usa cifre inventate."
+UM-07,UM-07-04,04,Il denaro che non misura la persona,"Confronta due bilanci con identico reddito ma affitto, salute e responsabilità differenti."
+UM-07,UM-07-05,05,Il denaro che non misura la persona,"Prepara un modello di bilancio stampabile senza chiedere nomi, conti o credenziali."
+UM-08,UM-08-01,01,"Debito, obblighi e capacità di scegliere",Perché promettere denaro futuro può limitare scelte future?
+UM-08,UM-08-02,02,"Debito, obblighi e capacità di scegliere",Calcola 12 × 90 + 40 e la differenza con 1.000.
+UM-08,UM-08-03,03,"Debito, obblighi e capacità di scegliere",Fai una checklist anonima delle informazioni da chiedere prima di un impegno.
+UM-08,UM-08-04,04,"Debito, obblighi e capacità di scegliere",Confronta due offerte fittizie con rate e durate diverse.
+UM-08,UM-08-05,05,"Debito, obblighi e capacità di scegliere",Costruisci un foglio di preparazione per un colloquio con un consulente.
+UM-09,UM-09-01,01,"Lavoro, tempo e ricchezza invisibile",Quali attività hanno valore anche se non sono pagate?
+UM-09,UM-09-02,02,"Lavoro, tempo e ricchezza invisibile",Calcola il ricavo lordo orario dell’esempio.
+UM-09,UM-09-03,03,"Lavoro, tempo e ricchezza invisibile","Osserva una giornata, se vuoi. Distingui obblighi, cura, recupero e tempo scelto."
+UM-09,UM-09-04,04,"Lavoro, tempo e ricchezza invisibile","Confronta due lavori ipotetici considerando sicurezza, orari, salute, spese, diritti e interesse."
+UM-09,UM-09-05,05,"Lavoro, tempo e ricchezza invisibile",Prepara una scheda che valorizzi il lavoro invisibile in un gruppo.
+UM-10,UM-10-01,01,"Possedere, riparare, condividere",Trova un oggetto che usi spesso e uno che usi raramente.
+UM-10,UM-10-02,02,"Possedere, riparare, condividere","Confronta costo di acquisto, manutenzione e prestito di un oggetto immaginario."
+UM-10,UM-10-03,03,"Possedere, riparare, condividere",Prova una riparazione semplice e sicura o informati presso un servizio di riparazione.
+UM-10,UM-10-04,04,"Possedere, riparare, condividere","Valuta vantaggi e rischi di una biblioteca degli oggetti: disponibilità, responsabilità, igiene, accessibilità."
+UM-10,UM-10-05,05,"Possedere, riparare, condividere",Progetta una piccola iniziativa volontaria di prestito o riuso.
+UM-11,UM-11-01,01,Libertà di pensare e diritto al dubbio,Formula una domanda su una convinzione quotidiana innocua.
+UM-11,UM-11-02,02,Libertà di pensare e diritto al dubbio,"Distingui opinione, esperienza ed evidenza in un breve esempio."
+UM-11,UM-11-03,03,Libertà di pensare e diritto al dubbio,Leggi una posizione ben argomentata diversa dalla tua su un tema non sensibile. Riassumila fedelmente.
+UM-11,UM-11-04,04,Libertà di pensare e diritto al dubbio,Costruisci la migliore obiezione a una tua ipotesi e descrivi quale prova cambierebbe il giudizio.
+UM-11,UM-11-05,05,Libertà di pensare e diritto al dubbio,Scrivi regole per un circolo di discussione dove il dissenso è ammesso.
+UM-12,UM-12-01,01,"Prove, fonti e coraggio di correggersi",Classifica «ho visto il cartello» e «la biblioteca chiuderà per sempre».
+UM-12,UM-12-02,02,"Prove, fonti e coraggio di correggersi",Scegli un’affermazione neutra e ricostruisci la catena delle fonti.
+UM-12,UM-12-03,03,"Prove, fonti e coraggio di correggersi","Verifica una notizia locale non urgente con due fonti realmente distinte, o dichiara il limite."
+UM-12,UM-12-04,04,"Prove, fonti e coraggio di correggersi","Per una conclusione importante, scrivi prove favorevoli, contrarie, incognite e condizione di revisione."
+UM-12,UM-12-05,05,"Prove, fonti e coraggio di correggersi","Prepara una scheda pubblica di verifica, senza dati personali, e richiedi controllo indipendente."
+UM-13,UM-13-01,01,"Pubblicità, conformismo e manipolazione",Osserva una pubblicità innocua. Qual è la promessa e quale emozione evoca?
+UM-13,UM-13-02,02,"Pubblicità, conformismo e manipolazione","Individua un esempio di prova sociale, urgenza o prestigio."
+UM-13,UM-13-03,03,"Pubblicità, conformismo e manipolazione","Per una comunicazione non urgente, verifica una promessa tramite una fonte indipendente prima di condividerla."
+UM-13,UM-13-04,04,"Pubblicità, conformismo e manipolazione","Confronta due titoli sullo stesso evento. Identifica selezione dei fatti, lessico, incentivi e informazioni mancanti."
+UM-13,UM-13-05,05,"Pubblicità, conformismo e manipolazione",Progetta una scheda anti-disinformazione per un gruppo.
+UM-14,UM-14-01,01,"Scienza, incertezza e responsabilità",Spiega con parole tue la differenza fra due fenomeni associati e una causa.
+UM-14,UM-14-02,02,"Scienza, incertezza e responsabilità",Immagina due piante identiche in condizioni diverse. Quali variabili terresti uguali?
+UM-14,UM-14-03,03,"Scienza, incertezza e responsabilità","Osserva in sicurezza un fenomeno quotidiano, per esempio il tempo necessario a ordinare una lista con due metodi."
+UM-14,UM-14-04,04,"Scienza, incertezza e responsabilità","Leggi l’abstract di uno studio accessibile su un tema non clinico. Distingui domanda, metodo, risultato e limite."
+UM-14,UM-14-05,05,"Scienza, incertezza e responsabilità",Prepara un protocollo replicabile per un’osservazione innocua.
+UM-15,UM-15-01,01,Intelligenza artificiale e sovranità digitale,Indica una cosa che un’IA sa aiutarti a fare e una che deve essere verificata.
+UM-15,UM-15-02,02,Intelligenza artificiale e sovranità digitale,Confronta un testo generato e una fonte primaria su un fatto innocuo.
+UM-15,UM-15-03,03,Intelligenza artificiale e sovranità digitale,Esporta un documento di prova in formato aperto e riaprilo offline.
+UM-15,UM-15-04,04,Intelligenza artificiale e sovranità digitale,"Analizza un’applicazione secondo dati richiesti, errori, diritto di contestazione, alternative e costi."
+UM-15,UM-15-05,05,Intelligenza artificiale e sovranità digitale,"Proponi un esercizio per un assistente IA con fonti, test, limiti e revisore umano."
+UM-16,UM-16-01,01,Ascolto ed empatia,Come fai a capire se qualcuno vuole parlare?
+UM-16,UM-16-02,02,Ascolto ed empatia,Riformula una frase immaginaria senza aggiungere una diagnosi o un motivo.
+UM-16,UM-16-03,03,Ascolto ed empatia,"In una conversazione volontaria, chiedi all’altro di confermare la tua riformulazione."
+UM-16,UM-16-04,04,Ascolto ed empatia,Analizza un caso in cui capire e approvare portano a risposte diverse.
+UM-16,UM-16-05,05,Ascolto ed empatia,Crea una scheda per facilitare ascolto in coppia o in gruppo.
+UM-17,UM-17-01,01,Amare senza possedere,Elenca due gesti affettuosi che lasciano libertà all’altro.
+UM-17,UM-17-02,02,Amare senza possedere,"Distingui una richiesta, un accordo e un controllo in una scena inventata."
+UM-17,UM-17-03,03,Amare senza possedere,Formula una richiesta di vicinanza lasciando spazio alla risposta negativa.
+UM-17,UM-17-04,04,Amare senza possedere,"Esamina come dipendenza economica, isolamento o paura possono limitare il consenso."
+UM-17,UM-17-05,05,Amare senza possedere,"Crea una guida al rispetto reciproco nelle relazioni, con esempi di confini."
+UM-18,UM-18-01,01,"Consenso, confini e diritto di dire no",Riconosci una situazione quotidiana in cui è corretto chiedere prima.
+UM-18,UM-18-02,02,"Consenso, confini e diritto di dire no","Distingui consenso a fare una foto, conservarla e pubblicarla."
+UM-18,UM-18-03,03,"Consenso, confini e diritto di dire no",Chiedi consenso per una piccola attività non sensibile e accetta un no senza insistere.
+UM-18,UM-18-04,04,"Consenso, confini e diritto di dire no",Valuta un accordo fra persone con poteri diversi.
+UM-18,UM-18-05,05,"Consenso, confini e diritto di dire no",Progetta un modulo semplice di partecipazione volontaria.
+UM-19,UM-19-01,01,"Disaccordo, errore e riparazione",Come puoi dire «non sono d’accordo» senza insultare?
+UM-19,UM-19-02,02,"Disaccordo, errore e riparazione","Distingui scusa, spiegazione e riparazione."
+UM-19,UM-19-03,03,"Disaccordo, errore e riparazione","Correggi una piccola informazione sbagliata che hai condiviso, se appropriato."
+UM-19,UM-19-04,04,"Disaccordo, errore e riparazione",Analizza un disaccordo con risorse o poteri asimmetrici.
+UM-19,UM-19-05,05,"Disaccordo, errore e riparazione",Prepara una politica di correzione per un gruppo o una pubblicazione.
+UM-20,UM-20-01,01,"Amicizia, reciprocità e comunità",Nomina un gesto di amicizia che non richiede denaro.
+UM-20,UM-20-02,02,"Amicizia, reciprocità e comunità",Distingui reciprocità da scambio obbligatorio in un esempio fittizio.
+UM-20,UM-20-03,03,"Amicizia, reciprocità e comunità","Scegli un contributo piccolo e volontario, oppure chiedi un aiuto di cui hai bisogno."
+UM-20,UM-20-04,04,"Amicizia, reciprocità e comunità",Confronta due modi di distribuire responsabilità in un gruppo con capacità diverse.
+UM-20,UM-20-05,05,"Amicizia, reciprocità e comunità",Progetta una piccola risorsa condivisa accessibile gratuitamente.
+UM-21,UM-21-01,01,Memoria e identità,Pensa a un ricordo neutro e a un oggetto che lo richiama.
+UM-21,UM-21-02,02,Memoria e identità,Descrivi una foto immaginaria in due colonne: visibile e interpretato.
+UM-21,UM-21-03,03,Memoria e identità,"Crea una piccola nota personale con data, fonte e ciò che resta dubbio."
+UM-21,UM-21-04,04,Memoria e identità,Confronta due testimonianze incompatibili di un evento immaginario.
+UM-21,UM-21-05,05,Memoria e identità,"Progetta un archivio personale con categorie privato, condivisibile e pubblico."
+UM-22,UM-22-01,01,"Dolore, perdita e impermanenza","Scegli un cambiamento lieve e non doloroso, anche inventato. Che cosa può rimanere significativo?"
+UM-22,UM-22-02,02,"Dolore, perdita e impermanenza","Distingui conservare un ricordo, conservare un oggetto e mantenere una relazione presente."
+UM-22,UM-22-03,03,"Dolore, perdita e impermanenza","Se lo desideri, dedica un gesto gentile a qualcosa di importante, oppure scegli di non farlo."
+UM-22,UM-22-04,04,"Dolore, perdita e impermanenza",Esamina come un archivio o un personaggio digitale può aiutare a ricordare senza fingere una presenza reale.
+UM-22,UM-22-05,05,"Dolore, perdita e impermanenza","Prepara un’attività facoltativa di memoria per un gruppo, senza chiedere lutti personali."
+UM-23,UM-23-01,01,"Bellezza, arte e immaginazione","Osserva una forma, un suono o un colore accessibile intorno a te."
+UM-23,UM-23-02,02,"Bellezza, arte e immaginazione","Separa descrizione, interpretazione e informazione storica in un’opera conosciuta."
+UM-23,UM-23-03,03,"Bellezza, arte e immaginazione","Crea qualcosa con risorse disponibili, senza obbligo di mostrarlo."
+UM-23,UM-23-04,04,"Bellezza, arte e immaginazione",Confronta come una stessa immagine cambia significato con due contesti.
+UM-23,UM-23-05,05,"Bellezza, arte e immaginazione",Prepara una piccola mostra di opere tue o autorizzate.
+UM-24,UM-24-01,01,"Imparare, fare e insegnare",Quale abilità ti piacerebbe imparare e perché?
+UM-24,UM-24-02,02,"Imparare, fare e insegnare",Scomponi una tecnica innocua in tre passaggi e un criterio di riuscita.
+UM-24,UM-24-03,03,"Imparare, fare e insegnare","Prova un compito breve, ad esempio piegare carta o ordinare una lista."
+UM-24,UM-24-04,04,"Imparare, fare e insegnare","Valuta due modalità di insegnamento con bisogni differenti: testo, audio o dimostrazione."
+UM-24,UM-24-05,05,"Imparare, fare e insegnare","Produci una lezione riutilizzabile con obiettivo, materiali accessibili, istruzioni, verifica e licenza."
+UM-25,UM-25-01,01,"Casa, appartenenza e spazio personale",Quali caratteristiche rendono uno spazio accogliente e sicuro?
+UM-25,UM-25-02,02,"Casa, appartenenza e spazio personale",Disegna una stanza immaginaria distinguendo spazio personale e comune.
+UM-25,UM-25-03,03,"Casa, appartenenza e spazio personale","Scegli un piccolo miglioramento reversibile di uno spazio, oppure descrivilo se non puoi realizzarlo."
+UM-25,UM-25-04,04,"Casa, appartenenza e spazio personale","Esamina come reddito, contratto, disabilità e servizi influenzano l’autonomia abitativa."
+UM-25,UM-25-05,05,"Casa, appartenenza e spazio personale",Progetta una guida alla convivenza rispettosa con esempi di regole negoziabili.
+UM-26,UM-26-01,01,"Diritti, libertà e pluralismo",Indica una libertà importante per te e perché vale anche per altri.
+UM-26,UM-26-02,02,"Diritti, libertà e pluralismo",Leggi un articolo della Dichiarazione universale e riformulalo con parole tue.
+UM-26,UM-26-03,03,"Diritti, libertà e pluralismo","In una discussione volontaria, lascia spazio a una posizione minoritaria senza obbligare nessuno a esprimersi."
+UM-26,UM-26-04,04,"Diritti, libertà e pluralismo",Confronta due diritti in tensione in un caso inventato.
+UM-26,UM-26-05,05,"Diritti, libertà e pluralismo",Proponi una carta dei diritti per una comunità di apprendimento.
+UM-27,UM-27-01,01,"Giustizia, istituzioni e cittadinanza",Nomina un servizio comune che rende più possibile la libertà quotidiana.
+UM-27,UM-27-02,02,"Giustizia, istituzioni e cittadinanza","Distingui regola, decisione amministrativa e promessa in un esempio immaginario."
+UM-27,UM-27-03,03,"Giustizia, istituzioni e cittadinanza",Cerca il canale ufficiale di informazione o reclamo di un servizio non urgente.
+UM-27,UM-27-04,04,"Giustizia, istituzioni e cittadinanza","Analizza un cambiamento di servizio attraverso costi, accesso, gruppi interessati e alternative."
+UM-27,UM-27-05,05,"Giustizia, istituzioni e cittadinanza",Prepara una richiesta civica documentata e rispettosa su un problema reale o fittizio.
+UM-28,UM-28-01,01,"Natura, risorse e generazioni future",Indica una risorsa naturale da cui dipendi ogni giorno.
+UM-28,UM-28-02,02,"Natura, risorse e generazioni future","Segui il ciclo ipotetico di un oggetto: materia, produzione, uso, fine vita."
+UM-28,UM-28-03,03,"Natura, risorse e generazioni future",Scegli una riduzione di spreco sicura e compatibile con le tue necessità.
+UM-28,UM-28-04,04,"Natura, risorse e generazioni future","Confronta due alternative considerando impatti ambientali, costo, durata e accessibilità."
+UM-28,UM-28-05,05,"Natura, risorse e generazioni future","Progetta un’iniziativa locale volontaria con obiettivo, misura e verifica."
+UM-29,UM-29-01,01,"Tecnologia, potere e responsabilità",Nomina una tecnologia utile e una decisione che non vorresti delegarle.
+UM-29,UM-29-02,02,"Tecnologia, potere e responsabilità","Distingui portabilità, privacy e controllo umano."
+UM-29,UM-29-03,03,"Tecnologia, potere e responsabilità",Controlla se puoi esportare un file di prova e aprirlo altrove.
+UM-29,UM-29-04,04,"Tecnologia, potere e responsabilità","Analizza un’automazione secondo chi decide, errori, benefici, gruppi a rischio, costi, revisione e arresto."
+UM-29,UM-29-05,05,"Tecnologia, potere e responsabilità","Prepara un progetto tecnico piccolo, con scopo e limiti espliciti, dati minimi, test e responsabilità."
+UM-30,UM-30-01,01,"Eredità, futuro e trasmissione",Che cosa vorresti poter insegnare a una persona del futuro?
+UM-30,UM-30-02,02,"Eredità, futuro e trasmissione","Distingui originale, copia identica, traduzione e nuova edizione."
+UM-30,UM-30-03,03,"Eredità, futuro e trasmissione",Salva una tua breve risorsa di prova con data e versione; copiala e riaprila.
+UM-30,UM-30-04,04,"Eredità, futuro e trasmissione",Descrivi quali informazioni servono a mantenere un progetto se il fondatore non è disponibile.
+UM-30,UM-30-05,05,"Eredità, futuro e trasmissione","Contribuisci con un insegnamento originale al progetto, in una cartella separata."

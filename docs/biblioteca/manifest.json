@@ -1,0 +1,225 @@
+{
+  "schema": "dimensione-infinito/biblioteca-manifest/2.1",
+  "version": "2.1.0",
+  "author": "Claudio Terzi",
+  "languages": [
+    "it",
+    "en",
+    "fr",
+    "es",
+    "ru"
+  ],
+  "original_italian_archive_sha256": "84b6f9fc4cb6fe7059c7e634f102657db74d6048b8b6f8f19b9e14660b263068",
+  "files": [
+    {
+      "path": "README.md",
+      "bytes": 1085,
+      "sha256": "86aaf197504cd1ea56a8118ad55af12b14b843a420ea1522a0dbc2bea92cfa5f"
+    },
+    {
+      "path": "en/activities.csv",
+      "bytes": 19049,
+      "sha256": "e34f76d7dc6667049bcdb2470db0785c2d45efb37880a319c234547ffa9952c0"
+    },
+    {
+      "path": "en/curriculum.json",
+      "bytes": 49556,
+      "sha256": "5e09e7e162f885284b474c921647f8d6a38936a63f7a602dcd691e8d8ab01ded"
+    },
+    {
+      "path": "en/index.html",
+      "bytes": 59072,
+      "sha256": "9c331b024945b6cc7c3172c538c44e694b38ed4f0d6832780a7dbe1f208f986e"
+    },
+    {
+      "path": "en/manual.pdf",
+      "bytes": 106069,
+      "sha256": "d56feffcafe824a74bfa45c2916673173910486b078c453ed5b905b9694580c6"
+    },
+    {
+      "path": "en/material-freedom.pdf",
+      "bytes": 61621,
+      "sha256": "f4f8bf68c37a88cb7ea502c34bdecb21f27f87407ad2caa06945af432388e446"
+    },
+    {
+      "path": "en/worksheets.pdf",
+      "bytes": 56459,
+      "sha256": "93b9599571ec8a187513340d75891ba89d3acc33f610de38922887bf9835eb1e"
+    },
+    {
+      "path": "es/activities.csv",
+      "bytes": 19371,
+      "sha256": "e7222ff3aeb7d5cadd4b3a4e545fb85ddc363d4a36b06d6a7941e961f69bc20e"
+    },
+    {
+      "path": "es/curriculum.json",
+      "bytes": 50164,
+      "sha256": "0f3b2f95767e473500c5c384b8e165ee6232fd29c4d46e54b0fd7c759f05fd4a"
+    },
+    {
+      "path": "es/index.html",
+      "bytes": 59869,
+      "sha256": "55325172ce04b57588c3028d8d59e04ad01b3f8326d45227586800e8c5051f32"
+    },
+    {
+      "path": "es/manual.pdf",
+      "bytes": 108230,
+      "sha256": "52406647e362a636a13dd33d1a181366fa2a68c760bc890eb10a395b3069da57"
+    },
+    {
+      "path": "es/material-freedom.pdf",
+      "bytes": 63373,
+      "sha256": "a1442b124f8d08525a64664b44c858da5b1be8df17fcf68be5135f29234d73e5"
+    },
+    {
+      "path": "es/worksheets.pdf",
+      "bytes": 57888,
+      "sha256": "1a83efe26bd38aafd42cb92352471258f7c768637d284e131fff0f3617e08b27"
+    },
+    {
+      "path": "fr/activities.csv",
+      "bytes": 19864,
+      "sha256": "5294560342649da56d086093f8cafe08ebc6a541dba2ae541076cfdc756df165"
+    },
+    {
+      "path": "fr/curriculum.json",
+      "bytes": 50996,
+      "sha256": "5e34b4a678733641cc456f6d8f7ce0306590a955a531f3f560fa998a809c4f5e"
+    },
+    {
+      "path": "fr/index.html",
+      "bytes": 61216,
+      "sha256": "588dccf22d22f57f9bb35ffc5a5f2bfeca5bac1d692a8e3b045b29525a0d3045"
+    },
+    {
+      "path": "fr/manual.pdf",
+      "bytes": 110083,
+      "sha256": "a24ba43b9523fdcdd353fcc46183506da72570c3adbeabb1009cf74affb6d991"
+    },
+    {
+      "path": "fr/material-freedom.pdf",
+      "bytes": 63645,
+      "sha256": "deb3a3d27ca751edb9063cf92ca55f7b6225c1087e9c9b3336830c73010e0ec3"
+    },
+    {
+      "path": "fr/worksheets.pdf",
+      "bytes": 58203,
+      "sha256": "80bb13090f3e73f01211ceb07cb1eb8720bf47c7117ed85edccbae35072f0db4"
+    },
+    {
+      "path": "index.html",
+      "bytes": 10544,
+      "sha256": "ea882d86bb1098c034781bfaaac0f49b8037d4733e57c116b390f59b15452f93"
+    },
+    {
+      "path": "it/Modulo_01_Persona.pdf",
+      "bytes": 102189,
+      "sha256": "a19cf5e62b6f07f94f48c3666618cab51af3ef3cc470856d12bd2cb955982e06"
+    },
+    {
+      "path": "it/Modulo_02_Liberta_materiale.pdf",
+      "bytes": 103433,
+      "sha256": "992aa62fe930fb709aae25326b274fa8137aed665b9dfddf7d7776c56369898a"
+    },
+    {
+      "path": "it/Modulo_03_Pensiero.pdf",
+      "bytes": 103319,
+      "sha256": "824879f93709810a89241048cf6c6bf234021b1317016a9ec8a976dc91cc6980"
+    },
+    {
+      "path": "it/Modulo_04_Relazioni.pdf",
+      "bytes": 102444,
+      "sha256": "b80cd43a2d9babe6cb1b13d74833c15e242fe4255a1d7c71761cdb05d59eb206"
+    },
+    {
+      "path": "it/Modulo_05_Vita_e_cultura.pdf",
+      "bytes": 102267,
+      "sha256": "2c5c92dab8d4b4803cb29479250982b7b8c19a28eaf9186a7dc0360a12eda7bf"
+    },
+    {
+      "path": "it/Modulo_06_Mondo_comune.pdf",
+      "bytes": 103057,
+      "sha256": "4040c40998e9028f38850f2e5f072721ce6f5b234d132168a416bcf5a4aaa77b"
+    },
+    {
+      "path": "it/activities.csv",
+      "bytes": 20421,
+      "sha256": "4d33e84c85b7e7be3e800cece5984e499bb924368e595ace2570bb8dce34376f"
+    },
+    {
+      "path": "it/archivio_v2.0.0.zip",
+      "bytes": 1076989,
+      "sha256": "84b6f9fc4cb6fe7059c7e634f102657db74d6048b8b6f8f19b9e14660b263068"
+    },
+    {
+      "path": "it/curricolo_originale.json",
+      "bytes": 122476,
+      "sha256": "293e3fc46ca9be39c2041d5fadd941a09d9101f6590e849c32049a801eedf259"
+    },
+    {
+      "path": "it/curriculum.json",
+      "bytes": 115460,
+      "sha256": "d74851885cde999f4308b3c3a0f4d2ccf39d39a91c0c65ebb0c99ae3b25b7442"
+    },
+    {
+      "path": "it/index.html",
+      "bytes": 115074,
+      "sha256": "b3f4a48a7d5bd7a44fdae382d2b4c7cf30776458b19c2e61877b07b010aa35b0"
+    },
+    {
+      "path": "it/manual.pdf",
+      "bytes": 222476,
+      "sha256": "b98d24b343a5efcf5e5a58d09e7108ff613874822ad243ee13dff8f5ce3a4b13"
+    },
+    {
+      "path": "it/material-freedom.pdf",
+      "bytes": 103433,
+      "sha256": "992aa62fe930fb709aae25326b274fa8137aed665b9dfddf7d7776c56369898a"
+    },
+    {
+      "path": "it/notebook_originale.html",
+      "bytes": 109286,
+      "sha256": "abce44062b4287857943620708de7fa26479e2aa8b9174829eb50400fd69cd69"
+    },
+    {
+      "path": "it/worksheets.pdf",
+      "bytes": 70689,
+      "sha256": "e344edb92682e1a22aae7159b14259a454727d5304fa56875f17fe6f43e7d8fd"
+    },
+    {
+      "path": "ru/activities.csv",
+      "bytes": 33269,
+      "sha256": "8c7bc5a855a339b6842ca98a47f60669d2c225f6a0cc0cb470044fb8f8b9afaf"
+    },
+    {
+      "path": "ru/curriculum.json",
+      "bytes": 69902,
+      "sha256": "af40aecc599677ca2325a404de152f3007d9a6635800491f73f918c8ec4d853e"
+    },
+    {
+      "path": "ru/index.html",
+      "bytes": 81892,
+      "sha256": "370656ef8f91fb18ee16467acf015b8cb796d911aabda5ae3bd1a8ba40101166"
+    },
+    {
+      "path": "ru/manual.pdf",
+      "bytes": 127954,
+      "sha256": "21caafdd2355ac67b64bbe28106f6153fd679a4a1210727d2ff1ac2b0c6f5c91"
+    },
+    {
+      "path": "ru/material-freedom.pdf",
+      "bytes": 73785,
+      "sha256": "d6d040df650043d2e49c48bc358d688a9e18d66c310015504d2191944e037590"
+    },
+    {
+      "path": "ru/worksheets.pdf",
+      "bytes": 66860,
+      "sha256": "968497796817ef775ce727aa5ea503489e449a14a051d7a317d9d99e4daf28a5"
+    },
+    {
+      "path": "verify.py",
+      "bytes": 423,
+      "sha256": "acc068f1e449f5bfc6fa3647f53c963e3c58b8f01d7c330190faef873aa34e86"
+    }
+  ]
+}

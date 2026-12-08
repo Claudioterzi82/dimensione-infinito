@@ -27,3 +27,7 @@ La Soglia, Santuario, Stanza delle Voci, Notebook dell'Essere e il patrimonio cr
 Nuovo codice di questo repository: MIT (LICENSE). Nuovo materiale didattico originale: CC BY 4.0 (CONTENT-LICENSE.md). Le licenze non si estendono a opere preesistenti, marchi, immagini, dati personali, materiali di terzi o contributi non autorizzati.
 
 Stato: fondazione pubblica v0.1.0; prototipo statico. Non rivendichiamo coscienza dell'IA, rappresentanza universale, garanzie di benessere o continuità perpetua.
+
+## Biblioteca dell'Umanita - v2.1.0
+
+[Five-language library](docs/biblioteca/index.html) | [Complete offline ZIP](docs/downloads/Dimensione_Infinito_Biblioteca_5_Lingue_v2.1.0.zip). Italian original preserved; English, French, Spanish and Russian are educational adaptations with 30 chapters, 150 activities and 7 worksheets each, not full translations.

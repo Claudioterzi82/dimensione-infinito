@@ -1,0 +1,151 @@
+chapter_id,activity_id,level,title,prompt
+UM-01,UM-01-01,01,Dignity: worth before achievement,Recall a moment when you felt respected. What specific action made a difference?
+UM-01,UM-01-02,02,Dignity: worth before achievement,Rewrite “you are incapable” as an observable description and a precise request.
+UM-01,UM-01-03,03,Dignity: worth before achievement,"In a conversation, let the other person finish and check that you understood."
+UM-01,UM-01-04,04,Dignity: worth before achievement,Compare merit and equal dignity when people need access to an essential service.
+UM-01,UM-01-05,05,Dignity: worth before achievement,"Create an anti-humiliation guide for a group, school or workplace and invite voluntary review."
+UM-02,UM-02-01,01,The body and the conditions of life,Name three things that support the body in daily life.
+UM-02,UM-02-02,02,The body and the conditions of life,"Sort an imaginary day's activities into essential needs, preferences and external obligations."
+UM-02,UM-02-03,03,The body and the conditions of life,"Choose a safe adaptation: a break, a more comfortable setting or accessible help."
+UM-02,UM-02-04,04,The body and the conditions of life,Explain why the same routine may be possible for one person and difficult for another.
+UM-02,UM-02-05,05,The body and the conditions of life,Create an accessibility guide for a short learning activity.
+UM-03,UM-03-01,01,Emotions: listen without obeying everything,Name an emotion and a possible need behind it.
+UM-03,UM-03-02,02,Emotions: listen without obeying everything,"Use three columns for a neutral example: observed fact, interpretation, emotion."
+UM-03,UM-03-03,03,Emotions: listen without obeying everything,"Before sending a non-urgent message under stress, reread it and remove unverified accusations."
+UM-03,UM-03-04,04,Emotions: listen without obeying everything,"Consider how culture, fatigue and missing information change interpretations of the same situation."
+UM-03,UM-03-05,05,Emotions: listen without obeying everything,"Design an optional, non-diagnostic emotional literacy activity."
+UM-04,UM-04-01,01,"Fear, uncertainty and change","Recall a small, safe change. What made it difficult?"
+UM-04,UM-04-02,02,"Fear, uncertainty and change","Draw three circles: what I can influence, what depends on others, what remains unknown."
+UM-04,UM-04-03,03,"Fear, uncertainty and change",Try a small reversible choice and specify when to stop.
+UM-04,UM-04-04,04,"Fear, uncertainty and change",Compare the cost of inaction with the cost of a cautious action.
+UM-04,UM-04-05,05,"Fear, uncertainty and change","Prepare a decision worksheet for everyday changes, including ways to seek support."
+UM-05,UM-05-01,01,"Meaning, values and personal identity",Choose three qualities to express through actions rather than possessions.
+UM-05,UM-05-02,02,"Meaning, values and personal identity","Distinguish a value, a goal and a habit."
+UM-05,UM-05-03,03,"Meaning, values and personal identity",Set aside a little time for a chosen value while respecting your obligations.
+UM-05,UM-05-04,04,"Meaning, values and personal identity","Explore a conflict between two values, such as autonomy and solidarity."
+UM-05,UM-05-05,05,"Meaning, values and personal identity",Write a provisional five-principle personal charter with a review date.
+UM-06,UM-06-01,01,"Needs, desires and enough","Choose an object: is it necessary, useful, pleasurable or connected to a memory?"
+UM-06,UM-06-02,02,"Needs, desires and enough",List protected needs and flexible wants in an imaginary budget.
+UM-06,UM-06-03,03,"Needs, desires and enough","For a non-urgent purchase, record its reason and cost, then reconsider at a time you choose."
+UM-06,UM-06-04,04,"Needs, desires and enough","Examine how advertising, income, disability and local availability affect what counts as enough."
+UM-06,UM-06-05,05,"Needs, desires and enough",Design a conscious-consumption workshop without shaming people or requiring spending.
+UM-07,UM-07-01,01,Money does not measure a person,Name something important money can buy and something it cannot measure.
+UM-07,UM-07-02,02,Money does not measure a person,"Calculate a fictional margin: 1,800 income minus 1,250 essentials minus 250 obligations."
+UM-07,UM-07-03,03,Money does not measure a person,"Create a private budget if you wish, or use invented figures."
+UM-07,UM-07-04,04,Money does not measure a person,"Compare two budgets with equal income but different rent, health needs and responsibilities."
+UM-07,UM-07-05,05,Money does not measure a person,"Make a printable budget worksheet that requests no names, account details or credentials."
+UM-08,UM-08-01,01,"Debt, obligations and room to choose",Explain why a promise to pay future income may limit future choices.
+UM-08,UM-08-02,02,"Debt, obligations and room to choose","Calculate 12 payments of 90 plus a fee of 40; compare the total with principal of 1,000."
+UM-08,UM-08-03,03,"Debt, obligations and room to choose",Make an anonymous list of questions to ask before accepting a financial obligation.
+UM-08,UM-08-04,04,"Debt, obligations and room to choose",Compare two fictional offers with different payments and durations.
+UM-08,UM-08-05,05,"Debt, obligations and room to choose",Create a worksheet to prepare for a conversation with a qualified adviser.
+UM-09,UM-09-01,01,"Work, time and invisible wealth",Name valuable activities that are not paid.
+UM-09,UM-09-02,02,"Work, time and invisible wealth",Calculate gross earnings per total hour for 60 earned in four work hours and two travel hours.
+UM-09,UM-09-03,03,"Work, time and invisible wealth","If you wish, observe a day: obligations, care, recovery and chosen time."
+UM-09,UM-09-04,04,"Work, time and invisible wealth","Compare two hypothetical jobs for safety, hours, health, costs, rights and interest."
+UM-09,UM-09-05,05,"Work, time and invisible wealth",Design a worksheet that recognizes unpaid and invisible work in a group.
+UM-10,UM-10-01,01,"Owning, repairing and sharing",Find one item you use often and another you rarely use.
+UM-10,UM-10-02,02,"Owning, repairing and sharing","Compare the purchase, maintenance and borrowing costs of an imaginary item."
+UM-10,UM-10-03,03,"Owning, repairing and sharing",Try a safe simple repair or find out about a repair service.
+UM-10,UM-10-04,04,"Owning, repairing and sharing","Assess a library of things for availability, responsibility, hygiene and accessibility."
+UM-10,UM-10-05,05,"Owning, repairing and sharing",Design a small voluntary lending or reuse initiative.
+UM-11,UM-11-01,01,Freedom of thought and the right to doubt,Ask a question about a harmless everyday belief.
+UM-11,UM-11-02,02,Freedom of thought and the right to doubt,"Distinguish opinion, experience and evidence in a short example."
+UM-11,UM-11-03,03,Freedom of thought and the right to doubt,Read a reasoned alternative view on a non-sensitive topic and summarize it faithfully.
+UM-11,UM-11-04,04,Freedom of thought and the right to doubt,Construct the strongest objection to your hypothesis and state what evidence would change it.
+UM-11,UM-11-05,05,Freedom of thought and the right to doubt,Draft rules for a discussion group that welcomes disagreement.
+UM-12,UM-12-01,01,"Evidence, sources and the courage to correct",Classify “I saw a sign” and “the library will close forever.”
+UM-12,UM-12-02,02,"Evidence, sources and the courage to correct",Trace the sources of a neutral claim.
+UM-12,UM-12-03,03,"Evidence, sources and the courage to correct","Check a non-urgent local claim against two genuinely independent sources, or state the limitation."
+UM-12,UM-12-04,04,"Evidence, sources and the courage to correct","List supporting evidence, counterevidence, unknowns and revision conditions for a conclusion."
+UM-12,UM-12-05,05,"Evidence, sources and the courage to correct",Prepare a public fact-check sheet without personal data and request independent review.
+UM-13,UM-13-01,01,"Advertising, conformity and manipulation",Identify the promise and emotional appeal of a harmless advertisement.
+UM-13,UM-13-02,02,"Advertising, conformity and manipulation","Find an example of social proof, urgency or prestige."
+UM-13,UM-13-03,03,"Advertising, conformity and manipulation",Check a non-urgent promise with an independent source before sharing it.
+UM-13,UM-13-04,04,"Advertising, conformity and manipulation","Compare two headlines about one event: facts selected, wording, incentives and omissions."
+UM-13,UM-13-05,05,"Advertising, conformity and manipulation",Create a media literacy worksheet for a group.
+UM-14,UM-14-01,01,"Science, uncertainty and responsibility",Explain association versus cause in your own words.
+UM-14,UM-14-02,02,"Science, uncertainty and responsibility",Imagine two identical plants in different conditions. What variables should remain constant?
+UM-14,UM-14-03,03,"Science, uncertainty and responsibility","Safely observe a daily phenomenon, such as the time needed to sort a list in two ways."
+UM-14,UM-14-04,04,"Science, uncertainty and responsibility","Read an accessible non-clinical study abstract; separate question, method, result and limitation."
+UM-14,UM-14-05,05,"Science, uncertainty and responsibility",Write a replicable procedure for a harmless observation.
+UM-15,UM-15-01,01,Artificial intelligence and digital agency,Name something AI can help with and one claim that needs checking.
+UM-15,UM-15-02,02,Artificial intelligence and digital agency,Compare an AI answer with a primary source on a harmless fact.
+UM-15,UM-15-03,03,Artificial intelligence and digital agency,Export a test document in an open format and reopen it offline.
+UM-15,UM-15-04,04,Artificial intelligence and digital agency,"Evaluate an app for required data, errors, appeal, alternatives and cost."
+UM-15,UM-15-05,05,Artificial intelligence and digital agency,"Propose an AI learning exercise with sources, tests, limits and a human reviewer."
+UM-16,UM-16-01,01,Listening and empathy,How can you tell whether someone wishes to speak?
+UM-16,UM-16-02,02,Listening and empathy,Paraphrase an imaginary statement without adding a diagnosis or guessed motive.
+UM-16,UM-16-03,03,Listening and empathy,"In a voluntary conversation, ask the speaker to check your paraphrase."
+UM-16,UM-16-04,04,Listening and empathy,Explore a situation in which understanding and approval lead to different responses.
+UM-16,UM-16-05,05,Listening and empathy,Create a listening worksheet for pairs or groups.
+UM-17,UM-17-01,01,Love without possession,Name two affectionate actions that leave the other person free.
+UM-17,UM-17-02,02,Love without possession,"Distinguish a request, an agreement and control in a fictional scene."
+UM-17,UM-17-03,03,Love without possession,Ask for closeness in a way that leaves room for refusal.
+UM-17,UM-17-04,04,Love without possession,"Examine how economic dependence, isolation or fear can restrict consent."
+UM-17,UM-17-05,05,Love without possession,Create a guide to mutual respect with examples of boundaries.
+UM-18,UM-18-01,01,"Consent, boundaries and the right to say no",Identify a daily situation in which it is right to ask first.
+UM-18,UM-18-02,02,"Consent, boundaries and the right to say no","Distinguish consent to take, keep and publish a photograph."
+UM-18,UM-18-03,03,"Consent, boundaries and the right to say no",Request permission for a small non-sensitive activity and accept no without insisting.
+UM-18,UM-18-04,04,"Consent, boundaries and the right to say no",Evaluate an agreement between people with unequal power.
+UM-18,UM-18-05,05,"Consent, boundaries and the right to say no",Design a simple voluntary participation form.
+UM-19,UM-19-01,01,"Disagreement, mistakes and repair",Say “I disagree” without insulting anyone.
+UM-19,UM-19-02,02,"Disagreement, mistakes and repair","Distinguish apology, explanation and repair."
+UM-19,UM-19-03,03,"Disagreement, mistakes and repair","Correct a minor false statement you shared, when appropriate."
+UM-19,UM-19-04,04,"Disagreement, mistakes and repair",Analyze a disagreement involving unequal resources or power.
+UM-19,UM-19-05,05,"Disagreement, mistakes and repair",Draft a correction policy for a group or publication.
+UM-20,UM-20-01,01,"Friendship, reciprocity and community",Name an act of friendship that costs no money.
+UM-20,UM-20-02,02,"Friendship, reciprocity and community",Distinguish reciprocity from compulsory exchange in a fictional case.
+UM-20,UM-20-03,03,"Friendship, reciprocity and community",Choose a small voluntary contribution or ask for help you need.
+UM-20,UM-20-04,04,"Friendship, reciprocity and community",Compare two ways to share responsibilities among people with different capacities.
+UM-20,UM-20-05,05,"Friendship, reciprocity and community",Design a small free resource for a community.
+UM-21,UM-21-01,01,Memory and identity,Recall a neutral memory and an object associated with it.
+UM-21,UM-21-02,02,Memory and identity,Describe an imaginary photo in two columns: visible and interpreted.
+UM-21,UM-21-03,03,Memory and identity,"Write a short note with a date, source and remaining uncertainty."
+UM-21,UM-21-04,04,Memory and identity,Compare two incompatible accounts of an imaginary event.
+UM-21,UM-21-05,05,Memory and identity,"Design a personal archive with private, shareable and public categories."
+UM-22,UM-22-01,01,"Pain, loss and impermanence",Choose a mild or fictional change. What might remain meaningful?
+UM-22,UM-22-02,02,"Pain, loss and impermanence","Distinguish keeping a memory, keeping an object and maintaining a present relationship."
+UM-22,UM-22-03,03,"Pain, loss and impermanence","If you wish, make a kind gesture for something meaningful, or choose not to."
+UM-22,UM-22-04,04,"Pain, loss and impermanence",Examine how an archive or digital character can support remembrance without pretending to be the person.
+UM-22,UM-22-05,05,"Pain, loss and impermanence",Design an optional group memory activity that asks for no personal bereavement.
+UM-23,UM-23-01,01,"Beauty, art and imagination","Notice an accessible shape, sound or color around you."
+UM-23,UM-23-02,02,"Beauty, art and imagination","Separate description, interpretation and historical information about a known artwork."
+UM-23,UM-23-03,03,"Beauty, art and imagination","Make something with available resources, without a duty to show it."
+UM-23,UM-23-04,04,"Beauty, art and imagination",Compare how the same image changes meaning in two contexts.
+UM-23,UM-23-05,05,"Beauty, art and imagination",Prepare a small exhibition of your own or authorized works.
+UM-24,UM-24-01,01,"Learning, making and teaching",Name a skill you would like to learn and why.
+UM-24,UM-24-02,02,"Learning, making and teaching",Break down a harmless technique into three steps and a success criterion.
+UM-24,UM-24-03,03,"Learning, making and teaching",Try a short task such as folding paper or sorting a list.
+UM-24,UM-24-04,04,"Learning, making and teaching","Compare two ways to teach people with different needs: text, audio or demonstration."
+UM-24,UM-24-05,05,"Learning, making and teaching","Produce a reusable lesson with goal, accessible materials, instructions, checks and license."
+UM-25,UM-25-01,01,"Home, belonging and personal space",What makes a space welcoming and safe?
+UM-25,UM-25-02,02,"Home, belonging and personal space",Draw an imaginary room distinguishing personal and common space.
+UM-25,UM-25-03,03,"Home, belonging and personal space",Choose a small reversible improvement or describe it if you cannot make it.
+UM-25,UM-25-04,04,"Home, belonging and personal space","Examine how income, contracts, disability and services affect housing autonomy."
+UM-25,UM-25-05,05,"Home, belonging and personal space",Create a respectful cohabitation guide with negotiable rules.
+UM-26,UM-26-01,01,"Rights, freedom and pluralism",Name a freedom important to you and explain why it matters to others.
+UM-26,UM-26-02,02,"Rights, freedom and pluralism",Read an article of the Universal Declaration of Human Rights and rephrase it.
+UM-26,UM-26-03,03,"Rights, freedom and pluralism","In a voluntary discussion, make room for a minority view without forcing anyone to speak."
+UM-26,UM-26-04,04,"Rights, freedom and pluralism",Compare two rights in tension in a fictional case.
+UM-26,UM-26-05,05,"Rights, freedom and pluralism",Propose a rights charter for a learning community.
+UM-27,UM-27-01,01,"Justice, institutions and citizenship",Name a shared service that makes everyday freedom possible.
+UM-27,UM-27-02,02,"Justice, institutions and citizenship","Distinguish a rule, an administrative decision and a promise in a fictional example."
+UM-27,UM-27-03,03,"Justice, institutions and citizenship",Find the official information or complaints channel for a non-urgent service.
+UM-27,UM-27-04,04,"Justice, institutions and citizenship","Analyze a service change by cost, access, affected groups and alternatives."
+UM-27,UM-27-05,05,"Justice, institutions and citizenship","Prepare a respectful, documented civic request on a real or fictional issue."
+UM-28,UM-28-01,01,"Nature, resources and future generations",Name a natural resource you depend on daily.
+UM-28,UM-28-02,02,"Nature, resources and future generations","Trace an imaginary object's life cycle: materials, production, use and disposal."
+UM-28,UM-28-03,03,"Nature, resources and future generations",Choose one safe reduction in waste compatible with your needs.
+UM-28,UM-28-04,04,"Nature, resources and future generations","Compare two alternatives by environmental impact, cost, durability and accessibility."
+UM-28,UM-28-05,05,"Nature, resources and future generations","Design a voluntary local initiative with a goal, measure and review."
+UM-29,UM-29-01,01,"Technology, power and responsibility",Name a useful technology and one decision you would not delegate to it.
+UM-29,UM-29-02,02,"Technology, power and responsibility","Distinguish portability, privacy and human control."
+UM-29,UM-29-03,03,"Technology, power and responsibility",Export a test file and open it elsewhere.
+UM-29,UM-29-04,04,"Technology, power and responsibility","Analyze automation by decision-maker, errors, benefits, risks, cost, review and stop conditions."
+UM-29,UM-29-05,05,"Technology, power and responsibility","Prepare a small technical proposal with purpose, limits, minimal data, tests and accountability."
+UM-30,UM-30-01,01,"Legacy, future and transmission",What would you like to teach someone in the future?
+UM-30,UM-30-02,02,"Legacy, future and transmission","Distinguish an original, an identical copy, a translation and a new edition."
+UM-30,UM-30-03,03,"Legacy, future and transmission","Save a small test resource with date and version, copy it and reopen it."
+UM-30,UM-30-04,04,"Legacy, future and transmission",Describe information needed to maintain a project when its founder is unavailable.
+UM-30,UM-30-05,05,"Legacy, future and transmission",Contribute an original teaching resource in a separate folder.

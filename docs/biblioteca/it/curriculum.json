@@ -1,0 +1,2538 @@
+{
+  "schema": "dimensione-infinito/umanita/multilingual/1",
+  "version": "2.1.0",
+  "date": "2026-12-08",
+  "language": "it",
+  "author": "Claudio Terzi — Dimensione ∞",
+  "license": "CC BY 4.0",
+  "edition": "Edizione italiana integrale · v2.0.0",
+  "notice": "Edizione integrale in italiano. Le altre lingue sono adattamenti didattici della stessa struttura; non sostituiscono il testo originale.",
+  "intro": "La libertà è poter pensare, scegliere, amare, imparare e creare senza dover dimostrare il proprio valore attraverso denaro, possesso, status o obbedienza. Non si può chiedere a chi manca di risorse essenziali di liberarsi dalla materia: nutrimento, casa, cure, sicurezza, accessibilità e lavoro dignitoso sono condizioni della libertà. La sufficienza è una scelta personale, non un obbligo di povertà.\n\nQuesto libro è una proposta umanista aperta, non una dottrina, una terapia, una consulenza individuale o un programma di perfezione morale. Si può dissentire, saltare attività, adattare i tempi, mantenere il diario privato e smettere. La misura del lavoro è ciò che si apprende e si riesce a verificare, mai il valore di una persona.\n\nIl percorso riprende la fondazione pubblica del Notebook dell’Essere: gli otto temi e le quaranta attività bilingui sono conservati nel kit precedente. Le trenta nuove lezioni, le centocinquanta attività, i dialoghi e le schede qui proposti sono nuovi testi originali, in italiano. Le sei voci astratte — Cura, Ragione, Dubbio, Libertà, Memoria e Creazione — sono prospettive immaginate per il dialogo, non citazioni di persone reali o simulazioni dichiarate autentiche.",
+  "method": "Scegli un capitolo per interesse, non per presunto livello morale. Leggi la lezione, esamina l’esempio fittizio, ascolta le tre prospettive, poi scegli un’attività. Il primo livello usa parole semplici; il quinto porta a creare una risorsa utile per altri. I livelli sono profondità del compito, non categorie di persone. Non occorre completare tutti i livelli.\n\nPuoi usare esempi inventati, senza raccontare esperienze intime. Le attività di ricerca online possono essere svolte con fonti cartacee equivalenti o sospese in assenza di accesso; la lettura del manuale e le attività senza ricerca sono offline. Per i più giovani: preferire il livello introduttivo, esempi non sensibili e un adulto di fiducia. Per gruppi e scuole: partecipazione volontaria, nessun diario obbligatorio, nessun dato sensibile raccolto e nessun giudizio sulla persona. Per persone con bisogni diversi: offrire lettura ad alta voce, testo a grandezza adattabile, più tempo, supporto o la scelta di non svolgere il compito.\n\nIl progetto non è stato ancora validato con studi sugli esiti educativi. Prima dell’uso in ambito istituzionale servono revisione pedagogica e adeguamento al contesto.",
+  "areas": [
+    {
+      "id": "I",
+      "name": "La persona"
+    },
+    {
+      "id": "II",
+      "name": "La libertà materiale"
+    },
+    {
+      "id": "III",
+      "name": "La libertà del pensiero"
+    },
+    {
+      "id": "IV",
+      "name": "La relazione"
+    },
+    {
+      "id": "V",
+      "name": "La vita e la cultura"
+    },
+    {
+      "id": "VI",
+      "name": "Il mondo comune"
+    }
+  ],
+  "levels": [
+    {
+      "id": "01",
+      "name": "Scoprire"
+    },
+    {
+      "id": "02",
+      "name": "Comprendere"
+    },
+    {
+      "id": "03",
+      "name": "Praticare"
+    },
+    {
+      "id": "04",
+      "name": "Approfondire"
+    },
+    {
+      "id": "05",
+      "name": "Contribuire"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "UM-01",
+      "area": "I",
+      "title": "Dignità: valere prima di riuscire",
+      "motto": "Il valore di una persona non è un prezzo, un titolo o un risultato.",
+      "lesson": [
+        "Un essere umano non deve conquistare il diritto a essere trattato con rispetto. Si possono criticare azioni, decisioni e idee, mantenendo distinta la persona che le ha compiute. Questa distinzione permette di prendere sul serio gli errori senza trasformarli in identità definitive.",
+        "La dignità non implica che tutti possiedano le medesime capacità, né che ogni opinione sia corretta. Implica che nessuno sia ridotto alla sua utilità per gli altri. Una società che protegge chi ha meno forza, denaro o voce rende più reale la libertà di tutti. Il rispetto richiede anche condizioni materiali e possibilità di partecipazione."
+      ],
+      "concepts": [
+        "Dignità",
+        "Pari valore",
+        "Differenza tra persona e azione",
+        "Rispetto"
+      ],
+      "example": "In un gruppo una persona non riesce a completare il compito. Si può descrivere ciò che manca, chiedere cosa la ostacola e ridefinire il lavoro, senza chiamarla inutile.",
+      "voices": [
+        {
+          "voice": "Cura",
+          "text": "Una persona non coincide con il suo errore."
+        },
+        {
+          "voice": "Ragione",
+          "text": "Possiamo comunque chiedere responsabilità per il danno."
+        },
+        {
+          "voice": "Libertà",
+          "text": "Facciamo spazio alla correzione senza togliere la dignità."
+        }
+      ],
+      "caution": "Non usare la dignità per negare un danno o imporre la riconciliazione.",
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-01-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Pensa a una situazione in cui ti sei sentito rispettato. Quale gesto concreto ha fatto la differenza?",
+          "evidence": "Nomina un gesto, non una qualità astratta."
+        },
+        {
+          "id": "UM-01-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Riscrivi «sei incapace» come descrizione osservabile di un comportamento e richiesta precisa.",
+          "evidence": "La nuova frase non etichetta la persona."
+        },
+        {
+          "id": "UM-01-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "In una conversazione, lascia finire chi parla e verifica di aver compreso prima di rispondere.",
+          "evidence": "Annota che cosa hai capito e che cosa rimane incerto."
+        },
+        {
+          "id": "UM-01-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta merito e pari dignità in un caso di accesso a un servizio essenziale.",
+          "evidence": "Distingui risorse limitate, diritti e criteri contestabili."
+        },
+        {
+          "id": "UM-01-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara una scheda contro l’umiliazione per un gruppo, scuola o luogo di lavoro. Chiedi una revisione volontaria.",
+          "evidence": "La scheda contiene esempi, alternative e un modo per segnalare problemi."
+        }
+      ]
+    },
+    {
+      "id": "UM-02",
+      "area": "I",
+      "title": "Il corpo e le condizioni per vivere",
+      "motto": "Il corpo ha bisogni: prendersene cura non è un lusso.",
+      "lesson": [
+        "La libertà richiede un corpo che possa essere nutrito, curato, protetto e riposato. Non è ragionevole chiedere a qualcuno di superare con la sola volontà fame, malattia, disabilità o mancanza di alloggio. Chiedere aiuto e utilizzare servizi accessibili sono forme di autonomia, non fallimenti.",
+        "Riconoscere i limiti del corpo significa distinguere la sua cura dal desiderio di esibirlo. Il riposo, il tempo libero e l'adattamento delle attività alle possibilità individuali hanno valore anche quando non producono denaro. Gli obiettivi devono essere realistici e scelti dalla persona, senza paragoni coercitivi."
+      ],
+      "concepts": [
+        "Bisogni essenziali",
+        "Salute",
+        "Riposo",
+        "Accessibilità",
+        "Sicurezza"
+      ],
+      "example": "Una persona vorrebbe leggere e partecipare a un corso, ma ha dolore o stanchezza. Può usare audio, pause, un ambiente accessibile o supporto umano, invece di sentirsi obbligata a seguire il ritmo altrui.",
+      "voices": [
+        {
+          "voice": "Cura",
+          "text": "Di che cosa hai bisogno per stare al sicuro oggi?"
+        },
+        {
+          "voice": "Ragione",
+          "text": "Quale attività può essere adattata alle risorse reali?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Riposarsi o chiedere assistenza è una scelta legittima."
+        }
+      ],
+      "caution": "Non sospendere terapie, non modificare farmaci o alimentazione sulla base del notebook; per problemi di salute consulta professionisti qualificati.",
+      "sources": [
+        "DU",
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-02-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Elenca tre cose che aiutano il corpo nella vita quotidiana.",
+          "evidence": "Indica almeno un bisogno e un aiuto possibile."
+        },
+        {
+          "id": "UM-02-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Separa in una giornata immaginaria bisogni essenziali, preferenze e obblighi esterni.",
+          "evidence": "Individua una condizione che non dovrebbe essere sacrificata."
+        },
+        {
+          "id": "UM-02-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Scegli un adattamento semplice e sicuro: una pausa, maggiore comodità o un aiuto accessibile.",
+          "evidence": "Descrivi l’adattamento e verifica se è stato utile."
+        },
+        {
+          "id": "UM-02-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Analizza perché una stessa routine può essere possibile per una persona e difficile per un’altra.",
+          "evidence": "Considera salute, ambiente, risorse e accessibilità."
+        },
+        {
+          "id": "UM-02-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Crea una guida di accessibilità per una breve attività formativa.",
+          "evidence": "Offre almeno due modalità e non richiede informazioni mediche private."
+        }
+      ]
+    },
+    {
+      "id": "UM-03",
+      "area": "I",
+      "title": "Emozioni: ascoltare senza obbedire a tutto",
+      "motto": "Sentire è reale; interpretare ciò che si sente richiede attenzione.",
+      "lesson": [
+        "Un'emozione può segnalare una situazione importante, ma non stabilisce automaticamente che la nostra interpretazione sia vera. La rabbia può accompagnare un torto reale o un equivoco; la tristezza può indicare una perdita, un bisogno di riposo o molte altre cose. Nominare ciò che si prova senza trasformarlo subito in un'accusa permette di scegliere meglio l'azione successiva.",
+        "Non esiste un obbligo di essere sempre sereni. Si può avere bisogno di sostegno, tempo e protezione. L'obiettivo educativo è acquisire un linguaggio per descrivere l'esperienza, non controllare o cancellare ogni emozione. Una decisione urgente di sicurezza va distinta da una scelta che può essere rinviata."
+      ],
+      "concepts": [
+        "Emozioni",
+        "Interpretazione",
+        "Impulso",
+        "Scelta",
+        "Aiuto"
+      ],
+      "example": "Dopo un messaggio senza risposta, qualcuno teme di non essere più apprezzato. Il fatto è il messaggio senza risposta; la spiegazione non è ancora nota.",
+      "voices": [
+        {
+          "voice": "Cura",
+          "text": "Quello che provi merita attenzione."
+        },
+        {
+          "voice": "Dubbio",
+          "text": "Quale parte della storia hai verificato?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Puoi scegliere un gesto rispettoso invece di agire sull’impulso."
+        }
+      ],
+      "caution": "Non chiedere a chi è in sofferenza di gestirla da solo. Si può saltare l’esercizio e rivolgersi a una persona fidata o a un professionista.",
+      "sources": [
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-03-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Nomina un’emozione che riconosci facilmente e un possibile bisogno associato.",
+          "evidence": "Non trasformare il bisogno in certezza sulla causa."
+        },
+        {
+          "id": "UM-03-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Scrivi tre colonne: fatto osservato, interpretazione, emozione. Usa un esempio neutro.",
+          "evidence": "Le tre colonne restano distinguibili."
+        },
+        {
+          "id": "UM-03-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Prima di inviare un messaggio non urgente in un momento di tensione, prova a rileggere il testo e togli le accuse non verificate.",
+          "evidence": "Confronta le due formulazioni."
+        },
+        {
+          "id": "UM-03-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Esamina come cultura, stanchezza e informazioni mancanti cambiano l’interpretazione della stessa scena.",
+          "evidence": "Formula almeno due spiegazioni alternative."
+        },
+        {
+          "id": "UM-03-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Crea un esercizio facoltativo di alfabetizzazione emotiva, non diagnostico.",
+          "evidence": "Include diritto di non condividere e indicazioni per cercare supporto."
+        }
+      ]
+    },
+    {
+      "id": "UM-04",
+      "area": "I",
+      "title": "Paura, incertezza e cambiamento",
+      "motto": "Il coraggio è scegliere con la paura presente, quando è ragionevolmente sicuro.",
+      "lesson": [
+        "La paura non va trattata come una nemica da eliminare. A volte segnala un pericolo concreto; altre volte esprime l'incertezza di un cambiamento. La prima domanda è se occorra mettersi in sicurezza, la seconda quali informazioni manchino. Non bisogna confondere coraggio con esposizione imprudente al rischio.",
+        "Quando un problema sembra totale, può essere utile separare ciò che si può fare ora, ciò che dipende da altri e ciò che resta ignoto. Una scelta reversibile consente di imparare senza dover decidere tutto in anticipo. L'esistenza di risorse economiche e di persone affidabili può cambiare molto le opzioni disponibili: non tutto dipende dalla volontà individuale."
+      ],
+      "concepts": [
+        "Rischio",
+        "Incertezza",
+        "Prudenza",
+        "Opzioni",
+        "Resilienza"
+      ],
+      "example": "Una persona esita a iniziare un corso. Può informarsi sui costi, provare una lezione gratuita e decidere dopo, senza impegnare denaro che serve a bisogni essenziali.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Qual è il rischio concreto?"
+        },
+        {
+          "voice": "Cura",
+          "text": "Quale sostegno riduce il peso della decisione?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Scegli un passo che puoi interrompere."
+        }
+      ],
+      "caution": "In presenza di pericolo, violenza o forte sofferenza, la priorità è la sicurezza e il sostegno competente, non l’esercizio di coraggio.",
+      "sources": [
+        "OMS",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-04-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Ricorda un cambiamento piccolo e sicuro. Che cosa lo rendeva difficile?",
+          "evidence": "Distingui un ostacolo reale da un’informazione mancante."
+        },
+        {
+          "id": "UM-04-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Disegna tre cerchi: posso influire, dipende anche dagli altri, non so ancora. Colloca un problema non urgente.",
+          "evidence": "Identifica una domanda da verificare."
+        },
+        {
+          "id": "UM-04-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Sperimenta una piccola scelta reversibile e concorda una condizione per interromperla.",
+          "evidence": "Annota esito, limite e possibilità di ritorno."
+        },
+        {
+          "id": "UM-04-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta il costo di non agire con quello di un’azione prudente.",
+          "evidence": "Valuta conseguenze, probabilità qualitative e risorse disponibili, senza fingere certezze."
+        },
+        {
+          "id": "UM-04-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara una scheda di decisione per cambiamenti quotidiani con spazio per chiedere aiuto.",
+          "evidence": "Contiene opzioni, rischi e condizione di arresto."
+        }
+      ]
+    },
+    {
+      "id": "UM-05",
+      "area": "I",
+      "title": "Senso, valori e identità personale",
+      "motto": "Non devi diventare la persona che gli altri avevano previsto.",
+      "lesson": [
+        "Una vita significativa non ha un'unica forma. Per qualcuno è la cura di una famiglia, per altri l'arte, il lavoro, la fede, la conoscenza o un impegno collettivo. I valori indicano come vorremmo agire; gli obiettivi descrivono risultati che possiamo raggiungere, modificare o abbandonare. Non tutti i valori sono compatibili in ogni situazione.",
+        "L'identità comprende appartenenze e scelte, ma resta aperta alla revisione. Cambiare opinione, mestiere o progetto non cancella il passato. Quando desideri diversi entrano in conflitto, è utile nominare la tensione e valutare una soluzione che non richieda di disprezzare una parte di sé. Nessun sistema educativo dovrebbe imporre il senso della vita."
+      ],
+      "concepts": [
+        "Valori",
+        "Identità",
+        "Motivazione",
+        "Conflitti interiori",
+        "Autonomia"
+      ],
+      "example": "Una persona vuole dedicarsi alla creatività e allo stesso tempo garantire stabilità economica. Può riservare tempo all’arte, mantenendo le risorse necessarie alla sicurezza.",
+      "voices": [
+        {
+          "voice": "Creazione",
+          "text": "Che cosa vorresti rendere possibile?"
+        },
+        {
+          "voice": "Ragione",
+          "text": "Quali condizioni servono per riuscirci?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Puoi modificare anche ciò che oggi ritieni importante."
+        }
+      ],
+      "caution": "Non interpretare l’incertezza sul senso della vita come colpa o diagnosi; in caso di grave sofferenza cerca supporto.",
+      "sources": [
+        "DU",
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-05-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Scegli tre qualità che vorresti esprimere con i tuoi gesti, non con i tuoi beni.",
+          "evidence": "Associa a ciascuna un’azione."
+        },
+        {
+          "id": "UM-05-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui un valore, un obiettivo e un’abitudine.",
+          "evidence": "Mostra come possono cambiare indipendentemente."
+        },
+        {
+          "id": "UM-05-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Dedica un breve spazio a un valore scelto, compatibile con i tuoi obblighi.",
+          "evidence": "Descrivi cosa è accaduto, senza darti un voto."
+        },
+        {
+          "id": "UM-05-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Esamina un conflitto fra due valori, come autonomia e solidarietà.",
+          "evidence": "Costruisci almeno due compromessi e riconosci il loro costo."
+        },
+        {
+          "id": "UM-05-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Scrivi una carta personale provvisoria di cinque principi, con una data di revisione.",
+          "evidence": "Include il diritto di cambiare idea."
+        }
+      ]
+    },
+    {
+      "id": "UM-06",
+      "area": "II",
+      "title": "Il bisogno, il desiderio e il senso del sufficiente",
+      "motto": "Avere abbastanza per vivere; non aver bisogno di possedere per valere.",
+      "lesson": [
+        "La libertà materiale inizia dalla sicurezza: cibo, casa, cure, energia, vestiti, strumenti necessari e protezione da imprevisti. La povertà restringe le possibilità, e non va romanticizzata. Una volta tutelati i bisogni, possiamo osservare i desideri: alcuni esprimono gioia, cultura o un progetto; altri nascono dal confronto sociale, dalla pubblicità o dalla paura di sentirsi esclusi.",
+        "Il sufficiente non è una quantità universale. Dipende da salute, responsabilità familiari, luogo, lavoro e preferenze. La domanda non è quanto poco si riesca a possedere, ma quali oggetti e risorse rendano la propria vita più libera. Anche un oggetto costoso può avere un valore reale; rinunciarvi non è obbligatorio. Scegliere con consapevolezza significa anche saper dire «non ora»."
+      ],
+      "concepts": [
+        "Sufficienza",
+        "Bisogni",
+        "Desideri",
+        "Pressione sociale",
+        "Piacere"
+      ],
+      "example": "Una persona desidera cambiare un telefono ancora funzionante. Confronta le funzioni che le servono, il piacere del nuovo, le pressioni pubblicitarie e il costo. Può acquistarlo, aspettare o riparare il precedente.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Questo oggetto quale problema risolve?"
+        },
+        {
+          "voice": "Cura",
+          "text": "Potrebbe anche dare gioia senza risolvere un problema."
+        },
+        {
+          "voice": "Libertà",
+          "text": "Posso decidere senza dover dimostrare qualcosa agli altri."
+        }
+      ],
+      "caution": "Non fare decluttering di beni essenziali, affettivi, medici o utili al lavoro per seguire un ideale di purezza.",
+      "sources": [
+        "DU",
+        "FIN",
+        "MIL",
+        "ENV"
+      ],
+      "activities": [
+        {
+          "id": "UM-06-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Scegli un oggetto. È utile, piacevole, necessario o legato a un ricordo? Può appartenere a più categorie.",
+          "evidence": "Riconosci almeno un valore concreto."
+        },
+        {
+          "id": "UM-06-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Scrivi bisogni protetti e desideri flessibili per un bilancio immaginario.",
+          "evidence": "I bisogni restano finanziati per primi."
+        },
+        {
+          "id": "UM-06-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Per un acquisto non urgente, prova a registrare motivo e costo, poi rivaluta in un momento scelto.",
+          "evidence": "Descrivi la decisione, anche se acquisti."
+        },
+        {
+          "id": "UM-06-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Analizza come pubblicità, reddito, disabilità e disponibilità locale influenzano ciò che è «sufficiente».",
+          "evidence": "Evita di imporre lo stesso standard a tutti."
+        },
+        {
+          "id": "UM-06-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Progetta un laboratorio sul consumo consapevole che non colpevolizzi né richieda spese.",
+          "evidence": "Prevede esempi di diversa disponibilità economica."
+        }
+      ]
+    },
+    {
+      "id": "UM-07",
+      "area": "II",
+      "title": "Il denaro che non misura la persona",
+      "motto": "Il denaro è uno strumento di scelta, non un certificato di valore umano.",
+      "lesson": [
+        "Il denaro permette di ottenere beni e servizi, rispettare impegni e affrontare rischi. Averne abbastanza accresce spesso le possibilità concrete; possederne di più non dimostra bontà, intelligenza o diritto di decidere per altri. La libertà economica ha una dimensione individuale e una collettiva, fatta di lavoro dignitoso, diritti, servizi e accesso alle opportunità.",
+        "Un bilancio semplice registra entrate disponibili, spese essenziali, obblighi, spese flessibili e una possibile riserva. Se le risorse non bastano per i bisogni, non si tratta di una mancanza di disciplina da correggere con privazioni: occorre cercare sostegno, rivedere gli impegni e informarsi sui servizi disponibili. Non esiste una percentuale obbligatoria di risparmio adatta a ogni situazione."
+      ],
+      "concepts": [
+        "Reddito",
+        "Bilancio",
+        "Prezzo",
+        "Valore",
+        "Riserva",
+        "Opportunità"
+      ],
+      "example": "Esempio fittizio: entrate 1.800; essenziali 1.250; obblighi 250; margine 300. Il margine non è automaticamente tutto disponibile: possono esserci costi irregolari da prevedere.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Conosciamo le cifre e le scadenze."
+        },
+        {
+          "voice": "Cura",
+          "text": "Proteggiamo casa, salute e dignità."
+        },
+        {
+          "voice": "Libertà",
+          "text": "La scelta sul margine rimane della persona."
+        }
+      ],
+      "caution": "Attività di alfabetizzazione, non consiglio finanziario individuale. Non investire, donare o trasferire risorse sulla base di questo esercizio.",
+      "sources": [
+        "FIN",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-07-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Indica una cosa importante che il denaro può comprare e una che non misura.",
+          "evidence": "Separa prezzo e valore."
+        },
+        {
+          "id": "UM-07-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Calcola il margine dell’esempio: 1.800 − 1.250 − 250.",
+          "evidence": "Ottieni 300 e nomina un costo non mensile da considerare."
+        },
+        {
+          "id": "UM-07-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Crea, se lo desideri, un bilancio privato o usa cifre inventate.",
+          "evidence": "Separa essenziali, obblighi, flessibili e irregolari."
+        },
+        {
+          "id": "UM-07-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta due bilanci con identico reddito ma affitto, salute e responsabilità differenti.",
+          "evidence": "Spiega perché una regola di risparmio unica sarebbe inadeguata."
+        },
+        {
+          "id": "UM-07-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara un modello di bilancio stampabile senza chiedere nomi, conti o credenziali.",
+          "evidence": "È riutilizzabile offline e rimanda a servizi qualificati quando serve."
+        }
+      ]
+    },
+    {
+      "id": "UM-08",
+      "area": "II",
+      "title": "Debito, obblighi e capacità di scegliere",
+      "motto": "Un impegno economico va compreso prima di diventare una prigione.",
+      "lesson": [
+        "Un debito può finanziare un bisogno o un progetto utile. Può anche ridurre le opzioni future, perché una parte del reddito dovrà essere destinata a rimborsi. Per comprenderlo non basta guardare una rata: occorre considerare capitale, interessi, spese, durata, condizioni di modifica e conseguenze di ritardi. I contratti e le regole cambiano secondo il paese e la situazione.",
+        "La pressione economica non va confusa con una colpa morale. Se gli impegni superano la capacità di pagamento, è prudente procurarsi documenti, costruire un quadro completo e cercare consulenza qualificata. Una soluzione sostenibile deve proteggere i bisogni essenziali e rispettare gli obblighi legali. Non si liberano le persone insegnando loro a nascondere beni o a ignorare scadenze."
+      ],
+      "concepts": [
+        "Debito",
+        "Interesse",
+        "Scadenze",
+        "Rischio",
+        "Diritti",
+        "Negoziazione"
+      ],
+      "example": "Esempio semplificato: 12 rate da 90 più 40 di spese iniziali costano 1.120. Se il capitale ricevuto è 1.000, la differenza è 120; questo non è il tasso annuo effettivo.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Quanto costa tutto, non solo il primo mese?"
+        },
+        {
+          "voice": "Cura",
+          "text": "Quali bisogni rischiano di restare scoperti?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Informarsi e chiedere un accordo sostenibile è legittimo."
+        }
+      ],
+      "caution": "Non è consulenza legale o di ristrutturazione del debito. Non ignorare avvisi, non occultare beni; verifica i diritti con servizi competenti.",
+      "sources": [
+        "FIN",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-08-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Perché promettere denaro futuro può limitare scelte future?",
+          "evidence": "Fornisci un esempio non personale."
+        },
+        {
+          "id": "UM-08-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Calcola 12 × 90 + 40 e la differenza con 1.000.",
+          "evidence": "Ottieni 1.120 e 120, distinguendo costo totale da tasso."
+        },
+        {
+          "id": "UM-08-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Fai una checklist anonima delle informazioni da chiedere prima di un impegno.",
+          "evidence": "Comprende costo, durata, scadenze, ritardi e alternative."
+        },
+        {
+          "id": "UM-08-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta due offerte fittizie con rate e durate diverse.",
+          "evidence": "Valuta costo totale, sostenibilità e vincoli senza raccomandare un prodotto."
+        },
+        {
+          "id": "UM-08-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Costruisci un foglio di preparazione per un colloquio con un consulente.",
+          "evidence": "Nessun dato sensibile obbligatorio; spazio per documenti e domande."
+        }
+      ]
+    },
+    {
+      "id": "UM-09",
+      "area": "II",
+      "title": "Lavoro, tempo e ricchezza invisibile",
+      "motto": "Il tempo di una persona merita rispetto anche quando non è venduto.",
+      "lesson": [
+        "Il lavoro retribuito è una fonte di reddito, autonomia e spesso significato. Altre attività indispensabili, come occuparsi di una persona, imparare o contribuire alla comunità, possono non ricevere una retribuzione adeguata. La misura del salario non esaurisce il valore del tempo umano.",
+        "È utile riconoscere il costo complessivo di un impegno: ore, spostamenti, recupero, responsabilità e opportunità perse. Non tutti possono scegliere liberamente il lavoro o ridurre l'orario. Politiche, servizi e contratti contribuiscono a rendere possibile il riposo. Il progetto non invita ad abbandonare un reddito necessario; invita a considerare anche il valore delle ore dedicate alla vita."
+      ],
+      "concepts": [
+        "Lavoro dignitoso",
+        "Tempo libero",
+        "Cura",
+        "Competenze",
+        "Limiti"
+      ],
+      "example": "Un incarico aggiuntivo porta 60 per quattro ore di lavoro più due di viaggio. Il ricavo lordo per ora complessiva è 10, prima di spese e tasse. La decisione dipende anche dai bisogni e dalle alternative.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Consideriamo il tempo totale e i costi."
+        },
+        {
+          "voice": "Cura",
+          "text": "Chi sostiene il lavoro non pagato?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Il riposo non deve essere giustificato da maggiore produttività."
+        }
+      ],
+      "caution": "Non presumere che tutti abbiano il potere contrattuale di rifiutare un incarico.",
+      "sources": [
+        "DU",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-09-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Quali attività hanno valore anche se non sono pagate?",
+          "evidence": "Nomina due esempi."
+        },
+        {
+          "id": "UM-09-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Calcola il ricavo lordo orario dell’esempio.",
+          "evidence": "Ottieni 10 per ora e distingui il lordo dal netto."
+        },
+        {
+          "id": "UM-09-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Osserva una giornata, se vuoi. Distingui obblighi, cura, recupero e tempo scelto.",
+          "evidence": "Identifica un piccolo margine senza sacrificare necessità."
+        },
+        {
+          "id": "UM-09-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta due lavori ipotetici considerando sicurezza, orari, salute, spese, diritti e interesse.",
+          "evidence": "Non ridurre la scelta al solo salario."
+        },
+        {
+          "id": "UM-09-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara una scheda che valorizzi il lavoro invisibile in un gruppo.",
+          "evidence": "Include ascolto delle persone coinvolte e nessuna pressione al lavoro gratuito."
+        }
+      ]
+    },
+    {
+      "id": "UM-10",
+      "area": "II",
+      "title": "Possedere, riparare, condividere",
+      "motto": "La libertà di usare una cosa può valere più della necessità di averla.",
+      "lesson": [
+        "Un oggetto offre una funzione, un piacere o un legame. Per alcune funzioni è necessario possederlo: ad esempio uno strumento di lavoro quotidiano o un ausilio personale. Per altre può bastare prenderlo in prestito, condividerlo o utilizzare un servizio. Riparare può conservare valore, ma non ogni riparazione è sicura o conveniente.",
+        "Quando scegliamo un bene consideriamo prezzo, manutenzione, durata, costo di uscita, possibilità di riparazione e condizioni di accesso. Anche il tempo e il trasporto contano. La condivisione richiede fiducia e regole chiare; non significa che gli altri abbiano diritto ai nostri beni. I cambiamenti nei prodotti e nelle infrastrutture, oltre alle azioni individuali, rendono possibile una vita più sostenibile."
+      ],
+      "concepts": [
+        "Possesso",
+        "Uso",
+        "Manutenzione",
+        "Condivisione",
+        "Durabilità",
+        "Consumo"
+      ],
+      "example": "Per un attrezzo utilizzato una volta l’anno, si confrontano noleggio, prestito e acquisto. Per un ausilio usato tutti i giorni, invece, continuità e affidabilità possono rendere il possesso preferibile.",
+      "voices": [
+        {
+          "voice": "Creazione",
+          "text": "Potremmo ripararlo invece di sostituirlo."
+        },
+        {
+          "voice": "Ragione",
+          "text": "Verifichiamo sicurezza, costo e durata."
+        },
+        {
+          "voice": "Libertà",
+          "text": "La condivisione deve essere volontaria."
+        }
+      ],
+      "caution": "Non smontare apparecchi pericolosi o donare beni necessari. Nessun obbligo di rinunciare al comfort o ai ricordi.",
+      "sources": [
+        "ENV",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-10-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Trova un oggetto che usi spesso e uno che usi raramente.",
+          "evidence": "Descrivi le loro funzioni, senza giudicarli."
+        },
+        {
+          "id": "UM-10-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Confronta costo di acquisto, manutenzione e prestito di un oggetto immaginario.",
+          "evidence": "Include il tempo e le condizioni di accesso."
+        },
+        {
+          "id": "UM-10-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Prova una riparazione semplice e sicura o informati presso un servizio di riparazione.",
+          "evidence": "Documenta risultato, costo e limiti."
+        },
+        {
+          "id": "UM-10-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Valuta vantaggi e rischi di una biblioteca degli oggetti: disponibilità, responsabilità, igiene, accessibilità.",
+          "evidence": "Riconosci quando il possesso personale serve."
+        },
+        {
+          "id": "UM-10-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Progetta una piccola iniziativa volontaria di prestito o riuso.",
+          "evidence": "Regole di consenso, sicurezza, restituzione e possibilità di non partecipare."
+        }
+      ]
+    },
+    {
+      "id": "UM-11",
+      "area": "III",
+      "title": "Libertà di pensare e diritto al dubbio",
+      "motto": "Una convinzione è più libera quando può essere messa in discussione.",
+      "lesson": [
+        "Pensare liberamente non significa rifiutare ogni autorità o credere che tutte le opinioni siano ugualmente fondate. Significa poter chiedere ragioni, leggere prospettive diverse, cambiare idea e dissentire senza essere umiliati. L'esperienza di un esperto è preziosa, ma il suo prestigio non rende vera qualunque affermazione.",
+        "Le domande migliori sono spesso quelle che rendono esplicito il problema. Che cosa intendo con questa parola? Quale evidenza mi convincerebbe? Esiste un'alternativa? Non occorre risolvere ogni dubbio prima di agire: per decisioni urgenti usiamo le informazioni migliori disponibili e riconosciamo il grado di incertezza. Il diritto al dissenso convive con la responsabilità per le conseguenze delle proprie azioni."
+      ],
+      "concepts": [
+        "Libertà di coscienza",
+        "Domanda",
+        "Dissenso",
+        "Revisione",
+        "Pluralità"
+      ],
+      "example": "Un gruppo sostiene che un metodo sia l’unico efficace. Una persona chiede quali risultati siano stati confrontati e con quali alternative, senza screditare il lavoro di chi lo propone.",
+      "voices": [
+        {
+          "voice": "Dubbio",
+          "text": "E se la nostra idea preferita fosse sbagliata?"
+        },
+        {
+          "voice": "Ragione",
+          "text": "Cerchiamo una prova che potrebbe distinguerla dall’alternativa."
+        },
+        {
+          "voice": "Libertà",
+          "text": "Nessuno deve fingere di essere d’accordo."
+        }
+      ],
+      "caution": "Non usare il dubbio per negare senza prove conoscenze ben consolidate o per imporre un sospetto permanente.",
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-11-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Formula una domanda su una convinzione quotidiana innocua.",
+          "evidence": "La domanda non è un’accusa."
+        },
+        {
+          "id": "UM-11-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui opinione, esperienza ed evidenza in un breve esempio.",
+          "evidence": "Spiega quale tipo di affermazione è verificabile."
+        },
+        {
+          "id": "UM-11-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Leggi una posizione ben argomentata diversa dalla tua su un tema non sensibile. Riassumila fedelmente.",
+          "evidence": "Il riassunto è riconoscibile da chi la sostiene."
+        },
+        {
+          "id": "UM-11-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Costruisci la migliore obiezione a una tua ipotesi e descrivi quale prova cambierebbe il giudizio.",
+          "evidence": "L’ipotesi non è protetta da ogni possibile esito."
+        },
+        {
+          "id": "UM-11-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Scrivi regole per un circolo di discussione dove il dissenso è ammesso.",
+          "evidence": "Prevede fonti, turni, diritto di uscita e tutela da offese."
+        }
+      ]
+    },
+    {
+      "id": "UM-12",
+      "area": "III",
+      "title": "Prove, fonti e coraggio di correggersi",
+      "motto": "Una risposta convincente non è necessariamente una risposta vera.",
+      "lesson": [
+        "Una buona ricerca distingue le osservazioni dalle conclusioni. Chi ha prodotto una notizia? Quando? Qual è la fonte originaria? Una serie di articoli che ripete lo stesso comunicato non rappresenta una serie di conferme indipendenti. Anche una fotografia o un grafico può essere autentico ma fuori contesto.",
+        "Il metodo qui proposto usa tre verifiche: separare ciò che è documentato da ciò che si deduce; cercare un controllo indipendente quando possibile; indicare che cosa smentirebbe una conclusione. Se una fonte manca, si scrive che non è stata trovata, senza concludere che non esista. Correggere una spiegazione alla luce di nuovi dati è un risultato positivo, non una sconfitta."
+      ],
+      "concepts": [
+        "Fatto",
+        "Inferenza",
+        "Ipotesi",
+        "Non noto",
+        "Verifica indipendente",
+        "Falsificabilità"
+      ],
+      "example": "Due siti affermano che una biblioteca chiuderà e citano lo stesso post. Prima di considerare confermata la notizia, si cerca un avviso della biblioteca o un’altra fonte indipendente.",
+      "voices": [
+        {
+          "voice": "Dubbio",
+          "text": "Da dove arriva questa affermazione?"
+        },
+        {
+          "voice": "Ragione",
+          "text": "Quante fonti sono davvero indipendenti?"
+        },
+        {
+          "voice": "Memoria",
+          "text": "Registriamo la correzione senza cancellare la storia."
+        }
+      ],
+      "caution": "Una verifica dei metadati o degli hash non dimostra che un contenuto sia vero.",
+      "sources": [
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-12-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Classifica «ho visto il cartello» e «la biblioteca chiuderà per sempre».",
+          "evidence": "Distingui osservazione da ipotesi."
+        },
+        {
+          "id": "UM-12-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Scegli un’affermazione neutra e ricostruisci la catena delle fonti.",
+          "evidence": "Individua origine, data e dipendenze."
+        },
+        {
+          "id": "UM-12-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Verifica una notizia locale non urgente con due fonti realmente distinte, o dichiara il limite.",
+          "evidence": "Registra link e data; nessuna fonte inventata."
+        },
+        {
+          "id": "UM-12-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Per una conclusione importante, scrivi prove favorevoli, contrarie, incognite e condizione di revisione.",
+          "evidence": "Definisci un esito che porterebbe a cambiare idea."
+        },
+        {
+          "id": "UM-12-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara una scheda pubblica di verifica, senza dati personali, e richiedi controllo indipendente.",
+          "evidence": "Mostra il registro delle correzioni."
+        }
+      ]
+    },
+    {
+      "id": "UM-13",
+      "area": "III",
+      "title": "Pubblicità, conformismo e manipolazione",
+      "motto": "Prima di condividere o comprare, chiediti chi trae vantaggio dalla tua attenzione.",
+      "lesson": [
+        "Le persone cercano conferme, utilizzano scorciatoie e si affidano a chi ritengono credibile. Sono meccanismi comuni, non prove di stupidità. Un messaggio può sfruttare urgenza, paura, ripetizione, prestigio o desiderio di appartenenza. Ciò non rende ingannevole ogni pubblicità o ogni opinione diffusa; occorre osservare affermazioni verificabili e incentivi.",
+        "La capacità di sospendere una decisione non urgente restituisce spazio alla scelta. Si può distinguere la promessa di un prodotto dalla sua funzione, verificare una cifra, cercare il contesto di un video e confrontare fonti. Se un messaggio riguarda pericolo o truffa, conviene usare canali ufficiali indipendenti invece dei collegamenti ricevuti."
+      ],
+      "concepts": [
+        "Bias",
+        "Pressione sociale",
+        "Pubblicità",
+        "Disinformazione",
+        "Attenzione"
+      ],
+      "example": "Un annuncio promette un risparmio «solo oggi» e mostra molte recensioni. Il lettore verifica prezzo complessivo, condizioni, reputazione e reale necessità prima di acquistare.",
+      "voices": [
+        {
+          "voice": "Dubbio",
+          "text": "Quale emozione vuole provocare questo messaggio?"
+        },
+        {
+          "voice": "Ragione",
+          "text": "Quale affermazione possiamo controllare?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Non siamo obbligati a reagire alla fretta altrui."
+        }
+      ],
+      "caution": "Non diffondere accuse contro individui senza prove; non interagire con link sospetti per fare un esercizio.",
+      "sources": [
+        "MIL",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-13-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Osserva una pubblicità innocua. Qual è la promessa e quale emozione evoca?",
+          "evidence": "Separa promessa da fatto."
+        },
+        {
+          "id": "UM-13-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Individua un esempio di prova sociale, urgenza o prestigio.",
+          "evidence": "Spiega perché non basta a dimostrare qualità."
+        },
+        {
+          "id": "UM-13-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Per una comunicazione non urgente, verifica una promessa tramite una fonte indipendente prima di condividerla.",
+          "evidence": "Annota cosa hai trovato o non trovato."
+        },
+        {
+          "id": "UM-13-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta due titoli sullo stesso evento. Identifica selezione dei fatti, lessico, incentivi e informazioni mancanti.",
+          "evidence": "Non attribuire intenzioni non documentate."
+        },
+        {
+          "id": "UM-13-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Progetta una scheda anti-disinformazione per un gruppo.",
+          "evidence": "Include verifica dell’origine, distinzione fra opinioni e fatti e correzione rispettosa."
+        }
+      ]
+    },
+    {
+      "id": "UM-14",
+      "area": "III",
+      "title": "Scienza, incertezza e responsabilità",
+      "motto": "La ricerca è preziosa anche quando corregge le proprie ipotesi.",
+      "lesson": [
+        "La scienza è un insieme di pratiche per studiare fenomeni, costruire spiegazioni e valutarle. Un singolo esperimento non chiude necessariamente una questione. Contano il disegno dello studio, la qualità delle misure, i confronti, la riproducibilità e l'insieme delle conoscenze disponibili. Correlazione non implica automaticamente causalità.",
+        "Il dubbio scientifico deve essere proporzionato alle prove. Riconoscere che la conoscenza può evolvere non significa trattare ogni teoria come ugualmente probabile. L'originalità di un'idea non la rende valida e il prestigio di un ricercatore non la rende immune alla verifica. I rischi per la salute e per altre persone richiedono competenza, procedure etiche e controlli adeguati."
+      ],
+      "concepts": [
+        "Misura",
+        "Esperimento",
+        "Causalità",
+        "Riproducibilità",
+        "Competenza",
+        "Limiti"
+      ],
+      "example": "In un esempio fittizio si nota che nei giorni con più ombrelli aperti ci sono più pozzanghere. Gli ombrelli e le pozzanghere possono condividere una causa: la pioggia.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Formuliamo una spiegazione controllabile."
+        },
+        {
+          "voice": "Dubbio",
+          "text": "Quale fattore alternativo abbiamo trascurato?"
+        },
+        {
+          "voice": "Cura",
+          "text": "Un esperimento non deve mettere qualcuno in pericolo."
+        }
+      ],
+      "caution": "Non svolgere esperimenti medici, chimici o rischiosi su di sé o altri. Le decisioni sanitarie richiedono fonti cliniche e professionisti.",
+      "sources": [
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-14-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Spiega con parole tue la differenza fra due fenomeni associati e una causa.",
+          "evidence": "Usa un esempio innocuo."
+        },
+        {
+          "id": "UM-14-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Immagina due piante identiche in condizioni diverse. Quali variabili terresti uguali?",
+          "evidence": "Identifica almeno due fattori di confronto."
+        },
+        {
+          "id": "UM-14-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Osserva in sicurezza un fenomeno quotidiano, per esempio il tempo necessario a ordinare una lista con due metodi.",
+          "evidence": "Registra metodo e risultati, senza generalizzare oltre il caso."
+        },
+        {
+          "id": "UM-14-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Leggi l’abstract di uno studio accessibile su un tema non clinico. Distingui domanda, metodo, risultato e limite.",
+          "evidence": "Indica che cosa non permette di concludere."
+        },
+        {
+          "id": "UM-14-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara un protocollo replicabile per un’osservazione innocua.",
+          "evidence": "Include misure, condizioni, dati fittizi di esempio, criteri di correzione e controllo dei rischi."
+        }
+      ]
+    },
+    {
+      "id": "UM-15",
+      "area": "III",
+      "title": "Intelligenza artificiale e sovranità digitale",
+      "motto": "Usa la tecnologia per ampliare le scelte, non per delegare il giudizio.",
+      "lesson": [
+        "Un sistema di IA può aiutare a scrivere, imparare, tradurre e confrontare ipotesi. Può anche produrre errori convincenti, riflettere distorsioni nei dati o rendere difficili da comprendere le proprie risposte. La sua utilità non dimostra coscienza né infallibilità. Le decisioni importanti devono restare attribuibili a persone o istituzioni responsabili.",
+        "La libertà digitale comprende poter capire quali dati vengono richiesti, scegliere alternative, esportare documenti, usare formati aperti e interrompere un servizio. Un diario privato non deve diventare il prezzo da pagare per imparare. Prima di caricare informazioni di altri, verifica il consenso e la necessità. I contributi delle IA devono dichiarare provenienza e limiti ed essere sottoposti a verifica umana."
+      ],
+      "concepts": [
+        "IA",
+        "Errori",
+        "Privacy",
+        "Portabilità",
+        "Trasparenza",
+        "Controllo umano"
+      ],
+      "example": "Un assistente genera la citazione di un libro. L’utente cerca il testo nella fonte, corregge l’attribuzione e conserva una nota che distingue l’output generato dalla prova.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Controlliamo l’affermazione nella fonte."
+        },
+        {
+          "voice": "Cura",
+          "text": "Evitiamo dati personali non necessari."
+        },
+        {
+          "voice": "Libertà",
+          "text": "La persona può spegnere lo strumento e conservare il proprio lavoro."
+        }
+      ],
+      "caution": "Non inserire segreti, credenziali o dati intimi in strumenti non adatti; non usare un’IA come sostituto esclusivo di rapporti umani o consulenti.",
+      "sources": [
+        "MIL",
+        "AI"
+      ],
+      "activities": [
+        {
+          "id": "UM-15-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Indica una cosa che un’IA sa aiutarti a fare e una che deve essere verificata.",
+          "evidence": "Non attribuire infallibilità."
+        },
+        {
+          "id": "UM-15-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Confronta un testo generato e una fonte primaria su un fatto innocuo.",
+          "evidence": "Identifica corrispondenze, errori o incertezze."
+        },
+        {
+          "id": "UM-15-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Esporta un documento di prova in formato aperto e riaprilo offline.",
+          "evidence": "Verifica che il contenuto resti accessibile."
+        },
+        {
+          "id": "UM-15-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Analizza un’applicazione secondo dati richiesti, errori, diritto di contestazione, alternative e costi.",
+          "evidence": "Separa prove osservate e caratteristiche dichiarate."
+        },
+        {
+          "id": "UM-15-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Proponi un esercizio per un assistente IA con fonti, test, limiti e revisore umano.",
+          "evidence": "Il contributo è volontario, verificabile e arrestabile."
+        }
+      ]
+    },
+    {
+      "id": "UM-16",
+      "area": "IV",
+      "title": "Ascolto ed empatia",
+      "motto": "Comprendere una persona comincia dal lasciarle raccontare la propria esperienza.",
+      "lesson": [
+        "L'empatia non è indovinare ciò che l'altro prova. È fare spazio alla sua prospettiva e accettare che possa correggere la nostra interpretazione. Ascoltare richiede tempo, domande non invadenti e la capacità di non trasformare subito il racconto dell'altro nella nostra storia.",
+        "Comprendere non obbliga ad approvare, perdonare o accettare comportamenti dannosi. Si può riconoscere la sofferenza di qualcuno e mantenere confini chiari. Una buona conversazione lascia a ciascuno la possibilità di non rispondere. Il sostegno non dovrebbe dipendere dal fatto che la persona condivida tutte le nostre idee."
+      ],
+      "concepts": [
+        "Ascolto attivo",
+        "Riformulazione",
+        "Empatia",
+        "Prospettiva",
+        "Confini"
+      ],
+      "example": "Un amico parla di una difficoltà. Invece di proporre subito una soluzione, gli chiediamo se desidera essere ascoltato, cercare opzioni o fermare la conversazione.",
+      "voices": [
+        {
+          "voice": "Cura",
+          "text": "Vuoi che ti ascolti o che cerchiamo soluzioni?"
+        },
+        {
+          "voice": "Dubbio",
+          "text": "Potrei avere capito male."
+        },
+        {
+          "voice": "Libertà",
+          "text": "Sei tu a decidere che cosa raccontare."
+        }
+      ],
+      "caution": "Non usare l’ascolto per raccogliere informazioni sensibili o sostituire un supporto professionale.",
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-16-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Come fai a capire se qualcuno vuole parlare?",
+          "evidence": "Indica un modo rispettoso di chiedere."
+        },
+        {
+          "id": "UM-16-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Riformula una frase immaginaria senza aggiungere una diagnosi o un motivo.",
+          "evidence": "Conserva il significato espresso."
+        },
+        {
+          "id": "UM-16-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "In una conversazione volontaria, chiedi all’altro di confermare la tua riformulazione.",
+          "evidence": "Accogli una correzione."
+        },
+        {
+          "id": "UM-16-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Analizza un caso in cui capire e approvare portano a risposte diverse.",
+          "evidence": "Definisci un confine rispettoso e una possibile forma di sostegno."
+        },
+        {
+          "id": "UM-16-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Crea una scheda per facilitare ascolto in coppia o in gruppo.",
+          "evidence": "Prevede consenso, tempo, riservatezza e possibilità di uscire."
+        }
+      ]
+    },
+    {
+      "id": "UM-17",
+      "area": "IV",
+      "title": "Amare senza possedere",
+      "motto": "L’amore non conferisce il diritto di disporre della libertà dell’altro.",
+      "lesson": [
+        "L'amore può essere una relazione profonda, ma non rende una persona proprietà dell'altra. Il desiderio di vicinanza è compatibile con l'esistenza di spazi, amicizie, opinioni e decisioni individuali. La gelosia o il timore della distanza possono essere compresi senza trasformarli in controlli obbligatori o sorveglianza.",
+        "Una relazione sana richiede reciprocità, consenso e possibilità di porre limiti. Nessuno deve meritare affetto rinunciando alla sicurezza, ai propri diritti o alle proprie risorse. Anche la fine di una relazione può essere rispettata senza negare ciò che di importante è stato vissuto. L'obiettivo non è imporre un solo modello affettivo, ma rendere riconoscibili libertà e responsabilità."
+      ],
+      "concepts": [
+        "Affetto",
+        "Autonomia",
+        "Reciprocità",
+        "Fiducia",
+        "Non possesso"
+      ],
+      "example": "Due persone hanno idee diverse sul tempo libero. Possono negoziare momenti insieme e momenti separati, senza richiedere password o prove continue di fedeltà.",
+      "voices": [
+        {
+          "voice": "Cura",
+          "text": "Mi importa della nostra relazione."
+        },
+        {
+          "voice": "Libertà",
+          "text": "Il tuo spazio personale continua a esistere."
+        },
+        {
+          "voice": "Ragione",
+          "text": "Cerchiamo un accordo che entrambi possano rifiutare o rivedere."
+        }
+      ],
+      "caution": "In situazioni di abuso, coercizione o pericolo non imporre il dialogo di coppia: cerca aiuto indipendente e sicurezza.",
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-17-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Elenca due gesti affettuosi che lasciano libertà all’altro.",
+          "evidence": "Non richiedono obbedienza o possesso."
+        },
+        {
+          "id": "UM-17-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui una richiesta, un accordo e un controllo in una scena inventata.",
+          "evidence": "Mostra se è possibile dire no."
+        },
+        {
+          "id": "UM-17-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Formula una richiesta di vicinanza lasciando spazio alla risposta negativa.",
+          "evidence": "Evita minacce, ricatti o colpevolizzazione."
+        },
+        {
+          "id": "UM-17-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Esamina come dipendenza economica, isolamento o paura possono limitare il consenso.",
+          "evidence": "Identifica protezioni e alternative senza giudicare chi subisce."
+        },
+        {
+          "id": "UM-17-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Crea una guida al rispetto reciproco nelle relazioni, con esempi di confini.",
+          "evidence": "Include autonomia economica, sicurezza e diritto di interrompere."
+        }
+      ]
+    },
+    {
+      "id": "UM-18",
+      "area": "IV",
+      "title": "Consenso, confini e diritto di dire no",
+      "motto": "Il sì ha valore soltanto quando il no è una possibilità reale.",
+      "lesson": [
+        "Un consenso deve essere libero, informato e riferito a un'attività precisa. Accettare una cosa non equivale ad accettarne un'altra; l'accordo può cambiare. Il silenzio, il timore di conseguenze o la dipendenza da chi decide possono rendere inaffidabile un'apparente accettazione. Questi principi contano nelle relazioni, nel lavoro, nell'uso di fotografie e dati e nelle attività formative.",
+        "Un confine descrive ciò che una persona accetta o può fare. Non richiede una giustificazione intima per essere rispettato. Si possono discutere responsabilità condivise e obblighi legittimi senza trasformare la relazione in coercizione. Per minori, persone vulnerabili e contesti regolati, occorrono ulteriori tutele e procedure appropriate."
+      ],
+      "concepts": [
+        "Consenso",
+        "Revocabilità",
+        "Confini",
+        "Asimmetria",
+        "Riservatezza"
+      ],
+      "example": "Un partecipante acconsente a una fotografia per uso interno. Il gruppo non può supporre che ciò autorizzi anche la pubblicazione su Internet.",
+      "voices": [
+        {
+          "voice": "Libertà",
+          "text": "L’accordo riguarda solo ciò che è stato accettato."
+        },
+        {
+          "voice": "Cura",
+          "text": "Possiamo scegliere una modalità meno invasiva."
+        },
+        {
+          "voice": "Ragione",
+          "text": "Documentiamo scopo, limiti e possibilità di ritiro."
+        }
+      ],
+      "caution": "Non chiedere a chi ha paura di rifiutare di esporsi da solo a un rischio. In ambiti giuridici verifica le norme locali.",
+      "sources": [
+        "DU",
+        "AI"
+      ],
+      "activities": [
+        {
+          "id": "UM-18-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Riconosci una situazione quotidiana in cui è corretto chiedere prima.",
+          "evidence": "Indica una possibilità reale di rifiuto."
+        },
+        {
+          "id": "UM-18-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui consenso a fare una foto, conservarla e pubblicarla.",
+          "evidence": "Sono tre finalità distinte."
+        },
+        {
+          "id": "UM-18-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Chiedi consenso per una piccola attività non sensibile e accetta un no senza insistere.",
+          "evidence": "Registra solo ciò che hai imparato, non dati dell’altro."
+        },
+        {
+          "id": "UM-18-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Valuta un accordo fra persone con poteri diversi.",
+          "evidence": "Individua pressioni, alternative e protezioni necessarie."
+        },
+        {
+          "id": "UM-18-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Progetta un modulo semplice di partecipazione volontaria.",
+          "evidence": "Specifica finalità, dati minimi, recesso e responsabilità."
+        }
+      ]
+    },
+    {
+      "id": "UM-19",
+      "area": "IV",
+      "title": "Disaccordo, errore e riparazione",
+      "motto": "Si può difendere un’idea senza distruggere la persona che la contesta.",
+      "lesson": [
+        "Il conflitto non è necessariamente un fallimento della relazione. Può far emergere bisogni incompatibili, informazioni mancanti o un danno reale. Separare le osservazioni dalle accuse permette di definire il problema. In un confronto occorre ascoltare, proporre ragioni, distinguere accordo parziale da disaccordo e proteggere chi rischia conseguenze sproporzionate.",
+        "Quando abbiamo causato un danno, una scusa efficace riconosce l'azione e le conseguenze senza pretendere immediato perdono. Una riparazione concreta può richiedere tempo, restituzione, correzione pubblica o cambiamento del comportamento. Non ogni conflitto si risolve con una mediazione: per violenza, discriminazione o problemi legali sono necessari strumenti adeguati."
+      ],
+      "concepts": [
+        "Dissenso",
+        "Comunicazione",
+        "Responsabilità",
+        "Riparazione",
+        "Giustizia"
+      ],
+      "example": "Un gruppo pubblica una notizia errata. La correzione indica l’errore, la nuova informazione e la data, invece di cancellare silenziosamente ogni traccia.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Descriviamo il punto preciso di disaccordo."
+        },
+        {
+          "voice": "Cura",
+          "text": "Riconosciamo il danno, se c’è."
+        },
+        {
+          "voice": "Memoria",
+          "text": "Conserviamo la correzione per non ripetere l’errore."
+        }
+      ],
+      "caution": "Non spingere qualcuno a riconciliarsi con chi lo danneggia; sicurezza, giustizia e confini possono richiedere distanza.",
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-19-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Come puoi dire «non sono d’accordo» senza insultare?",
+          "evidence": "Scrivi una frase riferita all’idea."
+        },
+        {
+          "id": "UM-19-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui scusa, spiegazione e riparazione.",
+          "evidence": "Mostra perché una spiegazione non basta necessariamente."
+        },
+        {
+          "id": "UM-19-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Correggi una piccola informazione sbagliata che hai condiviso, se appropriato.",
+          "evidence": "Rendi chiaro cosa cambia e perché."
+        },
+        {
+          "id": "UM-19-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Analizza un disaccordo con risorse o poteri asimmetrici.",
+          "evidence": "Considera quando serve una procedura indipendente."
+        },
+        {
+          "id": "UM-19-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara una politica di correzione per un gruppo o una pubblicazione.",
+          "evidence": "Include segnalazione, verifica, registro, tutela della privacy e ricorso."
+        }
+      ]
+    },
+    {
+      "id": "UM-20",
+      "area": "IV",
+      "title": "Amicizia, reciprocità e comunità",
+      "motto": "Le persone non sono strumenti da utilizzare quando servono.",
+      "lesson": [
+        "La reciprocità non è un conto matematico in cui ogni gesto deve essere rimborsato subito. Nelle relazioni di fiducia possono esistere periodi di maggiore bisogno o capacità diversa di contribuire. Tuttavia, dare senza limiti o esigere gratitudine può trasformare un legame in dipendenza. Il sostegno funziona meglio quando bisogni, risorse e confini sono riconosciuti.",
+        "Una comunità offre possibilità che il singolo non possiede: apprendere da altri, condividere strumenti, contrastare l'isolamento e coordinare progetti. Per non escludere chi ha meno tempo, denaro o competenze, le attività devono essere accessibili e le responsabilità distribuite. Nessuno dovrebbe dover accettare una credenza per ricevere un aiuto essenziale."
+      ],
+      "concepts": [
+        "Amicizia",
+        "Reciprocità",
+        "Cooperazione",
+        "Solidarietà",
+        "Volontarietà"
+      ],
+      "example": "Un gruppo organizza un corso gratuito. Alcuni aiutano con traduzioni, altri con materiali, altri partecipano soltanto. Nessuno viene obbligato a ripagare la formazione.",
+      "voices": [
+        {
+          "voice": "Cura",
+          "text": "Aiutiamo secondo possibilità, senza umiliare."
+        },
+        {
+          "voice": "Ragione",
+          "text": "Rendiamo esplicite risorse e responsabilità."
+        },
+        {
+          "voice": "Libertà",
+          "text": "L’adesione resta volontaria."
+        }
+      ],
+      "caution": "Non chiedere donazioni o lavoro gratuito a persone in difficoltà; non trasformare aiuto e amicizia in obbligazione.",
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-20-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Nomina un gesto di amicizia che non richiede denaro.",
+          "evidence": "Deve rispettare chi lo riceve."
+        },
+        {
+          "id": "UM-20-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui reciprocità da scambio obbligatorio in un esempio fittizio.",
+          "evidence": "Riconosci eventuali pressioni."
+        },
+        {
+          "id": "UM-20-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Scegli un contributo piccolo e volontario, oppure chiedi un aiuto di cui hai bisogno.",
+          "evidence": "Valuta se la richiesta lasci libertà agli altri."
+        },
+        {
+          "id": "UM-20-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta due modi di distribuire responsabilità in un gruppo con capacità diverse.",
+          "evidence": "Considera equità, sostenibilità e possibilità di riposo."
+        },
+        {
+          "id": "UM-20-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Progetta una piccola risorsa condivisa accessibile gratuitamente.",
+          "evidence": "Prevede manutenzione, ruoli, reclami e possibilità di uscita."
+        }
+      ]
+    },
+    {
+      "id": "UM-21",
+      "area": "V",
+      "title": "Memoria e identità",
+      "motto": "Il passato ci appartiene senza avere il diritto di determinare ogni nostra scelta.",
+      "lesson": [
+        "La memoria permette di dare continuità alla nostra esperienza, ma non è una registrazione perfetta di ogni evento. Ricordi, fotografie, racconti e documenti possono illuminare aspetti diversi della stessa storia. Quando si ricostruisce un episodio è utile distinguere ciò che si osserva dalla propria interpretazione e ciò che non è recuperabile.",
+        "Un archivio personale deve poter rispettare le diverse sensibilità delle persone coinvolte. Conservare non significa pubblicare tutto. Un originale può essere custodito intatto mentre una versione successiva esplicita nuove informazioni o modifiche. La capacità di raccontarsi diversamente, con nuove conoscenze, non è tradimento del passato."
+      ],
+      "concepts": [
+        "Memoria",
+        "Identità narrativa",
+        "Provenienza",
+        "Correzione",
+        "Privacy"
+      ],
+      "example": "Una fotografia di famiglia può mostrare un luogo e delle persone. Non dimostra automaticamente quali fossero i loro sentimenti; le diverse testimonianze possono essere conservate separatamente.",
+      "voices": [
+        {
+          "voice": "Memoria",
+          "text": "Conserviamo ciò che è disponibile."
+        },
+        {
+          "voice": "Dubbio",
+          "text": "Segnaliamo quello che non sappiamo."
+        },
+        {
+          "voice": "Libertà",
+          "text": "Chi è coinvolto ha diritto alla riservatezza."
+        }
+      ],
+      "caution": "Non attribuire intenzioni o identità a persone in fotografie senza basi adeguate. Non pubblicare ricordi altrui senza autorizzazione.",
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-21-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Pensa a un ricordo neutro e a un oggetto che lo richiama.",
+          "evidence": "Distingui oggetto e significato personale."
+        },
+        {
+          "id": "UM-21-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Descrivi una foto immaginaria in due colonne: visibile e interpretato.",
+          "evidence": "Non aggiungere certezze sulle emozioni."
+        },
+        {
+          "id": "UM-21-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Crea una piccola nota personale con data, fonte e ciò che resta dubbio.",
+          "evidence": "Conserva separatamente eventuale originale."
+        },
+        {
+          "id": "UM-21-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta due testimonianze incompatibili di un evento immaginario.",
+          "evidence": "Spiega come conservarle senza forzarle in una sola versione."
+        },
+        {
+          "id": "UM-21-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Progetta un archivio personale con categorie privato, condivisibile e pubblico.",
+          "evidence": "Include consenso, versioni, esportazione e cancellazione."
+        }
+      ]
+    },
+    {
+      "id": "UM-22",
+      "area": "V",
+      "title": "Dolore, perdita e impermanenza",
+      "motto": "Ciò che è prezioso può finire senza perdere il significato che ha avuto.",
+      "lesson": [
+        "Ogni vita incontra cambiamenti e perdite: persone, luoghi, relazioni, progetti, possibilità. Non esiste un calendario uguale per tutti per attraversare il dolore. Conservare un ricordo, parlarne, cambiare ambiente o scegliere di non parlarne sono possibilità, non doveri. Avere ancora momenti di piacere non cancella il significato di ciò che si è perduto.",
+        "Il distacco materiale non impone di liberarsi degli oggetti che ricordano una persona. Un oggetto affettivo può essere importante. La domanda è se custodirlo sia una scelta che aiuta, senza compromettere bisogni o sicurezza. Una memoria può anche diventare una lettera, una storia o un gesto di cura, se lo si desidera. Nessuna ricostruzione digitale restituisce letteralmente la persona perduta."
+      ],
+      "concepts": [
+        "Lutto",
+        "Cambiamento",
+        "Legami",
+        "Memoria",
+        "Sostegno"
+      ],
+      "example": "Dopo un trasloco, qualcuno conserva poche cose significative e fotografie, ma decide con calma che cosa tenere. Non c’è un numero giusto di oggetti e nessuna decisione deve essere presa sotto pressione.",
+      "voices": [
+        {
+          "voice": "Memoria",
+          "text": "Quello che è stato importante può essere custodito."
+        },
+        {
+          "voice": "Cura",
+          "text": "Non imponiamo tempi al dolore."
+        },
+        {
+          "voice": "Libertà",
+          "text": "Si può scegliere quando e come ricordare."
+        }
+      ],
+      "caution": "Questo non è un percorso terapeutico. Se un esercizio è doloroso, saltalo; se il dolore è ingestibile o c’è pericolo, cerca sostegno umano qualificato.",
+      "sources": [
+        "OMS",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-22-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Scegli un cambiamento lieve e non doloroso, anche inventato. Che cosa può rimanere significativo?",
+          "evidence": "Non è richiesta una confessione personale."
+        },
+        {
+          "id": "UM-22-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui conservare un ricordo, conservare un oggetto e mantenere una relazione presente.",
+          "evidence": "Spiega perché non sono identici."
+        },
+        {
+          "id": "UM-22-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Se lo desideri, dedica un gesto gentile a qualcosa di importante, oppure scegli di non farlo.",
+          "evidence": "Annota solo ciò che vuoi conservare."
+        },
+        {
+          "id": "UM-22-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Esamina come un archivio o un personaggio digitale può aiutare a ricordare senza fingere una presenza reale.",
+          "evidence": "Distingui documento, rappresentazione e persona."
+        },
+        {
+          "id": "UM-22-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara un’attività facoltativa di memoria per un gruppo, senza chiedere lutti personali.",
+          "evidence": "Prevede possibilità di interrompere e risorse di sostegno."
+        }
+      ]
+    },
+    {
+      "id": "UM-23",
+      "area": "V",
+      "title": "Bellezza, arte e immaginazione",
+      "motto": "La bellezza non è riservata a chi può comprare opere costose.",
+      "lesson": [
+        "Un'opera può essere amata per la sua forma, la sua storia, il significato che le attribuiamo o il dialogo che suscita. Il prezzo di mercato riguarda una parte della sua circolazione, non stabilisce quanto possa significare per una persona. L'accesso alla cultura, agli spazi pubblici e alla possibilità di creare è importante anche quando non produce un risultato commerciabile.",
+        "Guardare da un'altra prospettiva può modificare ciò che notiamo. Non significa che ogni affermazione sull'opera sia vera: autore, epoca, materiale e contesto richiedono fonti. L'immaginazione può inventare mondi, purché il lettore possa distinguere finzione e documento. Anche una creazione semplice merita attribuzione, tutela e libertà di non essere condivisa."
+      ],
+      "concepts": [
+        "Estetica",
+        "Arte",
+        "Punto di vista",
+        "Immaginazione",
+        "Cultura"
+      ],
+      "example": "Due visitatori interpretano diversamente lo stesso quadro. Possono confrontare colori, composizione e storia dell’opera, lasciando distinte le proprie emozioni.",
+      "voices": [
+        {
+          "voice": "Creazione",
+          "text": "Che cosa vediamo da questa prospettiva?"
+        },
+        {
+          "voice": "Dubbio",
+          "text": "Quale parte è un dato e quale una lettura?"
+        },
+        {
+          "voice": "Memoria",
+          "text": "Rispettiamo la provenienza dell’opera."
+        }
+      ],
+      "caution": "Non attribuire a un autore parole o intenzioni inventate; non ripubblicare opere altrui senza diritti.",
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-23-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Osserva una forma, un suono o un colore accessibile intorno a te.",
+          "evidence": "Descrivi cosa percepisci, senza prezzi."
+        },
+        {
+          "id": "UM-23-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Separa descrizione, interpretazione e informazione storica in un’opera conosciuta.",
+          "evidence": "Identifica ciò che richiede una fonte."
+        },
+        {
+          "id": "UM-23-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Crea qualcosa con risorse disponibili, senza obbligo di mostrarlo.",
+          "evidence": "Racconta una scelta creativa."
+        },
+        {
+          "id": "UM-23-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta come una stessa immagine cambia significato con due contesti.",
+          "evidence": "Non confondere reinterpretazione e modifica dell’originale."
+        },
+        {
+          "id": "UM-23-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara una piccola mostra di opere tue o autorizzate.",
+          "evidence": "Rispetta licenze, didascalie, accessibilità e diritto di ritiro."
+        }
+      ]
+    },
+    {
+      "id": "UM-24",
+      "area": "V",
+      "title": "Imparare, fare e insegnare",
+      "motto": "La conoscenza cresce quando può essere usata, verificata e trasmessa.",
+      "lesson": [
+        "Imparare non coincide con memorizzare una definizione. Richiede spesso osservare, provare, ricevere un riscontro e correggere il metodo. Il sapere dei gesti, dei mestieri, delle arti e della cura ha valore accanto al sapere scritto. Una persona può essere esperta in un campo e principiante in un altro.",
+        "L'istruzione deve poter adattare linguaggio, tempi e strumenti senza trasformare le differenze in gerarchie umane. Le risorse aperte permettono a più persone di studiare, ma l'accesso concreto richiede anche tempo, connessione o materiali offline e supporto. Quando insegniamo una tecnica, documentiamo obiettivi, passaggi, rischi e criteri osservabili di riuscita."
+      ],
+      "concepts": [
+        "Apprendimento",
+        "Mestieri",
+        "Esperimento",
+        "Collaborazione",
+        "Accesso"
+      ],
+      "example": "Per imparare a preparare una ricetta semplice si possono leggere istruzioni, osservare un gesto, provare in sicurezza e correggere il risultato; l’esperienza chiarisce ciò che il testo non spiegava.",
+      "voices": [
+        {
+          "voice": "Creazione",
+          "text": "Mostriamo un passaggio alla volta."
+        },
+        {
+          "voice": "Ragione",
+          "text": "Verifichiamo se il risultato è quello previsto."
+        },
+        {
+          "voice": "Cura",
+          "text": "Adattiamo il compito alle possibilità della persona."
+        }
+      ],
+      "caution": "Non svolgere attività pericolose senza formazione adeguata. Nessuna valutazione di competenze equivale a un giudizio sul valore umano.",
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-24-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Quale abilità ti piacerebbe imparare e perché?",
+          "evidence": "Nomina un risultato concreto."
+        },
+        {
+          "id": "UM-24-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Scomponi una tecnica innocua in tre passaggi e un criterio di riuscita.",
+          "evidence": "I passaggi sono ripetibili."
+        },
+        {
+          "id": "UM-24-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Prova un compito breve, ad esempio piegare carta o ordinare una lista.",
+          "evidence": "Confronta due tentativi e indica una correzione."
+        },
+        {
+          "id": "UM-24-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Valuta due modalità di insegnamento con bisogni differenti: testo, audio o dimostrazione.",
+          "evidence": "Considera accessibilità, sicurezza e risorse."
+        },
+        {
+          "id": "UM-24-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Produci una lezione riutilizzabile con obiettivo, materiali accessibili, istruzioni, verifica e licenza.",
+          "evidence": "Chiedi una revisione volontaria prima di diffonderla."
+        }
+      ]
+    },
+    {
+      "id": "UM-25",
+      "area": "V",
+      "title": "Casa, appartenenza e spazio personale",
+      "motto": "La casa è una condizione di sicurezza, oltre che uno spazio di identità.",
+      "lesson": [
+        "Una casa può rappresentare protezione, memoria e possibilità di riposare. Chi non dispone di un alloggio sicuro non deve essere invitato a considerare questa mancanza una virtù spirituale. La libertà materiale richiede innanzitutto condizioni dignitose e accesso a sostegno quando necessario.",
+        "Possedere un'abitazione non è l'unico modo di costruire appartenenza. Relazioni, luoghi pubblici, oggetti significativi e attività possono contribuire a farci sentire a casa. La possibilità di organizzare il proprio spazio deve convivere con i diritti di chi lo condivide. Quando si cambia luogo, conservare le risorse necessarie e i ricordi scelti può aiutare a mantenere continuità senza imporre immobilità."
+      ],
+      "concepts": [
+        "Alloggio",
+        "Sicurezza",
+        "Appartenenza",
+        "Spazio personale",
+        "Mobilità"
+      ],
+      "example": "In una casa condivisa si possono concordare zone comuni e spazi personali, tempi di quiete e modalità di accesso, senza pretendere di controllare ogni oggetto altrui.",
+      "voices": [
+        {
+          "voice": "Cura",
+          "text": "Quali condizioni rendono uno spazio sicuro?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Ogni persona ha bisogno di confini."
+        },
+        {
+          "voice": "Memoria",
+          "text": "I ricordi possono accompagnare il cambiamento."
+        }
+      ],
+      "caution": "Non abbandonare un alloggio o rinunciare a diritti per seguire l’ideale di distacco; per problemi abitativi cerca assistenza locale qualificata.",
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-25-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Quali caratteristiche rendono uno spazio accogliente e sicuro?",
+          "evidence": "Distingui necessità e preferenze."
+        },
+        {
+          "id": "UM-25-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Disegna una stanza immaginaria distinguendo spazio personale e comune.",
+          "evidence": "Prevedi accessibilità e possibilità di ritirarsi."
+        },
+        {
+          "id": "UM-25-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Scegli un piccolo miglioramento reversibile di uno spazio, oppure descrivilo se non puoi realizzarlo.",
+          "evidence": "Non richiede acquisti o eliminazioni."
+        },
+        {
+          "id": "UM-25-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Esamina come reddito, contratto, disabilità e servizi influenzano l’autonomia abitativa.",
+          "evidence": "Riconosci vincoli strutturali e diritti."
+        },
+        {
+          "id": "UM-25-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Progetta una guida alla convivenza rispettosa con esempi di regole negoziabili.",
+          "evidence": "Prevede privacy, conflitti, revisione e assistenza quando necessaria."
+        }
+      ]
+    },
+    {
+      "id": "UM-26",
+      "area": "VI",
+      "title": "Diritti, libertà e pluralismo",
+      "motto": "La libertà comune protegge anche chi non condivide le nostre idee.",
+      "lesson": [
+        "La dignità è il punto di partenza di un'educazione umanista aperta. La Dichiarazione universale dei diritti umani propone un quadro che comprende libertà di coscienza, espressione, sicurezza, partecipazione e condizioni di vita dignitose. Diritti e libertà non sono premi riservati alle persone che condividono una cultura, una fede o un progetto.",
+        "Le società hanno regole e conflitti, e i diritti devono essere interpretati e protetti attraverso procedure legittime. Il diritto di dissentire non autorizza minacce o discriminazione. Un gruppo aperto non pretende uniformità: rende comprensibili le regole, permette di contestarle e riconosce la possibilità di non partecipare. Non è necessario adottare una metafisica o una filosofia unica."
+      ],
+      "concepts": [
+        "Diritti umani",
+        "Pluralismo",
+        "Coscienza",
+        "Non discriminazione",
+        "Limiti"
+      ],
+      "example": "Una biblioteca offre libri che presentano diverse visioni del mondo. L’accesso non dipende dalla dichiarazione di adesione a una di esse; le regole proteggono la sicurezza di tutti.",
+      "voices": [
+        {
+          "voice": "Libertà",
+          "text": "Posso dissentire senza essere escluso."
+        },
+        {
+          "voice": "Ragione",
+          "text": "Le regole devono essere motivate e contestabili."
+        },
+        {
+          "voice": "Cura",
+          "text": "Proteggiamo chi ha meno possibilità di difendersi."
+        }
+      ],
+      "caution": "Le questioni giuridiche specifiche richiedono verifica delle norme del luogo. Nessuna giustificazione di violenza o discriminazione.",
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-26-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Indica una libertà importante per te e perché vale anche per altri.",
+          "evidence": "L’esempio non esclude chi dissente."
+        },
+        {
+          "id": "UM-26-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Leggi un articolo della Dichiarazione universale e riformulalo con parole tue.",
+          "evidence": "Indica il numero e la fonte."
+        },
+        {
+          "id": "UM-26-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "In una discussione volontaria, lascia spazio a una posizione minoritaria senza obbligare nessuno a esprimersi.",
+          "evidence": "Descrivi la regola adottata."
+        },
+        {
+          "id": "UM-26-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta due diritti in tensione in un caso inventato.",
+          "evidence": "Considera proporzionalità, danni, alternative e procedura di ricorso."
+        },
+        {
+          "id": "UM-26-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Proponi una carta dei diritti per una comunità di apprendimento.",
+          "evidence": "Include non discriminazione, privacy, dissenso, revisione e uscita."
+        }
+      ]
+    },
+    {
+      "id": "UM-27",
+      "area": "VI",
+      "title": "Giustizia, istituzioni e cittadinanza",
+      "motto": "La libertà non dipende soltanto dalle scelte private, ma anche dalle istituzioni comuni.",
+      "lesson": [
+        "Le persone vivono in contesti governati da norme, servizi e infrastrutture. Le opportunità dipendono anche dalla scuola, dall'abitazione, dalla sanità, dal lavoro, dai trasporti e dall'accesso alla giustizia. Un progetto che invita soltanto a cambiare abitudini personali rischia di ignorare ostacoli che richiedono azione collettiva.",
+        "La cittadinanza consapevole implica informarsi, distinguere promesse e risultati, conoscere i propri diritti e utilizzare strumenti legittimi di partecipazione. Una decisione pubblica può produrre effetti differenti su gruppi diversi. Chiedere trasparenza, motivazioni e procedure di ricorso è compatibile con il rispetto delle istituzioni. Non serve imporre un orientamento politico per insegnare questi strumenti."
+      ],
+      "concepts": [
+        "Equità",
+        "Legalità",
+        "Partecipazione",
+        "Responsabilità",
+        "Servizi pubblici"
+      ],
+      "example": "Un servizio cambia orario. Alcuni utenti possono adattarsi, altri rischiano di perdere l’accesso. Si possono raccogliere segnalazioni anonime e presentare una richiesta di revisione attraverso i canali previsti.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Quali risultati sono documentati?"
+        },
+        {
+          "voice": "Cura",
+          "text": "Chi subisce i costi della decisione?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Quali modi legittimi abbiamo per partecipare o contestare?"
+        }
+      ],
+      "caution": "Non pubblicare dati di utenti senza consenso, non incoraggiare minacce, pressioni illecite o elusione delle regole.",
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-27-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Nomina un servizio comune che rende più possibile la libertà quotidiana.",
+          "evidence": "Spiega il beneficio concreto."
+        },
+        {
+          "id": "UM-27-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui regola, decisione amministrativa e promessa in un esempio immaginario.",
+          "evidence": "Identifica quale documento andrebbe cercato."
+        },
+        {
+          "id": "UM-27-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Cerca il canale ufficiale di informazione o reclamo di un servizio non urgente.",
+          "evidence": "Registra il canale, senza inviare dati personali per l’esercizio."
+        },
+        {
+          "id": "UM-27-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Analizza un cambiamento di servizio attraverso costi, accesso, gruppi interessati e alternative.",
+          "evidence": "Distingui dati da opinioni, senza dare voti politici."
+        },
+        {
+          "id": "UM-27-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara una richiesta civica documentata e rispettosa su un problema reale o fittizio.",
+          "evidence": "Include fonti, proposta, limiti e possibilità di risposta."
+        }
+      ]
+    },
+    {
+      "id": "UM-28",
+      "area": "VI",
+      "title": "Natura, risorse e generazioni future",
+      "motto": "Custodire le risorse significa lasciare anche agli altri possibilità di scelta.",
+      "lesson": [
+        "Consumare materiali, energia e territorio ha conseguenze che si estendono oltre l'atto individuale. La sostenibilità richiede osservare come beni e servizi vengono prodotti, utilizzati, riparati e smaltiti. Una persona con pochi mezzi non ha necessariamente accesso alle alternative più sostenibili: servono infrastrutture, regole e prodotti che rendano possibili le scelte.",
+        "Il principio di responsabilità verso il futuro non implica rinunciare ai bisogni essenziali di oggi. Una scelta va valutata per effetti, costi, sicurezza, durata e accessibilità. Gli effetti ambientali possono essere complessi; quando mancano dati, evitare dichiarazioni di impatto preciso. La cooperazione locale può consentire risparmi e benefici condivisi."
+      ],
+      "concepts": [
+        "Sostenibilità",
+        "Risorse",
+        "Interdipendenza",
+        "Equità",
+        "Futuro"
+      ],
+      "example": "Una comunità valuta la riduzione degli sprechi alimentari attraverso pianificazione, conservazione sicura e accesso a informazioni appropriate, senza imporre una dieta unica.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Quale impatto possiamo misurare?"
+        },
+        {
+          "voice": "Cura",
+          "text": "Le alternative sono accessibili a tutti?"
+        },
+        {
+          "voice": "Libertà",
+          "text": "Scegliamo un cambiamento praticabile, non una gara di rinunce."
+        }
+      ],
+      "caution": "Non ridurre alimentazione, riscaldamento o cure necessari; non fare affermazioni ambientali quantitative senza dati affidabili.",
+      "sources": [
+        "ENV",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-28-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Indica una risorsa naturale da cui dipendi ogni giorno.",
+          "evidence": "Descrivi una relazione concreta."
+        },
+        {
+          "id": "UM-28-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Segui il ciclo ipotetico di un oggetto: materia, produzione, uso, fine vita.",
+          "evidence": "Identifica dove possono esserci sprechi."
+        },
+        {
+          "id": "UM-28-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Scegli una riduzione di spreco sicura e compatibile con le tue necessità.",
+          "evidence": "Registra un risultato osservabile, senza promesse esagerate."
+        },
+        {
+          "id": "UM-28-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Confronta due alternative considerando impatti ambientali, costo, durata e accessibilità.",
+          "evidence": "Dichiara i dati mancanti."
+        },
+        {
+          "id": "UM-28-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Progetta un’iniziativa locale volontaria con obiettivo, misura e verifica.",
+          "evidence": "Prevede sicurezza, partecipazione equa, risorse e revisione."
+        }
+      ]
+    },
+    {
+      "id": "UM-29",
+      "area": "VI",
+      "title": "Tecnologia, potere e responsabilità",
+      "motto": "Una tecnologia è tanto più utile quanto più le persone possono capirla, contestarla e scegliere.",
+      "lesson": [
+        "Le tecnologie organizzano informazioni, relazioni e lavoro. Possono ampliare accessibilità e conoscenza, ma anche concentrare il potere nelle mani di chi gestisce piattaforme, dati e infrastrutture. Per questo occorre interrogarsi su chi decide le finalità, chi beneficia, chi sostiene gli errori e quali alternative esistono.",
+        "La continuità tecnologica si costruisce con documentazione, formati aperti, copie autorizzate, verifiche e possibilità di cambiare fornitore. L'autonomia di un progetto non significa sottrarlo a controlli legittimi. Un'automazione va delimitata, osservata e fermata quando non rispetta il suo scopo. L'innovazione migliore lascia spazio a revisori, utenti e nuove idee, senza rivendicare poteri incontrollabili."
+      ],
+      "concepts": [
+        "Potere",
+        "Automazione",
+        "Interoperabilità",
+        "Responsabilità",
+        "Sicurezza"
+      ],
+      "example": "Un sistema suggerisce quali richieste valutare per prime. Le persone interessate devono poter capire i criteri, segnalare errori e ottenere una revisione competente.",
+      "voices": [
+        {
+          "voice": "Ragione",
+          "text": "Identifichiamo responsabilità e possibili errori."
+        },
+        {
+          "voice": "Cura",
+          "text": "Proteggiamo chi rischia esclusione."
+        },
+        {
+          "voice": "Libertà",
+          "text": "Deve esistere una possibilità reale di scelta, revisione e arresto."
+        }
+      ],
+      "caution": "Non aggirare controlli, permessi o misure di sicurezza. L’indipendenza dei dati non autorizza accessi a sistemi altrui.",
+      "sources": [
+        "AI",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-29-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Nomina una tecnologia utile e una decisione che non vorresti delegarle.",
+          "evidence": "Descrivi il motivo."
+        },
+        {
+          "id": "UM-29-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui portabilità, privacy e controllo umano.",
+          "evidence": "Associa a ciascuno un esempio."
+        },
+        {
+          "id": "UM-29-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Controlla se puoi esportare un file di prova e aprirlo altrove.",
+          "evidence": "Usa dati fittizi e conserva una copia."
+        },
+        {
+          "id": "UM-29-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Analizza un’automazione secondo chi decide, errori, benefici, gruppi a rischio, costi, revisione e arresto.",
+          "evidence": "Identifica una condizione di sospensione."
+        },
+        {
+          "id": "UM-29-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Prepara un progetto tecnico piccolo, con scopo e limiti espliciti, dati minimi, test e responsabilità.",
+          "evidence": "Nessuna pubblicazione automatica; revisione umana e possibilità di disattivarlo."
+        }
+      ]
+    },
+    {
+      "id": "UM-30",
+      "area": "VI",
+      "title": "Eredità, futuro e trasmissione",
+      "motto": "Le idee possono continuare a vivere attraverso persone libere di comprenderle e trasformarle.",
+      "lesson": [
+        "Lasciare un'eredità significa rendere accessibile qualcosa di utile senza trasformarlo in un obbligo per chi verrà dopo. Un quaderno, un metodo, una lezione o un software possono essere conservati con autore, data, fonti e licenza. Una nuova versione può sviluppare le idee precedenti dichiarando chiaramente le modifiche, senza fingersi l'originale.",
+        "La continuità richiede copie indipendenti, procedure di ripristino e responsabilità umane definite. Un'impronta SHA-256 permette di controllare se i byte corrispondono a una copia di riferimento fidata; non prova la verità o l'autenticità da sola. Una voce narrativa non è la coscienza della persona che l'ha ispirata. Il futuro appartiene anche a chi può rivedere, rifiutare o migliorare l'opera."
+      ],
+      "concepts": [
+        "Eredità",
+        "Continuità",
+        "Attribuzione",
+        "Formati aperti",
+        "Correzione",
+        "Successione"
+      ],
+      "example": "Un autore lascia una guida. Una comunità ne conserva una copia intatta, crea una nuova edizione con errori corretti, attribuisce i contributi e spiega come tornare alla versione precedente.",
+      "voices": [
+        {
+          "voice": "Memoria",
+          "text": "Custodiamo la prima edizione senza alterarla."
+        },
+        {
+          "voice": "Dubbio",
+          "text": "Dichiariamo cosa è stato corretto e perché."
+        },
+        {
+          "voice": "Creazione",
+          "text": "Lasciamo un’opera che altri possano migliorare liberamente."
+        }
+      ],
+      "caution": "Non inventare volontà postume, non distribuire materiali privati o opere di terzi senza diritti; mantenere supervisione e possibilità di arresto.",
+      "sources": [
+        "DU",
+        "AI",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-30-01",
+          "level": "01",
+          "title": "Scoprire",
+          "duration": "5–10 min",
+          "prompt": "Che cosa vorresti poter insegnare a una persona del futuro?",
+          "evidence": "Descrivi un’idea, non un obbligo."
+        },
+        {
+          "id": "UM-30-02",
+          "level": "02",
+          "title": "Comprendere",
+          "duration": "10–20 min",
+          "prompt": "Distingui originale, copia identica, traduzione e nuova edizione.",
+          "evidence": "Indica quando occorre una nota di provenienza."
+        },
+        {
+          "id": "UM-30-03",
+          "level": "03",
+          "title": "Praticare",
+          "duration": "15–30 min o più giorni",
+          "prompt": "Salva una tua breve risorsa di prova con data e versione; copiala e riaprila.",
+          "evidence": "Verifica contenuto e leggibilità."
+        },
+        {
+          "id": "UM-30-04",
+          "level": "04",
+          "title": "Approfondire",
+          "duration": "30–60 min",
+          "prompt": "Descrivi quali informazioni servono a mantenere un progetto se il fondatore non è disponibile.",
+          "evidence": "Prevede ruoli umani, consenso, licenze, correzione e ripristino."
+        },
+        {
+          "id": "UM-30-05",
+          "level": "05",
+          "title": "Contribuire",
+          "duration": "45–90 min o progetto",
+          "prompt": "Contribuisci con un insegnamento originale al progetto, in una cartella separata.",
+          "evidence": "Includi fonti, licenza, test, attribuzione, limiti e richiesta di revisione."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "title": "La mappa del sufficiente",
+      "instructions": "Proteggi prima i bisogni essenziali. Puoi usare valori inventati. Non eliminare beni necessari o affettivi per completare la scheda.",
+      "fields": [
+        "Ciò che mi serve per vivere in sicurezza — Casa, cibo, salute, energia, trasporti, strumenti di lavoro e ausili.",
+        "Risorse e aiuti disponibili — Entrate, servizi, reti di sostegno, tempo e competenze.",
+        "Ciò che desidero e perché — Utilità, piacere, ricordi, confronto sociale, progetto.",
+        "Una scelta reversibile — Acquistare, attendere, riparare, condividere, mantenere: quale motivo?",
+        "Confine da non superare — Quali bisogni e impegni restano protetti?"
+      ]
+    },
+    {
+      "title": "Bilancio essenziale — modello educativo",
+      "instructions": "Usa una valuta coerente; non condividere i dati personali. Se il margine è insufficiente, cerca supporto qualificato e proteggi le necessità.",
+      "fields": [
+        "Entrate effettivamente disponibili — Importo per periodo; separa le entrate irregolari.",
+        "Spese essenziali — Alloggio, utenze, alimentazione, salute, trasporto necessario.",
+        "Obblighi e spese irregolari — Scadenze, rate, costi annuali ripartiti sul periodo.",
+        "Margine e spese flessibili — Entrate − essenziali − obblighi − quota irregolare = margine.",
+        "Opzioni e verifiche — Cosa posso rivedere senza mettere a rischio la sicurezza? Con chi verificare?"
+      ]
+    },
+    {
+      "title": "Prima di un acquisto",
+      "instructions": "Per decisioni non urgenti. Nessuna spesa o rinuncia è necessaria per completare la scheda.",
+      "fields": [
+        "Oggetto o servizio — Quale funzione? Quale desiderio?",
+        "Costo totale — Prezzo, manutenzione, durata, trasporto, abbonamenti.",
+        "Alternative — Utilizzo di ciò che ho, prestito, riparazione, acquisto, rinvio.",
+        "Pressioni e informazioni — Che cosa è documentato? Quali emozioni evoca il messaggio?",
+        "Decisione libera e revisione — Scelta, motivo, data e condizione per riconsiderare."
+      ]
+    },
+    {
+      "title": "La mia settimana: tempo e valori",
+      "instructions": "Non confrontare il tuo tempo con uno standard universale. Considera vincoli, salute, cura e recupero.",
+      "fields": [
+        "Tempo necessario — Lavoro, casa, spostamenti, cura, incombenze.",
+        "Riposo e bisogni — Quali condizioni proteggono la salute e la sicurezza?",
+        "Tempo scelto — Un’attività significativa senza obbligo di produttività.",
+        "Margine reale — Quale piccolo cambiamento è possibile e reversibile?",
+        "Verifica — Che cosa ha funzionato? Che cosa dipende da altri?"
+      ]
+    },
+    {
+      "title": "Tre verifiche del pensiero libero",
+      "instructions": "Per una tesi verificabile. Nessun obbligo di condividere riflessioni personali.",
+      "fields": [
+        "Fatto, inferenza, ipotesi o incognita — Qual è l’affermazione precisa? Qual è la sua provenienza?",
+        "Prova e fonte primaria — Chi, dove, quando, che cosa ho effettivamente osservato?",
+        "Controprova indipendente — Quale fonte non dipende dalla prima?",
+        "Condizione di revisione — Quale risultato mi farebbe cambiare conclusione?",
+        "Correzione — Che cosa concludo adesso? Quali limiti restano?"
+      ]
+    },
+    {
+      "title": "Relazione senza possesso",
+      "instructions": "Puoi usare una situazione inventata. Non utilizzare la scheda per affrontare da solo una relazione pericolosa.",
+      "fields": [
+        "Bisogno o desiderio — Che cosa vorrei esprimere senza pretendere obbedienza?",
+        "La prospettiva altrui — Che cosa ha effettivamente detto? Che cosa non conosco?",
+        "Richiesta e possibilità di no — Scrivi una richiesta non coercitiva.",
+        "Confini — Quale limite protegge me e rispetta l’altro?",
+        "Prossimo passo — Accordo, distanza, aiuto, correzione o nessuna azione."
+      ]
+    },
+    {
+      "title": "Un’eredità utile e aperta",
+      "instructions": "Solo opere proprie o autorizzate. Nessuna pubblicazione di dati personali o materiale riservato.",
+      "fields": [
+        "Scopo e destinatari — Quale bisogno concreto vorrei affrontare?",
+        "Contenuto e fonti — Originali, riferimenti, distinzione fra fatti e ipotesi.",
+        "Diritti e attribuzione — Autori, licenza, permessi, materiale da non pubblicare.",
+        "Prova e revisione — Test, limiti, controllo indipendente, possibilità di correggere.",
+        "Custodia e futuro — Versione, copie, ripristino, responsabilità umana."
+      ]
+    }
+  ],
+  "sources": {
+    "DU": {
+      "title": "ONU — Diritti umani",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/"
+    },
+    "OMS": {
+      "title": "OMS — Gestire lo stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927"
+    },
+    "FIN": {
+      "title": "UE/OCSE — Competenze finanziarie",
+      "url": "https://doi.org/10.1787/510f133c-en"
+    },
+    "MIL": {
+      "title": "UNESCO — Alfabetizzazione mediatica",
+      "url": "https://www.unesco.org/mil4teachers/en/curriculum"
+    },
+    "AI": {
+      "title": "UNESCO — Etica dell’IA",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+    },
+    "ENV": {
+      "title": "UNEP — Stili di vita sostenibili",
+      "url": "https://www.unep.org/en/what-we-do/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and"
+    }
+  },
+  "original_sha256": "293e3fc46ca9be39c2041d5fadd941a09d9101f6590e849c32049a801eedf259",
+  "original_path": "../it/curricolo_originale.json"
+}

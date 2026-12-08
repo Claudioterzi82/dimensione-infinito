@@ -1,0 +1,1482 @@
+{
+  "schema": "dimensione-infinito/umanita/multilingual/1",
+  "version": "2.1.0",
+  "date": "2026-12-08",
+  "language": "en",
+  "author": "Claudio Terzi — Dimensione ∞",
+  "license": "CC BY 4.0",
+  "edition": "English · educational adaptation v2.1",
+  "notice": "Adapted educational edition: 30 topics, 150 activities and 7 worksheets. Not a complete translation of the 72-page Italian original, which remains available unchanged. AI-assisted language adaptation; independent linguistic and pedagogical review pending.",
+  "intro": "Freedom means being able to think, choose, love, learn and create without having to prove your worth through money, possessions, status or obedience. Food, housing, healthcare, safety, accessibility and decent work are conditions of freedom. Enough is a personal choice, not a duty to be poor.",
+  "method": "Choose a chapter that matters to you and one of its five activities. The levels describe depth of inquiry, not human worth. You can disagree, skip an exercise, use fictional examples or stop. For younger learners, use simple activities with a trusted adult. This educational edition has not been validated in outcome studies. Seek qualified human support for health, safety, financial or legal issues.",
+  "areas": [
+    {
+      "id": "I",
+      "name": "The person"
+    },
+    {
+      "id": "II",
+      "name": "Material freedom"
+    },
+    {
+      "id": "III",
+      "name": "Freedom of thought"
+    },
+    {
+      "id": "IV",
+      "name": "Relationships"
+    },
+    {
+      "id": "V",
+      "name": "Life and culture"
+    },
+    {
+      "id": "VI",
+      "name": "Our common world"
+    }
+  ],
+  "levels": [
+    {
+      "id": "01",
+      "name": "Discover"
+    },
+    {
+      "id": "02",
+      "name": "Understand"
+    },
+    {
+      "id": "03",
+      "name": "Practice"
+    },
+    {
+      "id": "04",
+      "name": "Explore deeply"
+    },
+    {
+      "id": "05",
+      "name": "Contribute"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "UM-01",
+      "area": "I",
+      "title": "Dignity: worth before achievement",
+      "lesson": [
+        "A person's worth is not a price, a qualification or a result. Criticize actions without reducing the person to their mistakes; dignity also requires material security and the opportunity to participate."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-01-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Recall a moment when you felt respected. What specific action made a difference?"
+        },
+        {
+          "id": "UM-01-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Rewrite “you are incapable” as an observable description and a precise request."
+        },
+        {
+          "id": "UM-01-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "In a conversation, let the other person finish and check that you understood."
+        },
+        {
+          "id": "UM-01-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare merit and equal dignity when people need access to an essential service."
+        },
+        {
+          "id": "UM-01-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Create an anti-humiliation guide for a group, school or workplace and invite voluntary review."
+        }
+      ]
+    },
+    {
+      "id": "UM-02",
+      "area": "I",
+      "title": "The body and the conditions of life",
+      "lesson": [
+        "Food, housing, care, safety, rest and accessibility are conditions of freedom. Asking for help or adapting an activity is a form of agency; never change treatment on the basis of this notebook."
+      ],
+      "sources": [
+        "DU",
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-02-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name three things that support the body in daily life."
+        },
+        {
+          "id": "UM-02-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Sort an imaginary day's activities into essential needs, preferences and external obligations."
+        },
+        {
+          "id": "UM-02-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Choose a safe adaptation: a break, a more comfortable setting or accessible help."
+        },
+        {
+          "id": "UM-02-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Explain why the same routine may be possible for one person and difficult for another."
+        },
+        {
+          "id": "UM-02-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Create an accessibility guide for a short learning activity."
+        }
+      ]
+    },
+    {
+      "id": "UM-03",
+      "area": "I",
+      "title": "Emotions: listen without obeying everything",
+      "lesson": [
+        "Feelings are real, but their interpretation may be mistaken. Naming an emotion separately from an observable fact can create room to choose; seeking support is legitimate."
+      ],
+      "sources": [
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-03-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name an emotion and a possible need behind it."
+        },
+        {
+          "id": "UM-03-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Use three columns for a neutral example: observed fact, interpretation, emotion."
+        },
+        {
+          "id": "UM-03-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Before sending a non-urgent message under stress, reread it and remove unverified accusations."
+        },
+        {
+          "id": "UM-03-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Consider how culture, fatigue and missing information change interpretations of the same situation."
+        },
+        {
+          "id": "UM-03-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design an optional, non-diagnostic emotional literacy activity."
+        }
+      ]
+    },
+    {
+      "id": "UM-04",
+      "area": "I",
+      "title": "Fear, uncertainty and change",
+      "lesson": [
+        "Fear can indicate real danger or uncertainty about change. Put safety first, then identify what you can influence and choose small, reversible steps rather than forcing yourself into danger."
+      ],
+      "sources": [
+        "OMS",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-04-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Recall a small, safe change. What made it difficult?"
+        },
+        {
+          "id": "UM-04-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Draw three circles: what I can influence, what depends on others, what remains unknown."
+        },
+        {
+          "id": "UM-04-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Try a small reversible choice and specify when to stop."
+        },
+        {
+          "id": "UM-04-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare the cost of inaction with the cost of a cautious action."
+        },
+        {
+          "id": "UM-04-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Prepare a decision worksheet for everyday changes, including ways to seek support."
+        }
+      ]
+    },
+    {
+      "id": "UM-05",
+      "area": "I",
+      "title": "Meaning, values and personal identity",
+      "lesson": [
+        "A meaningful life has many possible forms. Values guide conduct, goals can change, and no school or system should dictate the meaning of your life."
+      ],
+      "sources": [
+        "DU",
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-05-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Choose three qualities to express through actions rather than possessions."
+        },
+        {
+          "id": "UM-05-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish a value, a goal and a habit."
+        },
+        {
+          "id": "UM-05-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Set aside a little time for a chosen value while respecting your obligations."
+        },
+        {
+          "id": "UM-05-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Explore a conflict between two values, such as autonomy and solidarity."
+        },
+        {
+          "id": "UM-05-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Write a provisional five-principle personal charter with a review date."
+        }
+      ]
+    },
+    {
+      "id": "UM-06",
+      "area": "II",
+      "title": "Needs, desires and enough",
+      "lesson": [
+        "Material freedom starts with adequate food, shelter, care, energy and essential tools. Enough is not a universal quantity or a duty to be poor; desires can express joy, memory or projects as well as social pressure."
+      ],
+      "sources": [
+        "DU",
+        "FIN",
+        "MIL",
+        "ENV"
+      ],
+      "activities": [
+        {
+          "id": "UM-06-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Choose an object: is it necessary, useful, pleasurable or connected to a memory?"
+        },
+        {
+          "id": "UM-06-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "List protected needs and flexible wants in an imaginary budget."
+        },
+        {
+          "id": "UM-06-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "For a non-urgent purchase, record its reason and cost, then reconsider at a time you choose."
+        },
+        {
+          "id": "UM-06-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Examine how advertising, income, disability and local availability affect what counts as enough."
+        },
+        {
+          "id": "UM-06-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design a conscious-consumption workshop without shaming people or requiring spending."
+        }
+      ]
+    },
+    {
+      "id": "UM-07",
+      "area": "II",
+      "title": "Money does not measure a person",
+      "lesson": [
+        "Money provides real choices and helps meet obligations, but does not measure human worth. A budget must protect essentials; inadequate resources call for support, not moral blame."
+      ],
+      "sources": [
+        "FIN",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-07-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name something important money can buy and something it cannot measure."
+        },
+        {
+          "id": "UM-07-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Calculate a fictional margin: 1,800 income minus 1,250 essentials minus 250 obligations."
+        },
+        {
+          "id": "UM-07-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Create a private budget if you wish, or use invented figures."
+        },
+        {
+          "id": "UM-07-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two budgets with equal income but different rent, health needs and responsibilities."
+        },
+        {
+          "id": "UM-07-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Make a printable budget worksheet that requests no names, account details or credentials."
+        }
+      ]
+    },
+    {
+      "id": "UM-08",
+      "area": "II",
+      "title": "Debt, obligations and room to choose",
+      "lesson": [
+        "Debt may fund useful needs but can narrow future options. Consider total costs, duration and terms, and seek qualified advice if repayments threaten essentials; do not hide assets or ignore legal notices."
+      ],
+      "sources": [
+        "FIN",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-08-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Explain why a promise to pay future income may limit future choices."
+        },
+        {
+          "id": "UM-08-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Calculate 12 payments of 90 plus a fee of 40; compare the total with principal of 1,000."
+        },
+        {
+          "id": "UM-08-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Make an anonymous list of questions to ask before accepting a financial obligation."
+        },
+        {
+          "id": "UM-08-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two fictional offers with different payments and durations."
+        },
+        {
+          "id": "UM-08-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Create a worksheet to prepare for a conversation with a qualified adviser."
+        }
+      ]
+    },
+    {
+      "id": "UM-09",
+      "area": "II",
+      "title": "Work, time and invisible wealth",
+      "lesson": [
+        "Paid work matters, but caregiving, learning, rest and community work also have value. Assess time, transport, recovery, rights and security; do not assume everyone can safely refuse work."
+      ],
+      "sources": [
+        "DU",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-09-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name valuable activities that are not paid."
+        },
+        {
+          "id": "UM-09-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Calculate gross earnings per total hour for 60 earned in four work hours and two travel hours."
+        },
+        {
+          "id": "UM-09-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "If you wish, observe a day: obligations, care, recovery and chosen time."
+        },
+        {
+          "id": "UM-09-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two hypothetical jobs for safety, hours, health, costs, rights and interest."
+        },
+        {
+          "id": "UM-09-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design a worksheet that recognizes unpaid and invisible work in a group."
+        }
+      ]
+    },
+    {
+      "id": "UM-10",
+      "area": "II",
+      "title": "Owning, repairing and sharing",
+      "lesson": [
+        "Some tools and personal aids must be owned; other things can be borrowed, shared or repaired. Choose according to safety, access, cost and meaning, not an obligation to discard possessions."
+      ],
+      "sources": [
+        "ENV",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-10-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Find one item you use often and another you rarely use."
+        },
+        {
+          "id": "UM-10-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Compare the purchase, maintenance and borrowing costs of an imaginary item."
+        },
+        {
+          "id": "UM-10-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Try a safe simple repair or find out about a repair service."
+        },
+        {
+          "id": "UM-10-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Assess a library of things for availability, responsibility, hygiene and accessibility."
+        },
+        {
+          "id": "UM-10-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design a small voluntary lending or reuse initiative."
+        }
+      ]
+    },
+    {
+      "id": "UM-11",
+      "area": "III",
+      "title": "Freedom of thought and the right to doubt",
+      "lesson": [
+        "Freedom includes the possibility of reconsidering beliefs, even our own. Seek thoughtful disagreement and identify evidence that would change your conclusion without treating dissent as hostility."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-11-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Ask a question about a harmless everyday belief."
+        },
+        {
+          "id": "UM-11-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish opinion, experience and evidence in a short example."
+        },
+        {
+          "id": "UM-11-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Read a reasoned alternative view on a non-sensitive topic and summarize it faithfully."
+        },
+        {
+          "id": "UM-11-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Construct the strongest objection to your hypothesis and state what evidence would change it."
+        },
+        {
+          "id": "UM-11-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Draft rules for a discussion group that welcomes disagreement."
+        }
+      ]
+    },
+    {
+      "id": "UM-12",
+      "area": "III",
+      "title": "Evidence, sources and the courage to correct",
+      "lesson": [
+        "A convincing answer is not necessarily true. Distinguish facts, inferences, hypotheses and unknowns; use independent evidence and state how an important claim could be disproved."
+      ],
+      "sources": [
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-12-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Classify “I saw a sign” and “the library will close forever.”"
+        },
+        {
+          "id": "UM-12-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Trace the sources of a neutral claim."
+        },
+        {
+          "id": "UM-12-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Check a non-urgent local claim against two genuinely independent sources, or state the limitation."
+        },
+        {
+          "id": "UM-12-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "List supporting evidence, counterevidence, unknowns and revision conditions for a conclusion."
+        },
+        {
+          "id": "UM-12-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Prepare a public fact-check sheet without personal data and request independent review."
+        }
+      ]
+    },
+    {
+      "id": "UM-13",
+      "area": "III",
+      "title": "Advertising, conformity and manipulation",
+      "lesson": [
+        "Attention has economic and social value. Notice incentives, urgency, prestige and omitted information before sharing or buying; critical thinking is not blanket distrust."
+      ],
+      "sources": [
+        "MIL",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-13-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Identify the promise and emotional appeal of a harmless advertisement."
+        },
+        {
+          "id": "UM-13-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Find an example of social proof, urgency or prestige."
+        },
+        {
+          "id": "UM-13-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Check a non-urgent promise with an independent source before sharing it."
+        },
+        {
+          "id": "UM-13-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two headlines about one event: facts selected, wording, incentives and omissions."
+        },
+        {
+          "id": "UM-13-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Create a media literacy worksheet for a group."
+        }
+      ]
+    },
+    {
+      "id": "UM-14",
+      "area": "III",
+      "title": "Science, uncertainty and responsibility",
+      "lesson": [
+        "Science advances by testing and revising explanations. Association is not necessarily causation; good investigations document methods and limitations and protect participants."
+      ],
+      "sources": [
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-14-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Explain association versus cause in your own words."
+        },
+        {
+          "id": "UM-14-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Imagine two identical plants in different conditions. What variables should remain constant?"
+        },
+        {
+          "id": "UM-14-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Safely observe a daily phenomenon, such as the time needed to sort a list in two ways."
+        },
+        {
+          "id": "UM-14-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Read an accessible non-clinical study abstract; separate question, method, result and limitation."
+        },
+        {
+          "id": "UM-14-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Write a replicable procedure for a harmless observation."
+        }
+      ]
+    },
+    {
+      "id": "UM-15",
+      "area": "III",
+      "title": "Artificial intelligence and digital agency",
+      "lesson": [
+        "AI can help people learn and create, but its output requires verification. Keep data portable, protect privacy, preserve alternatives and human judgment; do not bypass access or safety controls."
+      ],
+      "sources": [
+        "MIL",
+        "AI"
+      ],
+      "activities": [
+        {
+          "id": "UM-15-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name something AI can help with and one claim that needs checking."
+        },
+        {
+          "id": "UM-15-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Compare an AI answer with a primary source on a harmless fact."
+        },
+        {
+          "id": "UM-15-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Export a test document in an open format and reopen it offline."
+        },
+        {
+          "id": "UM-15-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Evaluate an app for required data, errors, appeal, alternatives and cost."
+        },
+        {
+          "id": "UM-15-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Propose an AI learning exercise with sources, tests, limits and a human reviewer."
+        }
+      ]
+    },
+    {
+      "id": "UM-16",
+      "area": "IV",
+      "title": "Listening and empathy",
+      "lesson": [
+        "Understanding starts with listening rather than assuming someone else's feelings or motives. Empathy does not mean approving harm or abandoning boundaries."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-16-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "How can you tell whether someone wishes to speak?"
+        },
+        {
+          "id": "UM-16-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Paraphrase an imaginary statement without adding a diagnosis or guessed motive."
+        },
+        {
+          "id": "UM-16-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "In a voluntary conversation, ask the speaker to check your paraphrase."
+        },
+        {
+          "id": "UM-16-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Explore a situation in which understanding and approval lead to different responses."
+        },
+        {
+          "id": "UM-16-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Create a listening worksheet for pairs or groups."
+        }
+      ]
+    },
+    {
+      "id": "UM-17",
+      "area": "IV",
+      "title": "Love without possession",
+      "lesson": [
+        "Affection does not grant ownership over another person's freedom. A request differs from control; consent needs real alternatives and material independence can help protect choice."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-17-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name two affectionate actions that leave the other person free."
+        },
+        {
+          "id": "UM-17-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish a request, an agreement and control in a fictional scene."
+        },
+        {
+          "id": "UM-17-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Ask for closeness in a way that leaves room for refusal."
+        },
+        {
+          "id": "UM-17-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Examine how economic dependence, isolation or fear can restrict consent."
+        },
+        {
+          "id": "UM-17-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Create a guide to mutual respect with examples of boundaries."
+        }
+      ]
+    },
+    {
+      "id": "UM-18",
+      "area": "IV",
+      "title": "Consent, boundaries and the right to say no",
+      "lesson": [
+        "Agreement is meaningful only when refusal is genuinely possible. Consent has a scope, can change and is affected by power differences; respect privacy and do not pressure people."
+      ],
+      "sources": [
+        "DU",
+        "AI"
+      ],
+      "activities": [
+        {
+          "id": "UM-18-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Identify a daily situation in which it is right to ask first."
+        },
+        {
+          "id": "UM-18-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish consent to take, keep and publish a photograph."
+        },
+        {
+          "id": "UM-18-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Request permission for a small non-sensitive activity and accept no without insisting."
+        },
+        {
+          "id": "UM-18-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Evaluate an agreement between people with unequal power."
+        },
+        {
+          "id": "UM-18-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design a simple voluntary participation form."
+        }
+      ]
+    },
+    {
+      "id": "UM-19",
+      "area": "IV",
+      "title": "Disagreement, mistakes and repair",
+      "lesson": [
+        "An idea can be challenged without attacking the person. An apology, explanation and repair are different; correcting an error is a responsibility, not humiliation."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-19-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Say “I disagree” without insulting anyone."
+        },
+        {
+          "id": "UM-19-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish apology, explanation and repair."
+        },
+        {
+          "id": "UM-19-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Correct a minor false statement you shared, when appropriate."
+        },
+        {
+          "id": "UM-19-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Analyze a disagreement involving unequal resources or power."
+        },
+        {
+          "id": "UM-19-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Draft a correction policy for a group or publication."
+        }
+      ]
+    },
+    {
+      "id": "UM-20",
+      "area": "IV",
+      "title": "Friendship, reciprocity and community",
+      "lesson": [
+        "People are not instruments to use when convenient. Reciprocity allows different capacities, changing needs and voluntary generosity; community resources can expand freedom."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-20-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name an act of friendship that costs no money."
+        },
+        {
+          "id": "UM-20-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish reciprocity from compulsory exchange in a fictional case."
+        },
+        {
+          "id": "UM-20-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Choose a small voluntary contribution or ask for help you need."
+        },
+        {
+          "id": "UM-20-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two ways to share responsibilities among people with different capacities."
+        },
+        {
+          "id": "UM-20-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design a small free resource for a community."
+        }
+      ]
+    },
+    {
+      "id": "UM-21",
+      "area": "V",
+      "title": "Memory and identity",
+      "lesson": [
+        "Memories help shape identity without fixing the future. Preserve sources and uncertainty; a remembered interpretation is different from what a record actually shows."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-21-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Recall a neutral memory and an object associated with it."
+        },
+        {
+          "id": "UM-21-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Describe an imaginary photo in two columns: visible and interpreted."
+        },
+        {
+          "id": "UM-21-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Write a short note with a date, source and remaining uncertainty."
+        },
+        {
+          "id": "UM-21-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two incompatible accounts of an imaginary event."
+        },
+        {
+          "id": "UM-21-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design a personal archive with private, shareable and public categories."
+        }
+      ]
+    },
+    {
+      "id": "UM-22",
+      "area": "V",
+      "title": "Pain, loss and impermanence",
+      "lesson": [
+        "Something precious can end without losing its meaning. Remembrance is optional and a digital character is not the living presence of a person; seek human support when needed."
+      ],
+      "sources": [
+        "OMS",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-22-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Choose a mild or fictional change. What might remain meaningful?"
+        },
+        {
+          "id": "UM-22-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish keeping a memory, keeping an object and maintaining a present relationship."
+        },
+        {
+          "id": "UM-22-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "If you wish, make a kind gesture for something meaningful, or choose not to."
+        },
+        {
+          "id": "UM-22-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Examine how an archive or digital character can support remembrance without pretending to be the person."
+        },
+        {
+          "id": "UM-22-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design an optional group memory activity that asks for no personal bereavement."
+        }
+      ]
+    },
+    {
+      "id": "UM-23",
+      "area": "V",
+      "title": "Beauty, art and imagination",
+      "lesson": [
+        "Beauty can be found, created and shared without expensive possessions. Distinguish what an artwork depicts from interpretations and historical evidence, and respect creators' rights."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-23-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Notice an accessible shape, sound or color around you."
+        },
+        {
+          "id": "UM-23-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Separate description, interpretation and historical information about a known artwork."
+        },
+        {
+          "id": "UM-23-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Make something with available resources, without a duty to show it."
+        },
+        {
+          "id": "UM-23-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare how the same image changes meaning in two contexts."
+        },
+        {
+          "id": "UM-23-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Prepare a small exhibition of your own or authorized works."
+        }
+      ]
+    },
+    {
+      "id": "UM-24",
+      "area": "V",
+      "title": "Learning, making and teaching",
+      "lesson": [
+        "Knowledge grows when people can use, verify and transmit it. Teaching must adapt to different needs; success is evidence of learning, never a measure of a person's worth."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-24-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name a skill you would like to learn and why."
+        },
+        {
+          "id": "UM-24-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Break down a harmless technique into three steps and a success criterion."
+        },
+        {
+          "id": "UM-24-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Try a short task such as folding paper or sorting a list."
+        },
+        {
+          "id": "UM-24-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two ways to teach people with different needs: text, audio or demonstration."
+        },
+        {
+          "id": "UM-24-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Produce a reusable lesson with goal, accessible materials, instructions, checks and license."
+        }
+      ]
+    },
+    {
+      "id": "UM-25",
+      "area": "V",
+      "title": "Home, belonging and personal space",
+      "lesson": [
+        "Housing is a condition of security, not just a possession. Personal space, accessibility, income, services and legal protection affect autonomy; respect boundaries and never shame people for their housing circumstances."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-25-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "What makes a space welcoming and safe?"
+        },
+        {
+          "id": "UM-25-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Draw an imaginary room distinguishing personal and common space."
+        },
+        {
+          "id": "UM-25-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Choose a small reversible improvement or describe it if you cannot make it."
+        },
+        {
+          "id": "UM-25-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Examine how income, contracts, disability and services affect housing autonomy."
+        },
+        {
+          "id": "UM-25-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Create a respectful cohabitation guide with negotiable rules."
+        }
+      ]
+    },
+    {
+      "id": "UM-26",
+      "area": "VI",
+      "title": "Rights, freedom and pluralism",
+      "lesson": [
+        "Shared freedom protects people whose beliefs differ from ours. Rights can come into tension; consider fair procedures, consequences and alternatives without imposing a doctrine."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-26-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name a freedom important to you and explain why it matters to others."
+        },
+        {
+          "id": "UM-26-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Read an article of the Universal Declaration of Human Rights and rephrase it."
+        },
+        {
+          "id": "UM-26-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "In a voluntary discussion, make room for a minority view without forcing anyone to speak."
+        },
+        {
+          "id": "UM-26-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two rights in tension in a fictional case."
+        },
+        {
+          "id": "UM-26-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Propose a rights charter for a learning community."
+        }
+      ]
+    },
+    {
+      "id": "UM-27",
+      "area": "VI",
+      "title": "Justice, institutions and citizenship",
+      "lesson": [
+        "Freedom depends on public institutions, fair access and accountable decisions as well as individual choices. Use lawful participation, transparency and review rather than imposing a political orientation."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-27-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name a shared service that makes everyday freedom possible."
+        },
+        {
+          "id": "UM-27-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish a rule, an administrative decision and a promise in a fictional example."
+        },
+        {
+          "id": "UM-27-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Find the official information or complaints channel for a non-urgent service."
+        },
+        {
+          "id": "UM-27-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Analyze a service change by cost, access, affected groups and alternatives."
+        },
+        {
+          "id": "UM-27-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Prepare a respectful, documented civic request on a real or fictional issue."
+        }
+      ]
+    },
+    {
+      "id": "UM-28",
+      "area": "VI",
+      "title": "Nature, resources and future generations",
+      "lesson": [
+        "Resource use has consequences beyond individual consumption. Compare environmental effects, durability, cost and accessibility; sustainability must not require sacrificing essential food, heating or care."
+      ],
+      "sources": [
+        "ENV",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-28-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name a natural resource you depend on daily."
+        },
+        {
+          "id": "UM-28-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Trace an imaginary object's life cycle: materials, production, use and disposal."
+        },
+        {
+          "id": "UM-28-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Choose one safe reduction in waste compatible with your needs."
+        },
+        {
+          "id": "UM-28-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Compare two alternatives by environmental impact, cost, durability and accessibility."
+        },
+        {
+          "id": "UM-28-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Design a voluntary local initiative with a goal, measure and review."
+        }
+      ]
+    },
+    {
+      "id": "UM-29",
+      "area": "VI",
+      "title": "Technology, power and responsibility",
+      "lesson": [
+        "Technology can expand access or concentrate power. Ask who decides, benefits and bears errors; document alternatives and keep automation reviewable and stoppable."
+      ],
+      "sources": [
+        "AI",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-29-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "Name a useful technology and one decision you would not delegate to it."
+        },
+        {
+          "id": "UM-29-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish portability, privacy and human control."
+        },
+        {
+          "id": "UM-29-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Export a test file and open it elsewhere."
+        },
+        {
+          "id": "UM-29-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Analyze automation by decision-maker, errors, benefits, risks, cost, review and stop conditions."
+        },
+        {
+          "id": "UM-29-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Prepare a small technical proposal with purpose, limits, minimal data, tests and accountability."
+        }
+      ]
+    },
+    {
+      "id": "UM-30",
+      "area": "VI",
+      "title": "Legacy, future and transmission",
+      "lesson": [
+        "An idea can survive through people free to understand, reject and improve it. Preserve originals, attribution, rights and recoverable copies; do not invent a deceased person's wishes or claim a simulated consciousness."
+      ],
+      "sources": [
+        "DU",
+        "AI",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-30-01",
+          "level": "01",
+          "title": "Discover",
+          "prompt": "What would you like to teach someone in the future?"
+        },
+        {
+          "id": "UM-30-02",
+          "level": "02",
+          "title": "Understand",
+          "prompt": "Distinguish an original, an identical copy, a translation and a new edition."
+        },
+        {
+          "id": "UM-30-03",
+          "level": "03",
+          "title": "Practice",
+          "prompt": "Save a small test resource with date and version, copy it and reopen it."
+        },
+        {
+          "id": "UM-30-04",
+          "level": "04",
+          "title": "Explore deeply",
+          "prompt": "Describe information needed to maintain a project when its founder is unavailable."
+        },
+        {
+          "id": "UM-30-05",
+          "level": "05",
+          "title": "Contribute",
+          "prompt": "Contribute an original teaching resource in a separate folder."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "title": "A map of enough",
+      "instructions": "Protect essential needs first. Use fictional figures if preferred. Do not discard necessary or meaningful belongings.",
+      "fields": [
+        "What I need to live safely — housing, food, health, energy, transport, tools and aids",
+        "Available resources and support — income, services, networks, time and skills",
+        "What I want and why — usefulness, pleasure, memories, comparison, plans",
+        "One reversible choice — buy, wait, repair, share or keep; why?",
+        "Boundary — which needs and commitments remain protected?"
+      ]
+    },
+    {
+      "title": "Essential budget — educational model",
+      "instructions": "Use one currency and keep personal information private. If funds are insufficient, seek qualified support and protect essentials.",
+      "fields": [
+        "Available income per period — separate irregular income",
+        "Essential costs — housing, utilities, food, healthcare, essential transport",
+        "Obligations and irregular expenses — payments, due dates, annual costs apportioned to the period",
+        "Margin and flexible spending — income minus essentials, obligations and provision for irregular costs",
+        "Options and checks — what can change safely, and who can help verify it?"
+      ]
+    },
+    {
+      "title": "Before a purchase",
+      "instructions": "For non-urgent decisions. No purchase or sacrifice is required.",
+      "fields": [
+        "Item or service — function and desire",
+        "Total cost — price, maintenance, duration, transport, subscriptions",
+        "Alternatives — use existing items, borrow, repair, buy or postpone",
+        "Pressures and information — evidence and emotional appeals",
+        "Free decision and review — choice, reason, date and condition for reconsidering"
+      ]
+    },
+    {
+      "title": "My week: time and values",
+      "instructions": "Do not compare your time with a universal standard. Consider obligations, health, care and recovery.",
+      "fields": [
+        "Necessary time — work, home, travel, care and chores",
+        "Rest and needs — conditions that protect health and safety",
+        "Chosen time — a meaningful activity without a productivity requirement",
+        "Real room for change — a small reversible adjustment",
+        "Review — what worked, and what depends on others?"
+      ]
+    },
+    {
+      "title": "Three checks for free thinking",
+      "instructions": "Use a verifiable claim. Sharing personal reflections is optional.",
+      "fields": [
+        "Fact, inference, hypothesis or unknown — exact claim and provenance",
+        "Evidence and primary source — who, where, when, what was observed?",
+        "Independent counterevidence — which source is independent?",
+        "Revision condition — what finding would change my conclusion?",
+        "Correction — what can I conclude now, and what remains uncertain?"
+      ]
+    },
+    {
+      "title": "A relationship without possession",
+      "instructions": "Use a fictional situation if preferred. Do not confront a dangerous relationship alone using this worksheet.",
+      "fields": [
+        "Need or desire — what can I express without demanding obedience?",
+        "Other perspective — what did they actually say, and what is unknown?",
+        "Request and possibility of no — write a non-coercive request",
+        "Boundaries — what protects me and respects the other person?",
+        "Next step — agreement, distance, support, correction or no action"
+      ]
+    },
+    {
+      "title": "A useful, open legacy",
+      "instructions": "Use only your own or authorized works. Do not publish private or personal material.",
+      "fields": [
+        "Purpose and audience — concrete need",
+        "Content and sources — originals, references, facts versus hypotheses",
+        "Rights and attribution — authors, licenses, permissions, exclusions",
+        "Testing and review — limits, independent checks, correction",
+        "Preservation and future — version, copies, recovery, human responsibility"
+      ]
+    }
+  ],
+  "sources": {
+    "DU": {
+      "title": "UN — Human rights",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/"
+    },
+    "OMS": {
+      "title": "WHO — Managing stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927"
+    },
+    "FIN": {
+      "title": "EU/OECD — Financial competence",
+      "url": "https://doi.org/10.1787/510f133c-en"
+    },
+    "MIL": {
+      "title": "UNESCO — Media and information literacy",
+      "url": "https://www.unesco.org/mil4teachers/en/curriculum"
+    },
+    "AI": {
+      "title": "UNESCO — AI ethics",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+    },
+    "ENV": {
+      "title": "UNEP — Sustainable lifestyles",
+      "url": "https://www.unep.org/en/what-we-do/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and"
+    }
+  },
+  "original_sha256": "293e3fc46ca9be39c2041d5fadd941a09d9101f6590e849c32049a801eedf259",
+  "original_path": "../it/curricolo_originale.json"
+}
