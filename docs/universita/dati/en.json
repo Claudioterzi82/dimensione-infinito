@@ -1,6 +1,6 @@
 {
   "schema": "dimensione-infinito/universita/3",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "date": "2026-12-08",
   "language": "en",
   "author": "Claudio Terzi — Dimensione ∞",
@@ -99,7 +99,24 @@
           "title": "Contribute",
           "prompt": "Create an anti-humiliation guide for a group, school or workplace and invite voluntary review."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Dignity is a normative principle, not a performance measure: it governs how people are treated even when their actions are judged differently.",
+        "case": "Case: a ranking for an essential service may use relevant criteria, but should provide reasons, accessibility and an avenue for appeal. Compare two criteria and identify anyone excluded without adequate justification.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 1–2"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-02",
@@ -143,7 +160,24 @@
           "title": "Contribute",
           "prompt": "Create an accessibility guide for a short learning activity."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Health and autonomy also depend on material conditions: rest, access to services, safety and meaningful choice. Distinguishing bodily needs from social norms avoids judging everyone by one standard.",
+        "case": "Case: two students face the same assignment but need different recovery times. Design an accommodation that preserves the learning objective without demanding identical conditions.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 25"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-03",
@@ -153,7 +187,8 @@
         "Feelings are real, but their interpretation may be mistaken. Naming an emotion separately from an observable fact can create room to choose; seeking support is legitimate."
       ],
       "sources": [
-        "OMS"
+        "OMS",
+        "EMO"
       ],
       "activities": [
         {
@@ -186,7 +221,24 @@
           "title": "Contribute",
           "prompt": "Design an optional, non-diagnostic emotional literacy activity."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "An emotion can signal a need or appraisal of a situation, but is not evidence of external facts by itself. Regulation is not suppression: it distinguishes feeling, interpretation and action.",
+        "case": "Case: an unanswered message prompts irritation. Formulate two alternative explanations and one respectful question that could clarify the situation before you react.",
+        "reading": {
+          "id": "EMO",
+          "topic": "§ 10.4 · appraisal / physiological responses"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-04",
@@ -230,7 +282,24 @@
           "title": "Contribute",
           "prompt": "Prepare a decision worksheet for everyday changes, including ways to seek support."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Uncertainty concerns what we do not know; risk concerns possible consequences and their probabilities where estimable. A good decision can be reversible even without an exact prediction.",
+        "case": "Case: you consider changing jobs but lack information. Separate estimable risks, unknowns and constraints; design a low-cost trial that produces information without forcing an immediate commitment.",
+        "reading": {
+          "id": "OMS",
+          "topic": "Grounding / acting on values"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-05",
@@ -241,7 +310,8 @@
       ],
       "sources": [
         "DU",
-        "OMS"
+        "OMS",
+        "IDENT"
       ],
       "activities": [
         {
@@ -274,7 +344,24 @@
           "title": "Contribute",
           "prompt": "Write a provisional five-principle personal charter with a review date."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Identity includes narratives, roles, relationships and commitments, but no description exhausts a person. Values are criteria to compare when they conflict, not immutable labels.",
+        "case": "Case: a work commitment conflicts with family care. Examine two choices, state what each protects and sacrifices, and identify what would make you reconsider.",
+        "reading": {
+          "id": "IDENT",
+          "topic": "Personal identity: characterization and persistence"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-06",
@@ -320,7 +407,24 @@
           "title": "Contribute",
           "prompt": "Design a conscious-consumption workshop without shaming people or requiring spending."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Needs, wants and preferences are not rigid categories. Sufficiency helps examine which resources enable a dignified life and which purchases respond to social pressures.",
+        "case": "Case: compare two fictional budgets with identical income and different housing conditions. Identify what cannot be cut without compromising an essential function.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Money and transactions / planning and managing finances"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-07",
@@ -364,7 +468,24 @@
           "title": "Contribute",
           "prompt": "Make a printable budget worksheet that requests no names, account details or credentials."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Price measures exchange conditions, not moral worth. Income must also be distinguished from wealth, unavoidable costs and available time.",
+        "case": "Case: two people earn the same amount, but one bears unshared care costs. Compare their effective resources using explicit indicators, without inferring personal merit from economic means.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Planning and managing finances"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-08",
@@ -408,7 +529,24 @@
           "title": "Contribute",
           "prompt": "Create a worksheet to prepare for a conversation with a qualified adviser."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Debt shifts resources across time and creates future obligations. Responsible assessment considers total cost, due dates, contingency margins and alternatives, not only instalments.",
+        "case": "Case: compare two hypothetical offers with equal instalments but different durations. Calculate total payments, state assumptions and assess what happens if income falls.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Credit and debt"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-09",
@@ -452,7 +590,24 @@
           "title": "Contribute",
           "prompt": "Design a worksheet that recognizes unpaid and invisible work in a group."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Time is limited, but paid work and socially useful activity do not coincide. Care, learning and maintenance contribute to collective life even without an observable price.",
+        "case": "Case: create a fictional weekly account of paid hours, care and rest. Propose a redistribution and discuss who benefits and who bears its costs.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 23–24"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-10",
@@ -496,7 +651,24 @@
           "title": "Contribute",
           "prompt": "Design a small voluntary lending or reuse initiative."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Use of an asset can be separated from ownership. Repair and sharing may reduce waste, but require reliability, maintenance and responsibility rules.",
+        "case": "Case: a tool library compares individual purchase, lending and repair. Assess cost, use frequency, accessibility and failure risk; specify when another option would become preferable.",
+        "reading": {
+          "id": "ENV",
+          "topic": "Sustainable lifestyles and skills"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-11",
@@ -540,7 +712,24 @@
           "title": "Contribute",
           "prompt": "Draft rules for a discussion group that welcomes disagreement."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Methodical doubt does not mean denying everything: it requires criteria proportionate to the strength of claims. Distinguishing freedom of opinion from evidence reliability enables informed disagreement.",
+        "case": "Case: two authors defend opposite views. Reconstruct the strongest version of each, identify a shared fact and evidence that could distinguish their interpretations.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 18–19"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-12",
@@ -583,7 +772,24 @@
           "title": "Contribute",
           "prompt": "Prepare a public fact-check sheet without personal data and request independent review."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "A primary source is not automatically correct; a secondary source can be rigorous when it explains its method and dependencies. Correction belongs to knowledge, not defeat.",
+        "case": "Case: three articles repeat a figure copied from one another. Trace the chain to the original data and prepare a dated correction if you discover an error.",
+        "reading": {
+          "id": "MIL",
+          "topic": "Media and Information Literacy · access / evaluate"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-13",
@@ -627,7 +833,24 @@
           "title": "Contribute",
           "prompt": "Create a media literacy worksheet for a group."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Distinguish persuasion from falsehood: the former concerns influence, the latter factual accuracy. A persuasive message can be true.",
+        "case": "Compare two fictional advertisements: identify the measurable claim, emotional appeal and missing information. Identify an independent source that could verify the claim.",
+        "reading": {
+          "id": "MIL",
+          "topic": "Advertising / misinformation"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-14",
@@ -637,7 +860,8 @@
         "Science advances by testing and revising explanations. Association is not necessarily causation; good investigations document methods and limitations and protect participants."
       ],
       "sources": [
-        "MIL"
+        "MIL",
+        "METHOD"
       ],
       "activities": [
         {
@@ -670,7 +894,24 @@
           "title": "Contribute",
           "prompt": "Write a replicable procedure for a harmless observation."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Causal inference needs a credible comparison with what would have happened without an intervention. Randomized, observational and modelling approaches face different constraints; none eliminates all error.",
+        "case": "A group studies with a new method and scores higher. Design a comparison with an equivalent group, preset criteria and potential confounders.",
+        "reading": {
+          "id": "METHOD",
+          "topic": "Observation, experiment, hypothesis"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-15",
@@ -714,7 +955,24 @@
           "title": "Contribute",
           "prompt": "Propose an AI learning exercise with sources, tests, limits and a human reviewer."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Fluent AI output does not certify accuracy. Evaluation separates correctness, citations, robustness to question changes and handling of insufficient information.",
+        "case": "Use three verifiable questions and one lacking sufficient information. Define a rubric before comparing two assistants; do not upload private data.",
+        "reading": {
+          "id": "AI",
+          "topic": "Transparency / human oversight"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-16",
@@ -757,7 +1015,24 @@
           "title": "Contribute",
           "prompt": "Create a listening worksheet for pairs or groups."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Active listening distinguishes reported content, interpretation and confirmation by the speaker. Understanding a view does not mean endorsing it; an open question allows correction of our summary.",
+        "case": "Simulate a disagreement between two fictional people. Write a neutral paraphrase for each and ask for confirmation before offering a solution.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 1 · normative context"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-17",
@@ -767,7 +1042,8 @@
         "Affection does not grant ownership over another person's freedom. A request differs from control; consent needs real alternatives and material independence can help protect choice."
       ],
       "sources": [
-        "DU"
+        "DU",
+        "LOVE"
       ],
       "activities": [
         {
@@ -800,7 +1076,24 @@
           "title": "Contribute",
           "prompt": "Create a guide to mutual respect with examples of boundaries."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Philosophical accounts of love discuss union, care and valuing another person. A tension exists between closeness and autonomy; no account justifies coercion.",
+        "case": "Compare two fictional relationship models: what room do they leave for friendships, disagreement and leaving? Argue without imposing one model.",
+        "reading": {
+          "id": "LOVE",
+          "topic": "Union / concern / valuing"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-18",
@@ -844,7 +1137,24 @@
           "title": "Contribute",
           "prompt": "Design a simple voluntary participation form."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Specific consent identifies purpose, necessary information and withdrawal; legal bases and duties for data processing depend on context. Educational practice should not turn access into implicit consent to other uses.",
+        "case": "Design an optional form for sharing a fictional reflection: separate reading, publication and research, and allow refusal without penalty.",
+        "reading": {
+          "id": "AI",
+          "topic": "Privacy and data protection"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-19",
@@ -888,7 +1198,24 @@
           "title": "Contribute",
           "prompt": "Draft a correction policy for a group or publication."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Repair is not reconciliation: the former addresses harm, the latter requires free choice by all involved. Fair procedures include hearing, documentation and boundaries.",
+        "case": "A community mistakenly publishes incorrect data. Prepare a dated correction, a way to notify readers and a criterion for verifying repair.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 8 · normative analogy, not a legal prescription"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-20",
@@ -931,7 +1258,24 @@
           "title": "Contribute",
           "prompt": "Design a small free resource for a community."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Cooperation can produce shared goods but needs rules for access, contributions and conflicts. Equity need not demand identical contributions from people with different resources.",
+        "case": "Design a voluntary neighbourhood library: assign responsibilities, allow access for those unable to contribute, and define a dispute process.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 20 / 27"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-21",
@@ -942,7 +1286,8 @@
       ],
       "sources": [
         "DU",
-        "MIL"
+        "MIL",
+        "MEM"
       ],
       "activities": [
         {
@@ -975,7 +1320,24 @@
           "title": "Contribute",
           "prompt": "Design a personal archive with private, shareable and public categories."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Episodic memory concerns experienced events; semantic memory concerns knowledge and concepts. Reconstructive remembering and theories of personal identity differ from file preservation.",
+        "case": "Compare a fictional recollection with a dated document. Separate agreement, discrepancies and gaps; do not delete the original to make the narrative consistent.",
+        "reading": {
+          "id": "MEM",
+          "topic": "§ 8.1 · episodic / semantic memory"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-22",
@@ -986,7 +1348,8 @@
       ],
       "sources": [
         "OMS",
-        "DU"
+        "DU",
+        "GRIEF"
       ],
       "activities": [
         {
@@ -1019,7 +1382,24 @@
           "title": "Contribute",
           "prompt": "Design an optional group memory activity that asks for no personal bereavement."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Grief does not necessarily follow a universal sequence. Support can respect different needs and timescales; an educational activity cannot replace clinical care or assessment.",
+        "case": "Analyse two fictional people responding differently to loss. Offer each nonmandatory options and identify when qualified support may be appropriate.",
+        "reading": {
+          "id": "GRIEF",
+          "topic": "Coping with loss / no universal sequence"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-23",
@@ -1030,7 +1410,8 @@
       ],
       "sources": [
         "DU",
-        "MIL"
+        "MIL",
+        "CULT"
       ],
       "activities": [
         {
@@ -1063,7 +1444,24 @@
           "title": "Contribute",
           "prompt": "Prepare a small exhibition of your own or authorized works."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Formal analysis studies composition, rhythm and materials; contextual analysis considers provenance, institutions and audiences. Both can help without reducing art to one criterion.",
+        "case": "Choose a public-domain artwork, describe three observable features and propose two interpretations. Verify author and date using a reliable catalogue; separate facts from aesthetic judgments.",
+        "reading": {
+          "id": "CULT",
+          "topic": "Participation in cultural life"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-24",
@@ -1073,7 +1471,8 @@
         "Knowledge grows when people can use, verify and transmit it. Teaching must adapt to different needs; success is evidence of learning, never a measure of a person's worth."
       ],
       "sources": [
-        "DU"
+        "DU",
+        "OER"
       ],
       "activities": [
         {
@@ -1106,7 +1505,24 @@
           "title": "Contribute",
           "prompt": "Produce a reusable lesson with goal, accessible materials, instructions, checks and license."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "A learning objective describes an observable capability. Repeating a definition, applying it and transferring it to a new case are different outcomes; feedback should identify the next improvement.",
+        "case": "Design a short lesson with objective, example, novel exercise and assessment criterion. Ask a reader to try the exercise without extra explanation.",
+        "reading": {
+          "id": "OER",
+          "topic": "Access and quality of learning materials"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-25",
@@ -1116,7 +1532,8 @@
         "Housing is a condition of security, not just a possession. Personal space, accessibility, income, services and legal protection affect autonomy; respect boundaries and never shame people for their housing circumstances."
       ],
       "sources": [
-        "DU"
+        "DU",
+        "HOUSE"
       ],
       "activities": [
         {
@@ -1149,7 +1566,24 @@
           "title": "Contribute",
           "prompt": "Create a respectful cohabitation guide with negotiable rules."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Housing quality includes safety, accessibility, affordable cost and stability as well as emotional meaning. A dignified life does not depend on property ownership.",
+        "case": "Compare two fictional homes with different prices and services. State minimum criteria, negotiable preferences and information to verify before choosing.",
+        "reading": {
+          "id": "HOUSE",
+          "topic": "Adequate housing / indicators"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-26",
@@ -1192,7 +1626,24 @@
           "title": "Contribute",
           "prompt": "Propose a rights charter for a learning community."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "The Universal Declaration is an international normative framework, not an automatic account of enforceable law in every country. Rights conflicts require public reasons, proportionality and legitimate procedures.",
+        "case": "Compare expression and privacy in a fictional photo-publication case. Identify the rights involved and a less intrusive alternative.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 12 / 19"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-27",
@@ -1236,7 +1687,24 @@
           "title": "Contribute",
           "prompt": "Prepare a respectful, documented civic request on a real or fictional issue."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Public-service efficiency and equity are different measures. A better average wait may conceal delays for particular groups; disaggregated indicators and appeal procedures matter.",
+        "case": "A town changes public transport. Design an assessment of time, accessibility, cost and impact across groups without assuming which policy is best.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 21 / 25"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-28",
@@ -1280,7 +1748,24 @@
           "title": "Contribute",
           "prompt": "Design a voluntary local initiative with a goal, measure and review."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Life-cycle assessment considers production, use and end-of-life with explicit boundaries and functional unit. A durable item is not automatically preferable if use consumes far more resources.",
+        "case": "Compare two reusable containers and a disposable one for the same service: specify uses, washing, transport and missing data. Do not invent precise emissions.",
+        "reading": {
+          "id": "ENV",
+          "topic": "Sustainable consumption / lifestyles"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-29",
@@ -1324,7 +1809,24 @@
           "title": "Contribute",
           "prompt": "Prepare a small technical proposal with purpose, limits, minimal data, tests and accountability."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Technology governance distinguishes designers, operators, users and affected people. Effective control identifies who may change rules, verify outcomes and stop a process; transparency alone does not ensure viable alternatives.",
+        "case": "Draw a responsibility matrix for a digital learning service: minimal access, checks, export, error handling and an exit option.",
+        "reading": {
+          "id": "AI",
+          "topic": "Accountability / human oversight"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-30",
@@ -1336,7 +1838,8 @@
       "sources": [
         "DU",
         "AI",
-        "MIL"
+        "MIL",
+        "MEMPHIL"
       ],
       "activities": [
         {
@@ -1369,7 +1872,24 @@
           "title": "Contribute",
           "prompt": "Contribute an original teaching resource in a separate folder."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Preservation has at least three distinct aims: byte integrity, future readability and reliable provenance. A verified copy is not necessarily a true source; an unreadable copy does not make knowledge accessible.",
+        "case": "Prepare a fictional archive of three works with author, version, format, rights and checksum. Simulate recovery in another folder and record missing items.",
+        "reading": {
+          "id": "MEMPHIL",
+          "topic": "Memory and personal identity · contrast with digital preservation"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-31",
@@ -1381,7 +1901,8 @@
       "example": "Someone hears the same music at two different times. The piece is identical, the experience changes. We can describe the difference without claiming to know all its causes.",
       "caution": "Do not use introspection as diagnosis or proof of another person's consciousness.",
       "sources": [
-        "MIL"
+        "MIL",
+        "CONSC"
       ],
       "activities": [
         {
@@ -1414,7 +1935,24 @@
           "title": "Contribute",
           "prompt": "Create a sheet with three definitions of consciousness and their open questions."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Consciousness research distinguishes neural correlates, functional access and phenomenal character. Global workspace and integrated information theories offer different explanations; language performance alone does not establish experience.",
+        "case": "Compare two theories by target phenomenon, prediction and limitation. Separate TAC and POTENTIA's functional results from the open phenomenal question.",
+        "reading": {
+          "id": "CONSC",
+          "topic": "Science of consciousness / theoretical approaches"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-32",
@@ -1460,7 +1998,24 @@
           "title": "Contribute",
           "prompt": "Create a comparative guide with sources, disagreements and the right not to join."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Science–religion relations include conflict, independence and dialogue; these are interpretive frameworks, not exhaustive classifications of traditions. Empirical claims need evidence even when religiously or philosophically motivated.",
+        "case": "Compare symbolic meaning and a causal claim about a fictional ritual. Identify evidence for the latter without claiming to disprove personal meaning.",
+        "reading": {
+          "id": "REL",
+          "topic": "Conflict / independence / dialogue"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-33",
@@ -1505,7 +2060,24 @@
           "title": "Contribute",
           "prompt": "Design a learning space with different ways to focus and an option to leave."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Selective attention prioritizes some information; frequent task switching can have costs. Performance also depends on difficulty, context and individual differences; a small exercise is not a diagnosis.",
+        "case": "Compare two short reading sessions with and without notifications using similar texts. Alternate order, measure comprehension and state sample limitations.",
+        "reading": {
+          "id": "OMS",
+          "topic": "Grounding · practical context, not a cognitive experiment"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-34",
@@ -1551,7 +2123,24 @@
           "title": "Contribute",
           "prompt": "Create a decision grid with real options, consequences and a way to challenge the decision."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Compatibilism holds that some forms of freedom are compatible with determinism; other views demand a different relation between choice and causes. Showing antecedents of a decision does not settle moral responsibility.",
+        "case": "Present a choice under pressure and analyse it under two philosophical positions. Distinguish alternatives, control, coercion and responsibility without declaring the dispute resolved.",
+        "reading": {
+          "id": "FREE",
+          "topic": "Compatibilism / moral responsibility"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-35",
@@ -1597,7 +2186,24 @@
           "title": "Contribute",
           "prompt": "Prepare a reusable resource with attribution, licence, sources and recovery instructions."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Theories of meaning debate subjective attitudes, objective goods or combinations of both. Leaving a work to the future is a possible choice, not a condition of life's worth.",
+        "case": "Imagine an archive for readers in fifty years: decide what to pass on, what remains private and which choices to leave to recipients. Do not equate an archive with continuity of a conscious subject.",
+        "reading": {
+          "id": "MEAN",
+          "topic": "Subjective / objective theories of meaning"
+        },
+        "objective": "Apply the lesson concept to the case and justify a checkable conclusion.",
+        "counterexample": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+        "rubric": [
+          "Concepts accurately defined",
+          "Concrete, reasoned application",
+          "Identifiable source or evidence",
+          "Alternative, limitation or possible error stated"
+        ],
+        "status": "editorial_review_pending"
+      }
     }
   ],
   "worksheets": [
@@ -1702,7 +2308,7 @@
     },
     "ENV": {
       "title": "UNEP — Sustainable lifestyles",
-      "url": "https://www.unep.org/topics/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and-skills"
+      "url": "https://www.unep.org/en/what-we-do/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and"
     },
     "FREE": {
       "title": "Stanford Encyclopedia of Philosophy — Free Will",
@@ -1715,6 +2321,50 @@
     "MEAN": {
       "title": "Stanford Encyclopedia of Philosophy — The Meaning of Life",
       "url": "https://plato.stanford.edu/entries/life-meaning/"
+    },
+    "IDENT": {
+      "title": "Stanford Encyclopedia of Philosophy — Personal Identity",
+      "url": "https://plato.stanford.edu/entries/identity-personal/"
+    },
+    "EMO": {
+      "title": "OpenStax Psychology 2e — 10.4 Emotion",
+      "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion"
+    },
+    "METHOD": {
+      "title": "Stanford Encyclopedia of Philosophy — Scientific Method",
+      "url": "https://plato.stanford.edu/entries/scientific-method/"
+    },
+    "LOVE": {
+      "title": "Stanford Encyclopedia of Philosophy — Love",
+      "url": "https://plato.stanford.edu/entries/love/"
+    },
+    "MEM": {
+      "title": "OpenStax Psychology 2e — 8.1 How Memory Functions",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+    },
+    "GRIEF": {
+      "title": "American Psychological Association — Grief: coping with loss",
+      "url": "https://www.apa.org/helpcenter/grief"
+    },
+    "CULT": {
+      "title": "UNESCO — Cultural rights",
+      "url": "https://www.unesco.org/en/mondiacult/cultural-rights"
+    },
+    "OER": {
+      "title": "UNESCO — Open Educational Resources",
+      "url": "https://www.unesco.org/en/open-educational-resources"
+    },
+    "HOUSE": {
+      "title": "OHCHR — Right to adequate housing",
+      "url": "https://innovation.ohchr.org/ghro/right-to-housing.html"
+    },
+    "CONSC": {
+      "title": "Stanford Encyclopedia of Philosophy — Consciousness",
+      "url": "https://plato.stanford.edu/entries/consciousness/"
+    },
+    "MEMPHIL": {
+      "title": "Stanford Encyclopedia of Philosophy — Memory",
+      "url": "https://plato.stanford.edu/entries/memory/"
     }
   },
   "original_sha256": "293e3fc46ca9be39c2041d5fadd941a09d9101f6590e849c32049a801eedf259",
@@ -1950,12 +2600,47 @@
     "Lila",
     "The Architects"
   ],
-  "previous_edition": "2.1.0",
+  "previous_edition": "3.0.0",
   "provenance": {
     "previous_manifest_sha256": "4acfb015268ea6b6479c592d159cd8afad63a6c815b5504b40c69629a29d9338",
     "uploaded_html_sha256": "0b396a00adbcf448370b5e9c87f8327a65cd17cacc882f8861ff0352bca7c7b7",
     "original_source": "../originali/Dimensione_Umanita_2.0.0_originale.html",
     "new_chapters": "UM-31–UM-35: original educational texts, AI-assisted multilingual edition, independent linguistic and pedagogical review pending.",
-    "voice_basis": "Six perspectives adapted from Stanza delle Voci 0.4.0; no original private manuscript redistributed; scripted prompts, no real-person simulation."
+    "voice_basis": "Six perspectives adapted from Stanza delle Voci 0.4.0; no original private manuscript redistributed; scripted prompts, no real-person simulation.",
+    "v4": {
+      "date": "2026-12-09",
+      "baseline_commit": "d558d6d484367c5ca015e6cbe4101842bb6b946a",
+      "status": "AI-assisted editorial extension; no independent academic or linguistic certification",
+      "scope": "35 concept extensions, 35 distinct applied cases and guided readings per language; former lessons and activities preserved; older adaptations remain shorter",
+      "source_review": "reference relevance checked, not exhaustive claim-level verification"
+    }
+  },
+  "studyUI": {
+    "edition": "Edition 4.0 · critical studies · 9 December 2026",
+    "position": "Independent cultural project, not an accredited university. Introductory and advanced reading materials; independent disciplinary, pedagogical and linguistic review still needed.",
+    "aim": "Observable learning objective",
+    "study": "Critical study",
+    "case": "Applied workshop",
+    "read": "Guided reading",
+    "note": "References were checked for relevance as starting points. Distinguish norms, explanations, evidence and hypotheses. A reading does not certify every claim in the lesson.",
+    "rubric": "Self-assessment · 0–2 per criterion",
+    "criteria": [
+      "Concepts accurately defined",
+      "Concrete, reasoned application",
+      "Identifiable source or evidence",
+      "Alternative, limitation or possible error stated"
+    ],
+    "scores": [
+      "0 · missing",
+      "1 · partial",
+      "2 · complete"
+    ],
+    "feedback": "Indicative score, not certification. Revise any criterion below 2.",
+    "counter": "Counterexample: seek a case where the criterion or explanation is insufficient; state what would change your conclusion.",
+    "legacy": "Complete edition 3.0.0 (archive)",
+    "tac": "TAC ∞ · Academy of Possibilities",
+    "culture": "Terzo Sguardo",
+    "report": "Revision record",
+    "goal": "Apply the lesson concept to the case and justify a checkable conclusion."
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema": "dimensione-infinito/universita/3",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "date": "2026-12-08",
   "language": "fr",
   "author": "Claudio Terzi — Dimensione ∞",
@@ -99,7 +99,24 @@
           "title": "Contribuer",
           "prompt": "Crée une fiche contre l'humiliation pour une école, un groupe ou un lieu de travail ; invite à une relecture volontaire."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La dignité est un principe normatif, non une mesure des performances : elle guide le traitement des personnes même lorsque leurs actes sont jugés différemment.",
+        "case": "Cas : un classement pour un service essentiel peut utiliser des critères pertinents, mais doit prévoir motivation, accessibilité et recours. Comparez deux critères et cherchez qui pourrait être exclu sans raison suffisante.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 1–2"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-02",
@@ -143,7 +160,24 @@
           "title": "Contribuer",
           "prompt": "Prépare un guide d'accessibilité pour une courte activité éducative."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La santé et l’autonomie dépendent aussi des conditions matérielles : repos, accès aux services, sécurité et choix. Distinguer besoins corporels et normes sociales évite de juger chacun selon un modèle unique.",
+        "case": "Cas : deux étudiants ont le même devoir mais des temps de récupération différents. Proposez un aménagement qui conserve l’objectif pédagogique sans imposer des conditions identiques.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 25"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-03",
@@ -153,7 +187,8 @@
         "Une émotion est réelle, mais son interprétation peut être erronée. Distinguer le fait observé, le sentiment et l'hypothèse aide à choisir une réponse ; le soutien d'autrui est légitime."
       ],
       "sources": [
-        "OMS"
+        "OMS",
+        "EMO"
       ],
       "activities": [
         {
@@ -186,7 +221,24 @@
           "title": "Contribuer",
           "prompt": "Crée une activité facultative d'éducation émotionnelle, sans diagnostic."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Une émotion peut signaler un besoin ou une évaluation, mais ne prouve pas à elle seule les faits. Réguler n’est pas supprimer : c’est distinguer sensation, interprétation et action.",
+        "case": "Cas : un message sans réponse suscite de l’irritation. Formulez deux explications alternatives et une question respectueuse pour vérifier la situation avant de réagir.",
+        "reading": {
+          "id": "EMO",
+          "topic": "§ 10.4 · appraisal / physiological responses"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-04",
@@ -230,7 +282,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une fiche de décision qui inclut la possibilité de demander de l'aide."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L’incertitude concerne ce que nous ignorons ; le risque concerne les conséquences possibles et leurs probabilités lorsqu’elles sont estimables. Une décision peut être réversible sans prévision exacte.",
+        "case": "Cas : vous envisagez de changer d’emploi avec peu d’informations. Distinguez risques estimables, inconnues et contraintes ; concevez un essai peu coûteux sans engagement immédiat.",
+        "reading": {
+          "id": "OMS",
+          "topic": "Grounding / acting on values"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-05",
@@ -241,7 +310,8 @@
       ],
       "sources": [
         "DU",
-        "OMS"
+        "OMS",
+        "IDENT"
       ],
       "activities": [
         {
@@ -274,7 +344,24 @@
           "title": "Contribuer",
           "prompt": "Rédige une charte personnelle provisoire de cinq principes et une date de révision."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L’identité comprend récits, rôles, relations et engagements, sans qu’aucune description épuise une personne. Les valeurs sont des critères à comparer en cas de conflit, non des étiquettes immuables.",
+        "case": "Cas : un engagement professionnel entre en conflit avec le soin familial. Examinez deux choix, leurs bénéfices et sacrifices, puis indiquez quand vous réviseriez la décision.",
+        "reading": {
+          "id": "IDENT",
+          "topic": "Personal identity: characterization and persistence"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-06",
@@ -320,7 +407,24 @@
           "title": "Contribuer",
           "prompt": "Conçois un atelier de consommation réfléchie sans culpabilisation ni dépense obligatoire."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Besoins, désirs et préférences ne sont pas des catégories rigides. La suffisance permet d’examiner les ressources nécessaires à une vie digne et les achats dictés par des pressions sociales.",
+        "case": "Cas : comparez deux budgets fictifs de même revenu mais de logement différent. Identifiez ce qui ne peut être réduit sans compromettre une fonction essentielle.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Money and transactions / planning and managing finances"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-07",
@@ -364,7 +468,24 @@
           "title": "Contribuer",
           "prompt": "Crée un modèle imprimable sans nom, compte bancaire ni identifiant."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Le prix mesure des conditions d’échange, non la valeur morale. Il faut distinguer revenu, patrimoine, coûts incompressibles et temps disponible.",
+        "case": "Cas : deux personnes gagnent autant, mais l’une supporte seule des coûts de soin. Comparez leurs ressources effectives selon des indicateurs explicites, sans déduire le mérite de la situation économique.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Planning and managing finances"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-08",
@@ -408,7 +529,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une fiche pour un rendez-vous avec un conseiller qualifié."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La dette déplace des ressources dans le temps et crée des obligations futures. Une évaluation responsable considère coût total, échéances, marge pour imprévus et alternatives, pas seulement la mensualité.",
+        "case": "Cas : comparez deux offres hypothétiques de mensualité identique et durée différente. Calculez les paiements totaux, explicitez les hypothèses et examinez une baisse de revenu.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Credit and debt"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-09",
@@ -452,7 +590,24 @@
           "title": "Contribuer",
           "prompt": "Crée une fiche qui reconnaît le travail invisible dans un groupe."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Le temps est limité, mais travail rémunéré et activité socialement utile ne coïncident pas. Soin, apprentissage et entretien contribuent à la vie collective même sans prix observable.",
+        "case": "Cas : construisez un bilan hebdomadaire fictif des heures payées, du soin et du repos. Proposez une redistribution et discutez des bénéfices et des coûts.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 23–24"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-10",
@@ -496,7 +651,24 @@
           "title": "Contribuer",
           "prompt": "Conçois une petite initiative volontaire de prêt ou réemploi."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L’usage d’un bien peut être dissocié de sa propriété. Réparation et partage peuvent réduire les déchets, mais exigent fiabilité, entretien et règles de responsabilité.",
+        "case": "Cas : une bibliothèque d’outils compare achat individuel, prêt et réparation. Évaluez coût, fréquence d’usage, accessibilité et risque de panne ; précisez quand une autre option serait préférable.",
+        "reading": {
+          "id": "ENV",
+          "topic": "Sustainable lifestyles and skills"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-11",
@@ -540,7 +712,24 @@
           "title": "Contribuer",
           "prompt": "Rédige les règles d'un cercle de discussion ouvert au désaccord."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Le doute méthodique ne signifie pas tout nier : il exige des critères proportionnés aux affirmations. Distinguer liberté d’opinion et fiabilité des preuves permet un désaccord informé.",
+        "case": "Cas : deux auteurs défendent des thèses opposées. Reconstruisez leur meilleure version, identifiez un fait commun et une preuve permettant de départager les interprétations.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 18–19"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-12",
@@ -583,7 +772,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une fiche publique de vérification, sans données personnelles, avec contrôle indépendant."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Une source primaire n’est pas automatiquement correcte ; une source secondaire peut être rigoureuse si elle explicite méthode et dépendances. Corriger fait partie du savoir.",
+        "case": "Cas : trois articles répètent un chiffre en se copiant. Remontez la chaîne jusqu’à la donnée originale et préparez une rectification datée en cas d’erreur.",
+        "reading": {
+          "id": "MIL",
+          "topic": "Media and Information Literacy · access / evaluate"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-13",
@@ -627,7 +833,24 @@
           "title": "Contribuer",
           "prompt": "Conçois une fiche d'éducation aux médias pour un groupe."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Distinguez persuasion et fausseté : l’une concerne l’influence, l’autre les faits. Un message persuasif peut être vrai.",
+        "case": "Comparez deux publicités fictives : promesse mesurable, ressort émotionnel et informations manquantes. Identifiez une source indépendante de vérification.",
+        "reading": {
+          "id": "MIL",
+          "topic": "Advertising / misinformation"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-14",
@@ -637,7 +860,8 @@
         "La science progresse en testant et corrigeant ses explications. Une association n'établit pas à elle seule une causalité ; une recherche rigoureuse documente méthodes, limites et sécurité."
       ],
       "sources": [
-        "MIL"
+        "MIL",
+        "METHOD"
       ],
       "activities": [
         {
@@ -670,7 +894,24 @@
           "title": "Contribuer",
           "prompt": "Prépare un protocole reproductible pour une observation sans danger."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L’inférence causale exige un contraste crédible avec ce qui se serait passé sans intervention. Randomisation, observation et modèles répondent à des contraintes différentes ; aucun n’élimine toute erreur.",
+        "case": "Un groupe utilise une nouvelle méthode et obtient de meilleures notes. Proposez un groupe comparable, des critères préalables et des facteurs de confusion.",
+        "reading": {
+          "id": "METHOD",
+          "topic": "Observation, experiment, hypothesis"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-15",
@@ -714,7 +955,24 @@
           "title": "Contribuer",
           "prompt": "Propose un exercice IA avec sources, tests, limites et relecture humaine."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Une réponse fluide d’IA ne garantit pas l’exactitude. Évaluez justesse, citations, robustesse et traitement des informations insuffisantes.",
+        "case": "Utilisez trois questions vérifiables et une sans données suffisantes. Fixez la grille avant de comparer deux assistants, sans données privées.",
+        "reading": {
+          "id": "AI",
+          "topic": "Transparency / human oversight"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-16",
@@ -757,7 +1015,24 @@
           "title": "Contribuer",
           "prompt": "Crée une fiche d'écoute à deux ou en groupe."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L’écoute active distingue propos rapportés, interprétation et confirmation par l’interlocuteur. Comprendre n’est pas approuver ; une question ouverte permet de corriger notre résumé.",
+        "case": "Simulez un désaccord entre deux personnages. Reformulez chacun sans jugement et demandez confirmation avant de proposer une solution.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 1 · normative context"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-17",
@@ -767,7 +1042,8 @@
         "L'affection ne confère aucun droit sur la liberté de l'autre. Une demande n'est pas un contrôle ; le consentement exige des alternatives réelles et peut dépendre de l'autonomie matérielle."
       ],
       "sources": [
-        "DU"
+        "DU",
+        "LOVE"
       ],
       "activities": [
         {
@@ -800,7 +1076,24 @@
           "title": "Contribuer",
           "prompt": "Crée un guide du respect mutuel avec des exemples de limites."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Les théories de l’amour abordent union, sollicitude et valorisation d’autrui. Proximité et autonomie peuvent entrer en tension ; aucune théorie ne justifie la coercition.",
+        "case": "Comparez deux modèles relationnels fictifs : quelle place pour l’amitié, le désaccord et la rupture ? Argumentez sans imposer de modèle unique.",
+        "reading": {
+          "id": "LOVE",
+          "topic": "Union / concern / valuing"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-18",
@@ -844,7 +1137,24 @@
           "title": "Contribuer",
           "prompt": "Conçois un formulaire simple de participation volontaire."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Un consentement précis définit finalité, informations et retrait ; les bases juridiques du traitement dépendent du contexte. Accéder à une leçon ne vaut pas accord implicite pour d’autres usages.",
+        "case": "Concevez un formulaire facultatif pour une réflexion fictive : séparez lecture, publication et recherche, et permettez le refus sans sanction.",
+        "reading": {
+          "id": "AI",
+          "topic": "Privacy and data protection"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-19",
@@ -888,7 +1198,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une politique de correction pour un groupe ou une publication."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Réparation et réconciliation diffèrent : la première répond au dommage, la seconde exige le libre choix de chacun. Une procédure équitable prévoit écoute, documentation et limites.",
+        "case": "Une communauté publie une donnée erronée. Préparez une correction datée, une notification aux lecteurs et un critère de réparation.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 8 · normative analogy, not a legal prescription"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-20",
@@ -931,7 +1258,24 @@
           "title": "Contribuer",
           "prompt": "Conçois une petite ressource commune gratuite."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La coopération produit des biens communs mais exige des règles d’accès, de contribution et de conflit. L’équité n’impose pas des contributions identiques à des personnes aux ressources différentes.",
+        "case": "Concevez une bibliothèque de quartier bénévole : responsabilités, accès pour les personnes ne pouvant contribuer et procédure de désaccord.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 20 / 27"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-21",
@@ -942,7 +1286,8 @@
       ],
       "sources": [
         "DU",
-        "MIL"
+        "MIL",
+        "MEM"
       ],
       "activities": [
         {
@@ -975,7 +1320,24 @@
           "title": "Contribuer",
           "prompt": "Conçois des archives privées, partageables et publiques."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La mémoire épisodique concerne les événements vécus ; la mémoire sémantique, les connaissances. Reconstruction du souvenir et identité personnelle diffèrent de la conservation d’un fichier.",
+        "case": "Comparez un souvenir fictif et un document daté. Distinguez accords, écarts et lacunes sans effacer l’original.",
+        "reading": {
+          "id": "MEM",
+          "topic": "§ 8.1 · episodic / semantic memory"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-22",
@@ -986,7 +1348,8 @@
       ],
       "sources": [
         "OMS",
-        "DU"
+        "DU",
+        "GRIEF"
       ],
       "activities": [
         {
@@ -1019,7 +1382,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une activité facultative de mémoire sans demander de deuil personnel."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Le deuil ne suit pas nécessairement une séquence universelle. Le soutien respecte besoins et rythmes différents ; une activité éducative ne remplace pas des soins.",
+        "case": "Analysez deux personnages réagissant différemment à une perte. Proposez des options facultatives et indiquez quand rechercher une aide qualifiée.",
+        "reading": {
+          "id": "GRIEF",
+          "topic": "Coping with loss / no universal sequence"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-23",
@@ -1030,7 +1410,8 @@
       ],
       "sources": [
         "DU",
-        "MIL"
+        "MIL",
+        "CULT"
       ],
       "activities": [
         {
@@ -1063,7 +1444,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une petite exposition d'œuvres personnelles ou autorisées."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L’analyse formelle étudie composition, rythme et matériaux ; l’analyse contextuelle considère provenance, institutions et publics. Les deux évitent de réduire l’art à un critère.",
+        "case": "Choisissez une œuvre du domaine public, décrivez trois éléments observables et deux interprétations. Vérifiez auteur et date dans un catalogue fiable, en distinguant faits et jugements.",
+        "reading": {
+          "id": "CULT",
+          "topic": "Participation in cultural life"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-24",
@@ -1073,7 +1471,8 @@
         "La connaissance grandit lorsqu'elle peut être utilisée, vérifiée et transmise. L'enseignement s'adapte aux besoins ; la réussite d'un exercice ne mesure pas la valeur humaine."
       ],
       "sources": [
-        "DU"
+        "DU",
+        "OER"
       ],
       "activities": [
         {
@@ -1106,7 +1505,24 @@
           "title": "Contribuer",
           "prompt": "Produis une leçon réutilisable avec objectif, matériel accessible, consignes, vérification et licence."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Un objectif d’apprentissage décrit une capacité observable. Répéter, appliquer et transférer à un cas nouveau sont des résultats différents ; le retour indique une amélioration.",
+        "case": "Concevez une courte leçon : objectif, exemple, exercice inédit et critère. Demandez à un lecteur de l’essayer sans explication supplémentaire.",
+        "reading": {
+          "id": "OER",
+          "topic": "Access and quality of learning materials"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-25",
@@ -1116,7 +1532,8 @@
         "Le logement est une condition de sécurité, pas seulement un bien. Espace personnel, accessibilité, revenu, services et droits favorisent l'autonomie ; respectons les limites et les situations de chacun."
       ],
       "sources": [
-        "DU"
+        "DU",
+        "HOUSE"
       ],
       "activities": [
         {
@@ -1149,7 +1566,24 @@
           "title": "Contribuer",
           "prompt": "Crée un guide de cohabitation respectueuse avec règles négociables."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La qualité du logement comprend sécurité, accessibilité, coût soutenable et stabilité, au-delà de sa valeur affective. Une vie digne ne dépend pas de la propriété.",
+        "case": "Comparez deux logements fictifs avec prix et services différents. Indiquez exigences minimales, préférences négociables et informations à vérifier.",
+        "reading": {
+          "id": "HOUSE",
+          "topic": "Adequate housing / indicators"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-26",
@@ -1192,7 +1626,24 @@
           "title": "Contribuer",
           "prompt": "Propose une charte des droits pour une communauté éducative."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La Déclaration universelle est un cadre normatif international, non la description automatique du droit applicable partout. Les conflits de droits exigent raisons publiques, proportionnalité et procédures légitimes.",
+        "case": "Comparez expression et vie privée dans une publication fictive de photos. Identifiez les droits et une solution moins intrusive.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 12 / 19"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-27",
@@ -1236,7 +1687,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une demande civique documentée et respectueuse, réelle ou fictive."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Efficacité et équité d’un service public diffèrent. Une attente moyenne plus courte peut masquer des retards pour certains groupes ; indicateurs désagrégés et recours comptent.",
+        "case": "Une commune modifie ses transports. Évaluez temps, accessibilité, coût et effets selon les groupes sans présumer la meilleure politique.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 21 / 25"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-28",
@@ -1280,7 +1748,24 @@
           "title": "Contribuer",
           "prompt": "Conçois une initiative locale volontaire avec objectif, mesure et vérification."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L’analyse du cycle de vie considère production, usage et fin de vie avec frontières et unité fonctionnelle explicites. Un objet durable n’est pas automatiquement préférable si son usage consomme davantage.",
+        "case": "Comparez deux contenants réutilisables et un jetable pour le même service : usages, lavage, transport et données manquantes. N’inventez pas d’émissions précises.",
+        "reading": {
+          "id": "ENV",
+          "topic": "Sustainable consumption / lifestyles"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-29",
@@ -1324,7 +1809,24 @@
           "title": "Contribuer",
           "prompt": "Prépare un petit projet technique avec objectif, limites, données minimales, tests et responsabilités."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La gouvernance distingue concepteurs, opérateurs, utilisateurs et personnes affectées. Un contrôle effectif identifie qui peut modifier les règles, vérifier et arrêter un processus ; la transparence ne suffit pas sans alternatives.",
+        "case": "Dessinez une matrice de responsabilités pour un service éducatif : accès minimal, contrôle, export, erreurs et sortie.",
+        "reading": {
+          "id": "AI",
+          "topic": "Accountability / human oversight"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-30",
@@ -1336,7 +1838,8 @@
       "sources": [
         "DU",
         "AI",
-        "MIL"
+        "MIL",
+        "MEMPHIL"
       ],
       "activities": [
         {
@@ -1369,7 +1872,24 @@
           "title": "Contribuer",
           "prompt": "Propose un enseignement original dans un dossier séparé."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La conservation distingue intégrité des octets, lisibilité future et provenance fiable. Une copie vérifiée n’est pas nécessairement vraie ; une copie illisible ne rend pas le savoir accessible.",
+        "case": "Préparez trois œuvres fictives avec auteur, version, format, droits et empreinte. Simulez une restauration dans un autre dossier et notez les manques.",
+        "reading": {
+          "id": "MEMPHIL",
+          "topic": "Memory and personal identity · contrast with digital preservation"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-31",
@@ -1381,7 +1901,8 @@
       "example": "Une personne écoute la même musique à deux moments différents. Le morceau est identique, l'expérience change. On peut décrire cette différence sans prétendre en connaître toutes les causes.",
       "caution": "N'utilise pas l'introspection comme diagnostic ou preuve de la conscience d'autrui.",
       "sources": [
-        "MIL"
+        "MIL",
+        "CONSC"
       ],
       "activities": [
         {
@@ -1414,7 +1935,24 @@
           "title": "Contribuer",
           "prompt": "Crée une fiche avec trois définitions de la conscience et leurs questions ouvertes."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La recherche distingue corrélats neuronaux, accès fonctionnel et caractère phénoménal. Espace de travail global et information intégrée offrent des explications différentes ; une performance linguistique ne prouve pas l’expérience.",
+        "case": "Comparez deux théories : phénomène, prédiction, limite. Séparez les résultats fonctionnels TAC/POTENTIA de la question phénoménale ouverte.",
+        "reading": {
+          "id": "CONSC",
+          "topic": "Science of consciousness / theoretical approaches"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-32",
@@ -1460,7 +1998,24 @@
           "title": "Contribuer",
           "prompt": "Prépare un guide comparatif avec sources, désaccords et droit de ne pas adhérer."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Les relations science-religion comprennent conflit, autonomie et dialogue ; ces cadres n’épuisent pas les traditions. Les affirmations empiriques exigent des preuves même si elles ont une motivation religieuse.",
+        "case": "Comparez sens symbolique et affirmation causale d’un rite fictif. Indiquez une preuve pour la seconde sans prétendre réfuter le sens personnel.",
+        "reading": {
+          "id": "REL",
+          "topic": "Conflict / independence / dialogue"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-33",
@@ -1505,7 +2060,24 @@
           "title": "Contribuer",
           "prompt": "Conçois un espace d'étude avec plusieurs manières de se concentrer et la possibilité de partir."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L’attention sélective privilégie certaines informations ; les changements fréquents de tâche peuvent coûter. La performance dépend aussi de la difficulté, du contexte et des personnes ; un exercice n’est pas un diagnostic.",
+        "case": "Comparez deux lectures avec et sans notifications sur des textes similaires. Alternez l’ordre, mesurez la compréhension et signalez les limites.",
+        "reading": {
+          "id": "OMS",
+          "topic": "Grounding · practical context, not a cognitive experiment"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-34",
@@ -1551,7 +2123,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une grille de décision avec options réelles, conséquences et possibilité de contestation."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Le compatibilisme juge certaines libertés compatibles avec le déterminisme ; d’autres positions exigent un rapport différent entre choix et causes. Montrer des antécédents ne résout pas la responsabilité.",
+        "case": "Analysez un choix sous pression selon deux positions. Distinguez alternatives, contrôle, coercition et responsabilité sans prétendre clore le débat.",
+        "reading": {
+          "id": "FREE",
+          "topic": "Compatibilism / moral responsibility"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-35",
@@ -1597,7 +2186,24 @@
           "title": "Contribuer",
           "prompt": "Prépare une ressource réutilisable avec attribution, licence, sources et instructions de récupération."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Les théories du sens discutent attitudes subjectives, biens objectifs ou leur combinaison. Transmettre une œuvre est un choix possible, non une condition de la valeur d’une vie.",
+        "case": "Imaginez une archive pour des lecteurs dans cinquante ans : que transmettre, que garder privé, quelles décisions laisser aux destinataires ? N’assimilez pas archive et continuité d’un sujet conscient.",
+        "reading": {
+          "id": "MEAN",
+          "topic": "Subjective / objective theories of meaning"
+        },
+        "objective": "Appliquer le concept au cas et justifier une conclusion vérifiable.",
+        "counterexample": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+        "rubric": [
+          "Concepts correctement définis",
+          "Application concrète et motivée",
+          "Source ou preuve identifiable",
+          "Alternative, limite ou erreur possible explicitée"
+        ],
+        "status": "editorial_review_pending"
+      }
     }
   ],
   "worksheets": [
@@ -1702,7 +2308,7 @@
     },
     "ENV": {
       "title": "PNUE — Modes de vie durables",
-      "url": "https://www.unep.org/topics/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and-skills"
+      "url": "https://www.unep.org/en/what-we-do/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and"
     },
     "FREE": {
       "title": "Stanford Encyclopedia of Philosophy — Free Will",
@@ -1715,6 +2321,50 @@
     "MEAN": {
       "title": "Stanford Encyclopedia of Philosophy — The Meaning of Life",
       "url": "https://plato.stanford.edu/entries/life-meaning/"
+    },
+    "IDENT": {
+      "title": "Stanford Encyclopedia of Philosophy — Personal Identity",
+      "url": "https://plato.stanford.edu/entries/identity-personal/"
+    },
+    "EMO": {
+      "title": "OpenStax Psychology 2e — 10.4 Emotion",
+      "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion"
+    },
+    "METHOD": {
+      "title": "Stanford Encyclopedia of Philosophy — Scientific Method",
+      "url": "https://plato.stanford.edu/entries/scientific-method/"
+    },
+    "LOVE": {
+      "title": "Stanford Encyclopedia of Philosophy — Love",
+      "url": "https://plato.stanford.edu/entries/love/"
+    },
+    "MEM": {
+      "title": "OpenStax Psychology 2e — 8.1 How Memory Functions",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+    },
+    "GRIEF": {
+      "title": "American Psychological Association — Grief: coping with loss",
+      "url": "https://www.apa.org/helpcenter/grief"
+    },
+    "CULT": {
+      "title": "UNESCO — Cultural rights",
+      "url": "https://www.unesco.org/en/mondiacult/cultural-rights"
+    },
+    "OER": {
+      "title": "UNESCO — Open Educational Resources",
+      "url": "https://www.unesco.org/en/open-educational-resources"
+    },
+    "HOUSE": {
+      "title": "OHCHR — Right to adequate housing",
+      "url": "https://innovation.ohchr.org/ghro/right-to-housing.html"
+    },
+    "CONSC": {
+      "title": "Stanford Encyclopedia of Philosophy — Consciousness",
+      "url": "https://plato.stanford.edu/entries/consciousness/"
+    },
+    "MEMPHIL": {
+      "title": "Stanford Encyclopedia of Philosophy — Memory",
+      "url": "https://plato.stanford.edu/entries/memory/"
     }
   },
   "original_sha256": "293e3fc46ca9be39c2041d5fadd941a09d9101f6590e849c32049a801eedf259",
@@ -1950,12 +2600,47 @@
     "Lila",
     "Les Architectes"
   ],
-  "previous_edition": "2.1.0",
+  "previous_edition": "3.0.0",
   "provenance": {
     "previous_manifest_sha256": "4acfb015268ea6b6479c592d159cd8afad63a6c815b5504b40c69629a29d9338",
     "uploaded_html_sha256": "0b396a00adbcf448370b5e9c87f8327a65cd17cacc882f8861ff0352bca7c7b7",
     "original_source": "../originali/Dimensione_Umanita_2.0.0_originale.html",
     "new_chapters": "UM-31–UM-35: original educational texts, AI-assisted multilingual edition, independent linguistic and pedagogical review pending.",
-    "voice_basis": "Six perspectives adapted from Stanza delle Voci 0.4.0; no original private manuscript redistributed; scripted prompts, no real-person simulation."
+    "voice_basis": "Six perspectives adapted from Stanza delle Voci 0.4.0; no original private manuscript redistributed; scripted prompts, no real-person simulation.",
+    "v4": {
+      "date": "2026-12-09",
+      "baseline_commit": "d558d6d484367c5ca015e6cbe4101842bb6b946a",
+      "status": "AI-assisted editorial extension; no independent academic or linguistic certification",
+      "scope": "35 concept extensions, 35 distinct applied cases and guided readings per language; former lessons and activities preserved; older adaptations remain shorter",
+      "source_review": "reference relevance checked, not exhaustive claim-level verification"
+    }
+  },
+  "studyUI": {
+    "edition": "Édition 4.0 · approfondissement critique · 9 décembre 2026",
+    "position": "Projet culturel indépendant, non établissement accrédité. Lectures d’initiation et d’approfondissement ; révision disciplinaire, pédagogique et linguistique indépendante encore nécessaire.",
+    "aim": "Objectif observable",
+    "study": "Approfondissement critique",
+    "case": "Atelier d’application",
+    "read": "Lecture guidée",
+    "note": "Les références ont été vérifiées comme points de départ pertinents. Distinguez normes, explications, preuves et hypothèses. Une lecture ne certifie pas chaque affirmation.",
+    "rubric": "Autoévaluation · 0–2 par critère",
+    "criteria": [
+      "Concepts correctement définis",
+      "Application concrète et motivée",
+      "Source ou preuve identifiable",
+      "Alternative, limite ou erreur possible explicitée"
+    ],
+    "scores": [
+      "0 · absent",
+      "1 · partiel",
+      "2 · complet"
+    ],
+    "feedback": "Score indicatif, non certification. Révisez tout critère inférieur à 2.",
+    "counter": "Contre-exemple : cherchez un cas où le critère ou l’explication ne suffit pas ; indiquez ce qui modifierait la conclusion.",
+    "legacy": "Édition 3.0.0 intégrale (archive)",
+    "tac": "TAC ∞ · Académie des Possibles",
+    "culture": "Terzo Sguardo",
+    "report": "Registre de révision",
+    "goal": "Appliquer le concept au cas et justifier une conclusion vérifiable."
   }
 }

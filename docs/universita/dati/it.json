@@ -1,6 +1,6 @@
 {
   "schema": "dimensione-infinito/universita/3",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "date": "2026-12-08",
   "language": "it",
   "author": "Claudio Terzi — Dimensione ∞",
@@ -133,7 +133,24 @@
           "prompt": "Prepara una scheda contro l’umiliazione per un gruppo, scuola o luogo di lavoro. Chiedi una revisione volontaria.",
           "evidence": "La scheda contiene esempi, alternative e un modo per segnalare problemi."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La dignità è un principio normativo, non una misura delle prestazioni: stabilisce come trattare le persone anche quando si giudicano diversamente le loro azioni.",
+        "case": "Caso: una graduatoria per un servizio essenziale può usare criteri pertinenti, ma deve prevedere motivazione, accessibilità e possibilità di ricorso. Confronta due criteri e cerca chi potrebbe essere escluso senza una ragione sufficiente.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 1–2"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-02",
@@ -212,7 +229,24 @@
           "prompt": "Crea una guida di accessibilità per una breve attività formativa.",
           "evidence": "Offre almeno due modalità e non richiede informazioni mediche private."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La salute e l'autonomia dipendono anche dalle condizioni materiali: riposo, accesso ai servizi, sicurezza e possibilità di scelta. Distinguere il bisogno del corpo da una norma sociale evita di giudicare tutti con lo stesso modello.",
+        "case": "Caso: due studenti hanno lo stesso compito ma tempi di recupero diversi. Progetta un adattamento che mantenga l'obiettivo didattico senza imporre condizioni identiche.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 25"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-03",
@@ -247,7 +281,8 @@
       ],
       "caution": "Non chiedere a chi è in sofferenza di gestirla da solo. Si può saltare l’esercizio e rivolgersi a una persona fidata o a un professionista.",
       "sources": [
-        "OMS"
+        "OMS",
+        "EMO"
       ],
       "activities": [
         {
@@ -290,7 +325,24 @@
           "prompt": "Crea un esercizio facoltativo di alfabetizzazione emotiva, non diagnostico.",
           "evidence": "Include diritto di non condividere e indicazioni per cercare supporto."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Un'emozione può segnalare un bisogno o una valutazione della situazione, ma non costituisce da sola una prova dei fatti. Regolazione non significa soppressione: significa distinguere sensazione, interpretazione e azione.",
+        "case": "Caso: un messaggio senza risposta suscita irritazione. Formula due spiegazioni alternative e una domanda rispettosa che permetta di verificare la situazione prima di reagire.",
+        "reading": {
+          "id": "EMO",
+          "topic": "§ 10.4 · appraisal / physiological responses"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-04",
@@ -369,7 +421,24 @@
           "prompt": "Prepara una scheda di decisione per cambiamenti quotidiani con spazio per chiedere aiuto.",
           "evidence": "Contiene opzioni, rischi e condizione di arresto."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L'incertezza riguarda ciò che non conosciamo; il rischio riguarda conseguenze possibili e loro probabilità, quando stimabili. Una buona decisione può essere reversibile anche senza una previsione esatta.",
+        "case": "Caso: vuoi cambiare lavoro ma mancano informazioni. Distingui rischi stimabili, ignoti e vincoli; progetta una prova a basso costo che produca informazioni senza obbligarti a decidere subito.",
+        "reading": {
+          "id": "OMS",
+          "topic": "Grounding / acting on values"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-05",
@@ -405,7 +474,8 @@
       "caution": "Non interpretare l’incertezza sul senso della vita come colpa o diagnosi; in caso di grave sofferenza cerca supporto.",
       "sources": [
         "DU",
-        "OMS"
+        "OMS",
+        "IDENT"
       ],
       "activities": [
         {
@@ -448,7 +518,24 @@
           "prompt": "Scrivi una carta personale provvisoria di cinque principi, con una data di revisione.",
           "evidence": "Include il diritto di cambiare idea."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L'identità comprende narrazioni, ruoli, relazioni e impegni, ma nessuna descrizione esaurisce una persona. I valori sono criteri da confrontare quando entrano in conflitto, non etichette immutabili.",
+        "case": "Caso: un impegno professionale collide con la cura familiare. Esamina due scelte, esplicita ciò che proteggono e ciò che sacrificano; indica quando rivedresti la decisione.",
+        "reading": {
+          "id": "IDENT",
+          "topic": "Personal identity: characterization and persistence"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-06",
@@ -529,7 +616,24 @@
           "prompt": "Progetta un laboratorio sul consumo consapevole che non colpevolizzi né richieda spese.",
           "evidence": "Prevede esempi di diversa disponibilità economica."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Bisogni, desideri e preferenze non sono categorie rigide. Il concetto di sufficienza aiuta a esaminare quali risorse rendono possibile una vita dignitosa e quali acquisti rispondono a pressioni sociali.",
+        "case": "Caso: confronta due bilanci immaginari con lo stesso reddito e condizioni abitative differenti. Individua ciò che non può essere tagliato senza compromettere una funzione essenziale.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Money and transactions / planning and managing finances"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-07",
@@ -609,7 +713,24 @@
           "prompt": "Prepara un modello di bilancio stampabile senza chiedere nomi, conti o credenziali.",
           "evidence": "È riutilizzabile offline e rimanda a servizi qualificati quando serve."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Il prezzo misura condizioni di scambio, non il valore morale. Anche il reddito va distinto dal patrimonio, dai costi obbligatori e dal tempo disponibile.",
+        "case": "Caso: due persone guadagnano la stessa cifra ma una sostiene costi di cura non condivisi. Confronta le loro risorse effettive usando indicatori dichiarati, senza dedurre il merito personale dalla disponibilità economica.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Planning and managing finances"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-08",
@@ -689,7 +810,24 @@
           "prompt": "Costruisci un foglio di preparazione per un colloquio con un consulente.",
           "evidence": "Nessun dato sensibile obbligatorio; spazio per documenti e domande."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Il debito trasferisce risorse nel tempo e comporta obblighi futuri. Una valutazione responsabile considera costo totale, scadenze, margine per imprevisti e alternative; non basta osservare la rata.",
+        "case": "Caso: confronta due offerte ipotetiche con rate uguali ma durata diversa. Calcola i pagamenti complessivi, dichiara le ipotesi e valuta cosa accadrebbe se il reddito diminuisse.",
+        "reading": {
+          "id": "FIN",
+          "topic": "Credit and debt"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-09",
@@ -768,7 +906,24 @@
           "prompt": "Prepara una scheda che valorizzi il lavoro invisibile in un gruppo.",
           "evidence": "Include ascolto delle persone coinvolte e nessuna pressione al lavoro gratuito."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Il tempo è una risorsa limitata, ma lavoro retribuito e attività socialmente utili non coincidono. La cura, l'apprendimento e la manutenzione contribuiscono alla vita collettiva anche senza prezzo osservabile.",
+        "case": "Caso: costruisci una contabilità settimanale fittizia di ore pagate, cura e riposo. Proponi una redistribuzione e discuti chi ne beneficia e chi ne sopporta il costo.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 23–24"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-10",
@@ -848,7 +1003,24 @@
           "prompt": "Progetta una piccola iniziativa volontaria di prestito o riuso.",
           "evidence": "Regole di consenso, sicurezza, restituzione e possibilità di non partecipare."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L'uso di un bene può essere separato dalla proprietà. Riparazione e condivisione possono ridurre sprechi, ma richiedono affidabilità, manutenzione e regole di responsabilità.",
+        "case": "Caso: una biblioteca degli attrezzi confronta acquisto individuale, prestito e riparazione. Valuta costo, frequenza d'uso, accessibilità e rischio di guasto; specifica quando un'opzione diversa diventerebbe preferibile.",
+        "reading": {
+          "id": "ENV",
+          "topic": "Sustainable lifestyles and skills"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-11",
@@ -927,7 +1099,24 @@
           "prompt": "Scrivi regole per un circolo di discussione dove il dissenso è ammesso.",
           "evidence": "Prevede fonti, turni, diritto di uscita e tutela da offese."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Il dubbio metodico non implica negare tutto: richiede criteri proporzionati alla forza delle affermazioni. Distinguere libertà di opinione e attendibilità delle prove permette un dissenso informato.",
+        "case": "Caso: due autori sostengono tesi opposte. Ricostruisci la versione più forte di entrambe, identifica un fatto condiviso e una prova capace di discriminare fra le interpretazioni.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 18–19"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-12",
@@ -1006,7 +1195,24 @@
           "prompt": "Prepara una scheda pubblica di verifica, senza dati personali, e richiedi controllo indipendente.",
           "evidence": "Mostra il registro delle correzioni."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Una fonte primaria non è automaticamente corretta; una fonte secondaria può essere rigorosa se esplicita il metodo e le dipendenze. La correzione è parte del sapere, non una sconfitta.",
+        "case": "Caso: tre articoli riportano lo stesso numero copiandosi a vicenda. Ricostruisci la catena fino al dato originario e prepara una rettifica datata se scopri un errore.",
+        "reading": {
+          "id": "MIL",
+          "topic": "Media and Information Literacy · access / evaluate"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-13",
@@ -1085,7 +1291,24 @@
           "prompt": "Progetta una scheda anti-disinformazione per un gruppo.",
           "evidence": "Include verifica dell’origine, distinzione fra opinioni e fatti e correzione rispettosa."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Distingui una tecnica persuasiva da un'affermazione falsa: la prima riguarda il modo di influenzare, la seconda il rapporto con i fatti. Anche un messaggio persuasivo può essere vero.",
+        "case": "Confronta due pubblicità immaginarie: identifica la promessa misurabile, la leva emotiva e le informazioni mancanti. Indica una fonte indipendente che potrebbe verificare la promessa.",
+        "reading": {
+          "id": "MIL",
+          "topic": "Advertising / misinformation"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-14",
@@ -1121,7 +1344,8 @@
       ],
       "caution": "Non svolgere esperimenti medici, chimici o rischiosi su di sé o altri. Le decisioni sanitarie richiedono fonti cliniche e professionisti.",
       "sources": [
-        "MIL"
+        "MIL",
+        "METHOD"
       ],
       "activities": [
         {
@@ -1164,7 +1388,24 @@
           "prompt": "Prepara un protocollo replicabile per un’osservazione innocua.",
           "evidence": "Include misure, condizioni, dati fittizi di esempio, criteri di correzione e controllo dei rischi."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La causalità richiede un confronto credibile con ciò che sarebbe accaduto senza l'intervento. Randomizzazione, studi osservazionali e modelli rispondono a vincoli diversi; nessuno elimina automaticamente tutti gli errori.",
+        "case": "Un gruppo studia con un nuovo metodo e ottiene voti migliori. Progetta un confronto con gruppo equivalente, criteri fissati prima e possibili fattori confondenti.",
+        "reading": {
+          "id": "METHOD",
+          "topic": "Observation, experiment, hypothesis"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-15",
@@ -1244,7 +1485,24 @@
           "prompt": "Proponi un esercizio per un assistente IA con fonti, test, limiti e revisore umano.",
           "evidence": "Il contributo è volontario, verificabile e arrestabile."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Una risposta fluida di un'IA non certifica la sua accuratezza. La valutazione deve separare correttezza, citazioni, robustezza a variazioni della domanda e gestione dei casi in cui non sa rispondere.",
+        "case": "Usa tre quesiti con risposte verificabili e uno senza informazioni sufficienti. Definisci una griglia prima di confrontare due assistenti; non caricare dati privati.",
+        "reading": {
+          "id": "AI",
+          "topic": "Transparency / human oversight"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-16",
@@ -1322,7 +1580,24 @@
           "prompt": "Crea una scheda per facilitare ascolto in coppia o in gruppo.",
           "evidence": "Prevede consenso, tempo, riservatezza e possibilità di uscire."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L'ascolto attivo distingue il contenuto riferito, l'interpretazione e la verifica con l'interlocutore. Comprendere un punto di vista non significa condividerlo; una domanda aperta lascia la possibilità di correggere il nostro riassunto.",
+        "case": "Simula un disaccordo fra due personaggi. Scrivi una parafrasi neutra per ciascuno e chiedi conferma prima di proporre una soluzione.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 1 · normative context"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-17",
@@ -1357,7 +1632,8 @@
       ],
       "caution": "In situazioni di abuso, coercizione o pericolo non imporre il dialogo di coppia: cerca aiuto indipendente e sicurezza.",
       "sources": [
-        "DU"
+        "DU",
+        "LOVE"
       ],
       "activities": [
         {
@@ -1400,7 +1676,24 @@
           "prompt": "Crea una guida al rispetto reciproco nelle relazioni, con esempi di confini.",
           "evidence": "Include autonomia economica, sicurezza e diritto di interrompere."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Le teorie filosofiche dell'amore discutono, fra l'altro, unione, cura e valorizzazione dell'altro. Una tensione importante oppone desiderio di vicinanza e autonomia personale; nessuna teoria giustifica coercizione.",
+        "case": "Confronta due modelli di relazione immaginaria: quale spazio lasciano per amicizie, disaccordo e uscita dalla relazione? Argomenta senza imporre un unico modello.",
+        "reading": {
+          "id": "LOVE",
+          "topic": "Union / concern / valuing"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-18",
@@ -1479,7 +1772,24 @@
           "prompt": "Progetta un modulo semplice di partecipazione volontaria.",
           "evidence": "Specifica finalità, dati minimi, recesso e responsabilità."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Un consenso circoscritto specifica scopo, informazioni necessarie e possibilità di ritiro; nel trattamento di dati le basi giuridiche e gli obblighi dipendono dal contesto. La buona pratica educativa evita di trasformare l'accesso a una lezione in accettazione implicita di altri usi.",
+        "case": "Progetta un modulo facoltativo per condividere una riflessione inventata: separa lettura, pubblicazione e ricerca; indica come rifiutare senza penalità.",
+        "reading": {
+          "id": "AI",
+          "topic": "Privacy and data protection"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-19",
@@ -1558,7 +1868,24 @@
           "prompt": "Prepara una politica di correzione per un gruppo o una pubblicazione.",
           "evidence": "Include segnalazione, verifica, registro, tutela della privacy e ricorso."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La riparazione non coincide con la riconciliazione: la prima affronta un danno, la seconda richiede una scelta libera di tutte le persone coinvolte. Una procedura equa prevede ascolto, documentazione e limiti.",
+        "case": "Una comunità ha pubblicato per errore un dato sbagliato. Prepara una rettifica datata, un modo di avvisare i lettori e un criterio per verificare la riparazione.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 8 · normative analogy, not a legal prescription"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-20",
@@ -1636,7 +1963,24 @@
           "prompt": "Progetta una piccola risorsa condivisa accessibile gratuitamente.",
           "evidence": "Prevede manutenzione, ruoli, reclami e possibilità di uscita."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La cooperazione può produrre beni comuni, ma necessita di regole per accesso, contributi e conflitti. L'equità non impone contributi identici a persone con risorse diverse.",
+        "case": "Progetta una biblioteca di quartiere gestita volontariamente: assegna responsabilità, definisci accesso per chi non può contribuire e una procedura per i dissensi.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 20 / 27"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-21",
@@ -1672,7 +2016,8 @@
       "caution": "Non attribuire intenzioni o identità a persone in fotografie senza basi adeguate. Non pubblicare ricordi altrui senza autorizzazione.",
       "sources": [
         "DU",
-        "MIL"
+        "MIL",
+        "MEM"
       ],
       "activities": [
         {
@@ -1715,7 +2060,24 @@
           "prompt": "Progetta un archivio personale con categorie privato, condivisibile e pubblico.",
           "evidence": "Include consenso, versioni, esportazione e cancellazione."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La memoria episodica riguarda eventi vissuti; quella semantica conoscenze e concetti. La ricostruzione dei ricordi e le teorie dell'identità personale sono questioni distinte dalla mera conservazione di un file.",
+        "case": "Confronta un ricordo immaginario con un documento datato. Separa elementi concordanti, discrepanze e lacune; non cancellare l'originale per rendere coerente il racconto.",
+        "reading": {
+          "id": "MEM",
+          "topic": "§ 8.1 · episodic / semantic memory"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-22",
@@ -1751,7 +2113,8 @@
       "caution": "Questo non è un percorso terapeutico. Se un esercizio è doloroso, saltalo; se il dolore è ingestibile o c’è pericolo, cerca sostegno umano qualificato.",
       "sources": [
         "OMS",
-        "DU"
+        "DU",
+        "GRIEF"
       ],
       "activities": [
         {
@@ -1794,7 +2157,24 @@
           "prompt": "Prepara un’attività facoltativa di memoria per un gruppo, senza chiedere lutti personali.",
           "evidence": "Prevede possibilità di interrompere e risorse di sostegno."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Il lutto non segue necessariamente una sequenza universale. Il sostegno può rispettare bisogni diversi e tempi differenti; un'attività educativa non sostituisce cure o valutazioni cliniche.",
+        "case": "Analizza il caso di due personaggi che reagiscono diversamente a una perdita. Proponi per entrambi opzioni non obbligatorie e indica quando chiedere un aiuto qualificato.",
+        "reading": {
+          "id": "GRIEF",
+          "topic": "Coping with loss / no universal sequence"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-23",
@@ -1830,7 +2210,8 @@
       "caution": "Non attribuire a un autore parole o intenzioni inventate; non ripubblicare opere altrui senza diritti.",
       "sources": [
         "DU",
-        "MIL"
+        "MIL",
+        "CULT"
       ],
       "activities": [
         {
@@ -1873,7 +2254,24 @@
           "prompt": "Prepara una piccola mostra di opere tue o autorizzate.",
           "evidence": "Rispetta licenze, didascalie, accessibilità e diritto di ritiro."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Una lettura formale analizza composizione, ritmo e materiali; una lettura contestuale considera provenienza, istituzioni e pubblico. Entrambe possono essere utili senza ridurre l'arte a un solo criterio.",
+        "case": "Scegli un'opera di pubblico dominio, descrivi tre elementi osservabili e formula due interpretazioni. Verifica autore e data con un catalogo attendibile, distinguendo dati e giudizi estetici.",
+        "reading": {
+          "id": "CULT",
+          "topic": "Participation in cultural life"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-24",
@@ -1908,7 +2306,8 @@
       ],
       "caution": "Non svolgere attività pericolose senza formazione adeguata. Nessuna valutazione di competenze equivale a un giudizio sul valore umano.",
       "sources": [
-        "DU"
+        "DU",
+        "OER"
       ],
       "activities": [
         {
@@ -1951,7 +2350,24 @@
           "prompt": "Produci una lezione riutilizzabile con obiettivo, materiali accessibili, istruzioni, verifica e licenza.",
           "evidence": "Chiedi una revisione volontaria prima di diffonderla."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Un obiettivo di apprendimento deve descrivere una capacità osservabile. Ripetere una definizione, applicarla e trasferirla a un caso nuovo sono risultati diversi; il riscontro dovrebbe indicare il prossimo miglioramento.",
+        "case": "Progetta una breve lezione con obiettivo, esempio, esercizio nuovo e criterio di valutazione. Chiedi a un lettore di provare l'esercizio senza spiegazioni aggiuntive.",
+        "reading": {
+          "id": "OER",
+          "topic": "Access and quality of learning materials"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-25",
@@ -1986,7 +2402,8 @@
       ],
       "caution": "Non abbandonare un alloggio o rinunciare a diritti per seguire l’ideale di distacco; per problemi abitativi cerca assistenza locale qualificata.",
       "sources": [
-        "DU"
+        "DU",
+        "HOUSE"
       ],
       "activities": [
         {
@@ -2029,7 +2446,24 @@
           "prompt": "Progetta una guida alla convivenza rispettosa con esempi di regole negoziabili.",
           "evidence": "Prevede privacy, conflitti, revisione e assistenza quando necessaria."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La qualità abitativa comprende sicurezza, accessibilità, costo sostenibile e stabilità, oltre al significato affettivo. Il diritto a una vita dignitosa non dipende dalla proprietà immobiliare.",
+        "case": "Confronta due abitazioni immaginarie con prezzi e servizi differenti. Indica criteri minimi, preferenze negoziabili e informazioni da verificare prima della decisione.",
+        "reading": {
+          "id": "HOUSE",
+          "topic": "Adequate housing / indicators"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-26",
@@ -2107,7 +2541,24 @@
           "prompt": "Proponi una carta dei diritti per una comunità di apprendimento.",
           "evidence": "Include non discriminazione, privacy, dissenso, revisione e uscita."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La Dichiarazione universale è un quadro normativo internazionale, non una descrizione automatica della legge applicabile in ogni paese. I conflitti fra diritti richiedono ragioni pubbliche, proporzionalità e procedure legittime.",
+        "case": "Confronta libertà di espressione e tutela della vita privata in un caso immaginario di pubblicazione di fotografie. Identifica i diritti in gioco e una soluzione meno invasiva.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 12 / 19"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-27",
@@ -2186,7 +2637,24 @@
           "prompt": "Prepara una richiesta civica documentata e rispettosa su un problema reale o fittizio.",
           "evidence": "Include fonti, proposta, limiti e possibilità di risposta."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L'efficienza di un servizio pubblico e la sua equità non sono la stessa misura. Un tempo medio di attesa migliore può nascondere ritardi per gruppi specifici; occorrono indicatori disaggregati e procedure di ricorso.",
+        "case": "Un comune modifica il trasporto pubblico. Progetta una valutazione con tempi, accessibilità, costi e impatto su diversi gruppi, senza assumere quale politica sia migliore.",
+        "reading": {
+          "id": "DU",
+          "topic": "Art. 21 / 25"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-28",
@@ -2265,7 +2733,24 @@
           "prompt": "Progetta un’iniziativa locale volontaria con obiettivo, misura e verifica.",
           "evidence": "Prevede sicurezza, partecipazione equa, risorse e revisione."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Una valutazione del ciclo di vita considera produzione, uso e fine vita, scegliendo confini e unità funzionale espliciti. Un bene durevole non è automaticamente preferibile se il suo uso consuma molte più risorse.",
+        "case": "Confronta due contenitori riutilizzabili e uno monouso per lo stesso servizio: specifica numero d'usi, lavaggio, trasporto e dati mancanti. Non inventare emissioni precise.",
+        "reading": {
+          "id": "ENV",
+          "topic": "Sustainable consumption / lifestyles"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-29",
@@ -2344,7 +2829,24 @@
           "prompt": "Prepara un progetto tecnico piccolo, con scopo e limiti espliciti, dati minimi, test e responsabilità.",
           "evidence": "Nessuna pubblicazione automatica; revisione umana e possibilità di disattivarlo."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La governance tecnologica distingue progettisti, gestori, utenti e soggetti interessati. Un controllo efficace identifica chi può cambiare regole, verificare gli esiti e interrompere un processo; la trasparenza non basta se non esistono alternative praticabili.",
+        "case": "Disegna una matrice di responsabilità per un servizio digitale educativo: accessi minimi, verifica, esportazione, gestione degli errori e possibilità di uscita.",
+        "reading": {
+          "id": "AI",
+          "topic": "Accountability / human oversight"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-30",
@@ -2382,7 +2884,8 @@
       "sources": [
         "DU",
         "AI",
-        "MIL"
+        "MIL",
+        "MEMPHIL"
       ],
       "activities": [
         {
@@ -2425,7 +2928,24 @@
           "prompt": "Contribuisci con un insegnamento originale al progetto, in una cartella separata.",
           "evidence": "Includi fonti, licenza, test, attribuzione, limiti e richiesta di revisione."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La conservazione ha almeno tre obiettivi distinti: integrità dei byte, leggibilità futura e provenienza affidabile. Una copia verificata non è necessariamente una fonte vera; una copia illeggibile non rende disponibile la conoscenza.",
+        "case": "Prepara un archivio fittizio di tre opere con autore, versione, formato, diritti e impronta. Simula il recupero su una seconda cartella e documenta ciò che manca.",
+        "reading": {
+          "id": "MEMPHIL",
+          "topic": "Memory and personal identity · contrast with digital preservation"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-31",
@@ -2437,7 +2957,8 @@
       "example": "Una persona ascolta la stessa musica in due momenti diversi. Il brano è identico, l'esperienza cambia. Possiamo descrivere la differenza senza pretendere di conoscerne tutte le cause.",
       "caution": "Non usare l'introspezione come diagnosi o prova della coscienza altrui.",
       "sources": [
-        "MIL"
+        "MIL",
+        "CONSC"
       ],
       "activities": [
         {
@@ -2470,7 +2991,24 @@
           "title": "Contribuire",
           "prompt": "Crea una scheda con tre definizioni di coscienza e le rispettive domande aperte."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "La ricerca sulla coscienza distingue correlati neurali, accesso funzionale e carattere fenomenico. Teorie come global workspace e informazione integrata formulano spiegazioni differenti; nessuna prestazione linguistica dimostra da sola esperienza soggettiva.",
+        "case": "Costruisci una tabella con due teorie, fenomeno da spiegare, predizione e limite. Separa i risultati funzionali di TAC e POTENTIA dalla domanda fenomenologica, che rimane aperta.",
+        "reading": {
+          "id": "CONSC",
+          "topic": "Science of consciousness / theoretical approaches"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-32",
@@ -2516,7 +3054,24 @@
           "title": "Contribuire",
           "prompt": "Prepara una guida comparativa con fonti, dissensi e diritto di non aderire."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Il confronto fra religione e scienza comprende posizioni di conflitto, autonomia e dialogo; sono schemi interpretativi, non una classificazione esauriente di ogni tradizione. Le affermazioni empiriche richiedono prove anche quando hanno motivazione religiosa o filosofica.",
+        "case": "Confronta due interpretazioni di un rito immaginario: significato simbolico e affermazione causale. Indica quale evidenza potrebbe valutare la seconda senza pretendere di confutare il significato personale.",
+        "reading": {
+          "id": "REL",
+          "topic": "Conflict / independence / dialogue"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-33",
@@ -2561,7 +3116,24 @@
           "title": "Contribuire",
           "prompt": "Progetta uno spazio di studio con diverse modalità di attenzione e possibilità di uscire."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "L'attenzione selettiva privilegia alcune informazioni; il passaggio frequente fra compiti può avere costi. Le prestazioni dipendono anche da difficoltà, ambiente e caratteristiche individuali; un piccolo esercizio non è una diagnosi.",
+        "case": "Confronta due brevi sessioni di lettura, con e senza notifiche, usando testi di difficoltà simile. Alterna l'ordine, misura comprensione e segnala limiti del campione.",
+        "reading": {
+          "id": "OMS",
+          "topic": "Grounding · practical context, not a cognitive experiment"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-34",
@@ -2607,7 +3179,24 @@
           "title": "Contribuire",
           "prompt": "Prepara una griglia di decisione che includa opzioni reali, conseguenze e diritto di contestare."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Il compatibilismo considera alcune forme di libertà conciliabili con il determinismo; altre posizioni richiedono un diverso rapporto fra scelta e cause. Il dibattito sulla responsabilità non si risolve semplicemente mostrando che una decisione ha antecedenti.",
+        "case": "Presenta un caso di scelta sotto pressione, analizzandolo secondo due posizioni filosofiche. Distingui possibilità alternative, controllo, coercizione e responsabilità, senza dichiarare risolta la disputa.",
+        "reading": {
+          "id": "FREE",
+          "topic": "Compatibilism / moral responsibility"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     },
     {
       "id": "UM-35",
@@ -2653,7 +3242,24 @@
           "title": "Contribuire",
           "prompt": "Prepara una risorsa riutilizzabile con attribuzione, licenza, fonti e istruzioni di recupero."
         }
-      ]
+      ],
+      "study4": {
+        "concept": "Le teorie del significato discutono se esso dipenda da atteggiamenti soggettivi, beni oggettivi o una combinazione dei due. Lasciare un'opera al futuro è una scelta possibile, non una condizione del valore della vita.",
+        "case": "Immagina un archivio destinato a lettori fra cinquant'anni: scegli ciò che vuoi tramandare, ciò che deve restare privato e quali decisioni lasciare ai destinatari. Non attribuire a un archivio la continuità di un soggetto cosciente.",
+        "reading": {
+          "id": "MEAN",
+          "topic": "Subjective / objective theories of meaning"
+        },
+        "objective": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile.",
+        "counterexample": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+        "rubric": [
+          "Concetti definiti correttamente",
+          "Applicazione concreta e motivata",
+          "Fonte o evidenza identificabile",
+          "Alternativa, limite o possibile errore esplicitato"
+        ],
+        "status": "editorial_review_pending"
+      }
     }
   ],
   "worksheets": [
@@ -2758,7 +3364,7 @@
     },
     "ENV": {
       "title": "UNEP — Stili di vita sostenibili",
-      "url": "https://www.unep.org/topics/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and-skills"
+      "url": "https://www.unep.org/en/what-we-do/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and"
     },
     "FREE": {
       "title": "Stanford Encyclopedia of Philosophy — Free Will",
@@ -2771,6 +3377,50 @@
     "MEAN": {
       "title": "Stanford Encyclopedia of Philosophy — The Meaning of Life",
       "url": "https://plato.stanford.edu/entries/life-meaning/"
+    },
+    "IDENT": {
+      "title": "Stanford Encyclopedia of Philosophy — Personal Identity",
+      "url": "https://plato.stanford.edu/entries/identity-personal/"
+    },
+    "EMO": {
+      "title": "OpenStax Psychology 2e — 10.4 Emotion",
+      "url": "https://openstax.org/books/psychology-2e/pages/10-4-emotion"
+    },
+    "METHOD": {
+      "title": "Stanford Encyclopedia of Philosophy — Scientific Method",
+      "url": "https://plato.stanford.edu/entries/scientific-method/"
+    },
+    "LOVE": {
+      "title": "Stanford Encyclopedia of Philosophy — Love",
+      "url": "https://plato.stanford.edu/entries/love/"
+    },
+    "MEM": {
+      "title": "OpenStax Psychology 2e — 8.1 How Memory Functions",
+      "url": "https://openstax.org/books/psychology-2e/pages/8-1-how-memory-functions"
+    },
+    "GRIEF": {
+      "title": "American Psychological Association — Grief: coping with loss",
+      "url": "https://www.apa.org/helpcenter/grief"
+    },
+    "CULT": {
+      "title": "UNESCO — Cultural rights",
+      "url": "https://www.unesco.org/en/mondiacult/cultural-rights"
+    },
+    "OER": {
+      "title": "UNESCO — Open Educational Resources",
+      "url": "https://www.unesco.org/en/open-educational-resources"
+    },
+    "HOUSE": {
+      "title": "OHCHR — Right to adequate housing",
+      "url": "https://innovation.ohchr.org/ghro/right-to-housing.html"
+    },
+    "CONSC": {
+      "title": "Stanford Encyclopedia of Philosophy — Consciousness",
+      "url": "https://plato.stanford.edu/entries/consciousness/"
+    },
+    "MEMPHIL": {
+      "title": "Stanford Encyclopedia of Philosophy — Memory",
+      "url": "https://plato.stanford.edu/entries/memory/"
     }
   },
   "original_sha256": "293e3fc46ca9be39c2041d5fadd941a09d9101f6590e849c32049a801eedf259",
@@ -3006,12 +3656,47 @@
     "Lila",
     "Gli Architetti"
   ],
-  "previous_edition": "2.1.0",
+  "previous_edition": "3.0.0",
   "provenance": {
     "previous_manifest_sha256": "4acfb015268ea6b6479c592d159cd8afad63a6c815b5504b40c69629a29d9338",
     "uploaded_html_sha256": "0b396a00adbcf448370b5e9c87f8327a65cd17cacc882f8861ff0352bca7c7b7",
     "original_source": "../originali/Dimensione_Umanita_2.0.0_originale.html",
     "new_chapters": "UM-31–UM-35: original educational texts, AI-assisted multilingual edition, independent linguistic and pedagogical review pending.",
-    "voice_basis": "Six perspectives adapted from Stanza delle Voci 0.4.0; no original private manuscript redistributed; scripted prompts, no real-person simulation."
+    "voice_basis": "Six perspectives adapted from Stanza delle Voci 0.4.0; no original private manuscript redistributed; scripted prompts, no real-person simulation.",
+    "v4": {
+      "date": "2026-12-09",
+      "baseline_commit": "d558d6d484367c5ca015e6cbe4101842bb6b946a",
+      "status": "AI-assisted editorial extension; no independent academic or linguistic certification",
+      "scope": "35 concept extensions, 35 distinct applied cases and guided readings per language; former lessons and activities preserved; older adaptations remain shorter",
+      "source_review": "reference relevance checked, not exhaustive claim-level verification"
+    }
+  },
+  "studyUI": {
+    "edition": "Edizione 4.0 · approfondimento critico · 9 dicembre 2026",
+    "position": "Progetto culturale indipendente, non ateneo accreditato. Le lezioni sono materiali introduttivi e di approfondimento; revisione disciplinare, pedagogica e linguistica indipendente ancora necessaria.",
+    "aim": "Obiettivo verificabile",
+    "study": "Approfondimento critico",
+    "case": "Laboratorio di applicazione",
+    "read": "Lettura guidata",
+    "note": "Le fonti sono punti di partenza verificati come riferimenti pertinenti: distinguere norme, spiegazioni, evidenze e ipotesi. La lettura non certifica ogni affermazione della lezione.",
+    "rubric": "Autovalutazione · 0–2 per criterio",
+    "criteria": [
+      "Concetti definiti correttamente",
+      "Applicazione concreta e motivata",
+      "Fonte o evidenza identificabile",
+      "Alternativa, limite o possibile errore esplicitato"
+    ],
+    "scores": [
+      "0 · manca",
+      "1 · parziale",
+      "2 · completo"
+    ],
+    "feedback": "Punteggio orientativo, non certificazione. Se un criterio è inferiore a 2, rivedi quella parte.",
+    "counter": "Controprova: cerca un caso in cui il criterio o la spiegazione non basti; indica che cosa cambierebbe la conclusione.",
+    "legacy": "Edizione 3.0.0 integrale (archivio)",
+    "tac": "TAC ∞ · Accademia delle Possibilità",
+    "culture": "Terzo Sguardo",
+    "report": "Registro della revisione",
+    "goal": "Applicare al caso il concetto della lezione e motivare una conclusione controllabile."
   }
 }

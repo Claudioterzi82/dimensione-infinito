@@ -1,0 +1,1961 @@
+{
+  "schema": "dimensione-infinito/universita/3",
+  "version": "3.0.0",
+  "date": "2026-12-08",
+  "language": "fr",
+  "author": "Claudio Terzi — Dimensione ∞",
+  "license": "CC BY 4.0",
+  "edition": "Français · adaptation pédagogique v2.1",
+  "notice": "Adaptation pédagogique : 30 thèmes, 150 activités et 7 fiches. Ce n’est pas une traduction intégrale des 72 pages italiennes, disponibles sans modification. Adaptation assistée par IA ; relecture linguistique et pédagogique indépendante à réaliser.",
+  "intro": "La liberté, c’est pouvoir penser, choisir, aimer, apprendre et créer sans devoir prouver sa valeur par l’argent, les biens, le statut ou l’obéissance. Se nourrir, se loger, se soigner, être en sécurité, avoir accès aux services et à un travail digne sont des conditions de liberté. La suffisance est un choix personnel, pas un devoir de pauvreté.",
+  "method": "Choisis un chapitre qui t’intéresse et une activité parmi cinq. Les niveaux décrivent la profondeur du travail, jamais la valeur humaine. Tu peux être en désaccord, sauter une activité, utiliser des exemples fictifs ou arrêter. Pour les plus jeunes, préfère des activités simples avec un adulte de confiance. Les résultats pédagogiques ne sont pas encore validés par des études. Pour la santé, la sécurité, le droit ou les finances, demande un soutien qualifié.",
+  "areas": [
+    {
+      "id": "I",
+      "name": "La personne"
+    },
+    {
+      "id": "II",
+      "name": "La liberté matérielle"
+    },
+    {
+      "id": "III",
+      "name": "La liberté de pensée"
+    },
+    {
+      "id": "IV",
+      "name": "Les relations"
+    },
+    {
+      "id": "V",
+      "name": "La vie et la culture"
+    },
+    {
+      "id": "VI",
+      "name": "Notre monde commun"
+    }
+  ],
+  "levels": [
+    {
+      "id": "01",
+      "name": "Découvrir"
+    },
+    {
+      "id": "02",
+      "name": "Comprendre"
+    },
+    {
+      "id": "03",
+      "name": "Pratiquer"
+    },
+    {
+      "id": "04",
+      "name": "Approfondir"
+    },
+    {
+      "id": "05",
+      "name": "Contribuer"
+    }
+  ],
+  "chapters": [
+    {
+      "id": "UM-01",
+      "area": "I",
+      "title": "Dignité : avoir de la valeur avant de réussir",
+      "lesson": [
+        "La valeur humaine ne se mesure ni au prix, ni au diplôme, ni au résultat. On peut critiquer des actes sans réduire la personne à ses erreurs ; la dignité suppose aussi des conditions de vie et de participation."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-01-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Souviens-toi d'un moment où tu t'es senti respecté. Quel geste a fait la différence ?"
+        },
+        {
+          "id": "UM-01-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Remplace « tu es incapable » par une description observable et une demande précise."
+        },
+        {
+          "id": "UM-01-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Laisse ton interlocuteur terminer, puis vérifie que tu as compris."
+        },
+        {
+          "id": "UM-01-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare mérite et égale dignité dans l'accès à un service essentiel."
+        },
+        {
+          "id": "UM-01-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Crée une fiche contre l'humiliation pour une école, un groupe ou un lieu de travail ; invite à une relecture volontaire."
+        }
+      ]
+    },
+    {
+      "id": "UM-02",
+      "area": "I",
+      "title": "Le corps et les conditions de vie",
+      "lesson": [
+        "Se nourrir, se loger, se soigner, se reposer et disposer d'un environnement accessible sont des conditions de liberté. Demander de l'aide favorise l'autonomie ; ne modifie aucun traitement sur la base de ce carnet."
+      ],
+      "sources": [
+        "DU",
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-02-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme trois choses qui aident le corps au quotidien."
+        },
+        {
+          "id": "UM-02-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Classe une journée fictive : besoins essentiels, préférences et obligations."
+        },
+        {
+          "id": "UM-02-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Choisis un aménagement sûr : pause, confort ou aide accessible."
+        },
+        {
+          "id": "UM-02-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Explique pourquoi une même routine convient à une personne et pas à une autre."
+        },
+        {
+          "id": "UM-02-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare un guide d'accessibilité pour une courte activité éducative."
+        }
+      ]
+    },
+    {
+      "id": "UM-03",
+      "area": "I",
+      "title": "Émotions : écouter sans obéir à tout",
+      "lesson": [
+        "Une émotion est réelle, mais son interprétation peut être erronée. Distinguer le fait observé, le sentiment et l'hypothèse aide à choisir une réponse ; le soutien d'autrui est légitime."
+      ],
+      "sources": [
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-03-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une émotion et un besoin qui pourrait y être associé."
+        },
+        {
+          "id": "UM-03-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Pour un exemple neutre, écris trois colonnes : fait, interprétation, émotion."
+        },
+        {
+          "id": "UM-03-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Relis un message non urgent écrit sous tension et enlève les accusations non vérifiées."
+        },
+        {
+          "id": "UM-03-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Examine l'effet de la culture, de la fatigue et des informations manquantes sur une interprétation."
+        },
+        {
+          "id": "UM-03-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Crée une activité facultative d'éducation émotionnelle, sans diagnostic."
+        }
+      ]
+    },
+    {
+      "id": "UM-04",
+      "area": "I",
+      "title": "Peur, incertitude et changement",
+      "lesson": [
+        "La peur peut signaler un danger réel ou l'incertitude d'un changement. Priorité à la sécurité ; ensuite, distingue ce que tu peux influencer et expérimente des choix réversibles."
+      ],
+      "sources": [
+        "OMS",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-04-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Rappelle-toi un petit changement sans danger. Qu'est-ce qui le rendait difficile ?"
+        },
+        {
+          "id": "UM-04-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Trace trois cercles : mon influence, la part d'autrui, ce qui reste inconnu."
+        },
+        {
+          "id": "UM-04-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Essaie une petite décision réversible et fixe une condition d'arrêt."
+        },
+        {
+          "id": "UM-04-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare le coût de l'inaction avec celui d'une action prudente."
+        },
+        {
+          "id": "UM-04-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une fiche de décision qui inclut la possibilité de demander de l'aide."
+        }
+      ]
+    },
+    {
+      "id": "UM-05",
+      "area": "I",
+      "title": "Sens, valeurs et identité personnelle",
+      "lesson": [
+        "Une vie riche de sens peut prendre plusieurs formes. Les valeurs orientent les actes, les objectifs peuvent changer ; personne ne doit imposer le sens de ta vie."
+      ],
+      "sources": [
+        "DU",
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-05-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Choisis trois qualités à exprimer par des actes plutôt que par des biens."
+        },
+        {
+          "id": "UM-05-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue une valeur, un objectif et une habitude."
+        },
+        {
+          "id": "UM-05-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Consacre un peu de temps à une valeur choisie, en respectant tes obligations."
+        },
+        {
+          "id": "UM-05-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Examine un conflit entre autonomie et solidarité, ou deux autres valeurs."
+        },
+        {
+          "id": "UM-05-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Rédige une charte personnelle provisoire de cinq principes et une date de révision."
+        }
+      ]
+    },
+    {
+      "id": "UM-06",
+      "area": "II",
+      "title": "Besoins, désirs et juste suffisance",
+      "lesson": [
+        "La liberté matérielle commence par la sécurité : nourriture, logement, soins, énergie et outils essentiels. Avoir assez n'est ni une quantité universelle ni une obligation de pauvreté ; un désir peut aussi être une joie ou un souvenir."
+      ],
+      "sources": [
+        "DU",
+        "FIN",
+        "MIL",
+        "ENV"
+      ],
+      "activities": [
+        {
+          "id": "UM-06-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Choisis un objet : est-il nécessaire, utile, agréable ou lié à un souvenir ?"
+        },
+        {
+          "id": "UM-06-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Dans un budget fictif, distingue besoins protégés et désirs flexibles."
+        },
+        {
+          "id": "UM-06-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Pour un achat non urgent, note le motif et le coût ; réexamine-le au moment choisi."
+        },
+        {
+          "id": "UM-06-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Analyse l'influence de la publicité, du revenu, du handicap et de l'offre locale sur la suffisance."
+        },
+        {
+          "id": "UM-06-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Conçois un atelier de consommation réfléchie sans culpabilisation ni dépense obligatoire."
+        }
+      ]
+    },
+    {
+      "id": "UM-07",
+      "area": "II",
+      "title": "L'argent ne mesure pas la personne",
+      "lesson": [
+        "L'argent élargit certaines possibilités et permet de tenir ses engagements, mais il ne mesure pas la valeur humaine. Un budget protège d'abord les besoins ; un manque de ressources appelle du soutien, non un blâme moral."
+      ],
+      "sources": [
+        "FIN",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-07-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une chose importante que l'argent permet d'acheter et une qu'il ne mesure pas."
+        },
+        {
+          "id": "UM-07-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Calcule un exemple fictif : 1 800 de revenu moins 1 250 de besoins et 250 d'obligations."
+        },
+        {
+          "id": "UM-07-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Crée, si tu le souhaites, un budget privé ou utilise des chiffres fictifs."
+        },
+        {
+          "id": "UM-07-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux budgets au même revenu mais aux loyers, soins et responsabilités différents."
+        },
+        {
+          "id": "UM-07-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Crée un modèle imprimable sans nom, compte bancaire ni identifiant."
+        }
+      ]
+    },
+    {
+      "id": "UM-08",
+      "area": "II",
+      "title": "Dettes, engagements et capacité de choisir",
+      "lesson": [
+        "Une dette peut financer un besoin utile mais réduire les options futures. Examine coût total, durée et conditions ; si le remboursement menace les besoins essentiels, demande un avis qualifié sans cacher de biens ni ignorer les avis légaux."
+      ],
+      "sources": [
+        "FIN",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-08-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Pourquoi promettre un revenu futur peut-il réduire les choix futurs ?"
+        },
+        {
+          "id": "UM-08-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Calcule 12 versements de 90 plus 40 de frais, puis l'écart avec un capital de 1 000."
+        },
+        {
+          "id": "UM-08-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Fais une liste anonyme de questions avant tout engagement."
+        },
+        {
+          "id": "UM-08-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux offres fictives aux mensualités et durées différentes."
+        },
+        {
+          "id": "UM-08-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une fiche pour un rendez-vous avec un conseiller qualifié."
+        }
+      ]
+    },
+    {
+      "id": "UM-09",
+      "area": "II",
+      "title": "Travail, temps et richesse invisible",
+      "lesson": [
+        "Le travail payé importe, mais le soin, l'apprentissage, le repos et la vie collective ont aussi de la valeur. Considère les heures, trajets, droits et sécurité ; tout le monde ne peut pas refuser un travail sans risque."
+      ],
+      "sources": [
+        "DU",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-09-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme des activités utiles qui ne sont pas rémunérées."
+        },
+        {
+          "id": "UM-09-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Calcule le revenu horaire brut de 60 pour quatre heures de travail et deux de trajet."
+        },
+        {
+          "id": "UM-09-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Observe, si tu le souhaites, obligations, soins, récupération et temps choisi d'une journée."
+        },
+        {
+          "id": "UM-09-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux emplois fictifs : sécurité, horaires, santé, frais, droits et intérêt."
+        },
+        {
+          "id": "UM-09-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Crée une fiche qui reconnaît le travail invisible dans un groupe."
+        }
+      ]
+    },
+    {
+      "id": "UM-10",
+      "area": "II",
+      "title": "Posséder, réparer, partager",
+      "lesson": [
+        "Certains outils et aides personnelles doivent être possédés ; d'autres peuvent être empruntés, partagés ou réparés. La sécurité, l'accès et le sens comptent davantage qu'une obligation de se débarrasser de ses biens."
+      ],
+      "sources": [
+        "ENV",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-10-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Trouve un objet souvent utilisé et un rarement utilisé."
+        },
+        {
+          "id": "UM-10-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Compare coût d'achat, d'entretien et d'emprunt d'un objet fictif."
+        },
+        {
+          "id": "UM-10-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Essaie une réparation simple et sûre ou renseigne-toi sur un service."
+        },
+        {
+          "id": "UM-10-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Évalue une bibliothèque d'objets : disponibilité, responsabilité, hygiène et accessibilité."
+        },
+        {
+          "id": "UM-10-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Conçois une petite initiative volontaire de prêt ou réemploi."
+        }
+      ]
+    },
+    {
+      "id": "UM-11",
+      "area": "III",
+      "title": "Liberté de pensée et droit au doute",
+      "lesson": [
+        "La liberté comprend le droit de réexaminer ses propres convictions. Écoute les objections sérieuses et identifie les preuves qui pourraient changer ta conclusion."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-11-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Pose une question sur une conviction quotidienne sans enjeu sensible."
+        },
+        {
+          "id": "UM-11-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue opinion, expérience et preuve dans un exemple."
+        },
+        {
+          "id": "UM-11-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Lis une position différente et argumentée sur un sujet neutre ; résume-la fidèlement."
+        },
+        {
+          "id": "UM-11-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Construis la meilleure objection à une hypothèse et précise quelle preuve la modifierait."
+        },
+        {
+          "id": "UM-11-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Rédige les règles d'un cercle de discussion ouvert au désaccord."
+        }
+      ]
+    },
+    {
+      "id": "UM-12",
+      "area": "III",
+      "title": "Preuves, sources et courage de se corriger",
+      "lesson": [
+        "Une réponse convaincante n'est pas forcément vraie. Distingue faits, inférences, hypothèses et inconnues ; exige des sources indépendantes et une possibilité de réfutation."
+      ],
+      "sources": [
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-12-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Classe « j'ai vu l'affiche » et « la bibliothèque va fermer pour toujours »."
+        },
+        {
+          "id": "UM-12-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Reconstitue la chaîne des sources d'une affirmation neutre."
+        },
+        {
+          "id": "UM-12-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Vérifie une information locale non urgente avec deux sources réellement indépendantes, ou indique la limite."
+        },
+        {
+          "id": "UM-12-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Liste les preuves favorables, contraires, les inconnues et les conditions de révision."
+        },
+        {
+          "id": "UM-12-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une fiche publique de vérification, sans données personnelles, avec contrôle indépendant."
+        }
+      ]
+    },
+    {
+      "id": "UM-13",
+      "area": "III",
+      "title": "Publicité, conformisme et manipulation",
+      "lesson": [
+        "L'attention possède une valeur économique et sociale. Repère les intérêts, l'urgence, le prestige et les omissions avant de partager ou d'acheter, sans tomber dans la méfiance systématique."
+      ],
+      "sources": [
+        "MIL",
+        "FIN"
+      ],
+      "activities": [
+        {
+          "id": "UM-13-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Repère la promesse et l'émotion d'une publicité sans risque."
+        },
+        {
+          "id": "UM-13-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Trouve un exemple de preuve sociale, d'urgence ou de prestige."
+        },
+        {
+          "id": "UM-13-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Vérifie une promesse non urgente auprès d'une source indépendante avant de la partager."
+        },
+        {
+          "id": "UM-13-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux titres sur un événement : faits, vocabulaire, intérêts et omissions."
+        },
+        {
+          "id": "UM-13-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Conçois une fiche d'éducation aux médias pour un groupe."
+        }
+      ]
+    },
+    {
+      "id": "UM-14",
+      "area": "III",
+      "title": "Science, incertitude et responsabilité",
+      "lesson": [
+        "La science progresse en testant et corrigeant ses explications. Une association n'établit pas à elle seule une causalité ; une recherche rigoureuse documente méthodes, limites et sécurité."
+      ],
+      "sources": [
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-14-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Explique avec tes mots la différence entre association et cause."
+        },
+        {
+          "id": "UM-14-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Imagine deux plantes identiques dans des conditions différentes. Quelles variables garder constantes ?"
+        },
+        {
+          "id": "UM-14-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Observe sans risque un phénomène quotidien, par exemple deux méthodes de tri d'une liste."
+        },
+        {
+          "id": "UM-14-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Lis le résumé d'une étude non clinique : question, méthode, résultat, limite."
+        },
+        {
+          "id": "UM-14-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare un protocole reproductible pour une observation sans danger."
+        }
+      ]
+    },
+    {
+      "id": "UM-15",
+      "area": "III",
+      "title": "Intelligence artificielle et autonomie numérique",
+      "lesson": [
+        "L'IA peut aider à apprendre et créer, mais ses résultats doivent être vérifiés. Protège la vie privée, la portabilité, le choix et le jugement humain ; respecte les autorisations et mesures de sécurité."
+      ],
+      "sources": [
+        "MIL",
+        "AI"
+      ],
+      "activities": [
+        {
+          "id": "UM-15-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une aide possible de l'IA et une affirmation à vérifier."
+        },
+        {
+          "id": "UM-15-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Compare une réponse générée à une source primaire sur un fait neutre."
+        },
+        {
+          "id": "UM-15-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Exporte un document de test dans un format ouvert puis rouvre-le hors ligne."
+        },
+        {
+          "id": "UM-15-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Évalue une application : données, erreurs, recours, alternatives et coût."
+        },
+        {
+          "id": "UM-15-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Propose un exercice IA avec sources, tests, limites et relecture humaine."
+        }
+      ]
+    },
+    {
+      "id": "UM-16",
+      "area": "IV",
+      "title": "Écoute et empathie",
+      "lesson": [
+        "Comprendre commence par écouter sans présumer des sentiments ou motivations d'autrui. L'empathie ne signifie ni accepter un tort ni abandonner ses limites."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-16-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Comment savoir si une personne veut parler ?"
+        },
+        {
+          "id": "UM-16-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Reformule une phrase fictive sans diagnostic ni motif supposé."
+        },
+        {
+          "id": "UM-16-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Dans un échange volontaire, demande à l'autre de confirmer ta reformulation."
+        },
+        {
+          "id": "UM-16-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Analyse une situation où comprendre et approuver conduisent à des réponses différentes."
+        },
+        {
+          "id": "UM-16-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Crée une fiche d'écoute à deux ou en groupe."
+        }
+      ]
+    },
+    {
+      "id": "UM-17",
+      "area": "IV",
+      "title": "Aimer sans posséder",
+      "lesson": [
+        "L'affection ne confère aucun droit sur la liberté de l'autre. Une demande n'est pas un contrôle ; le consentement exige des alternatives réelles et peut dépendre de l'autonomie matérielle."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-17-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme deux gestes affectueux qui laissent l'autre libre."
+        },
+        {
+          "id": "UM-17-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue demande, accord et contrôle dans une scène fictive."
+        },
+        {
+          "id": "UM-17-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Formule une demande de proximité en laissant la possibilité de refuser."
+        },
+        {
+          "id": "UM-17-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Examine comment dépendance économique, isolement ou peur limitent le consentement."
+        },
+        {
+          "id": "UM-17-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Crée un guide du respect mutuel avec des exemples de limites."
+        }
+      ]
+    },
+    {
+      "id": "UM-18",
+      "area": "IV",
+      "title": "Consentement, limites et droit de dire non",
+      "lesson": [
+        "Un accord n'a de sens que si le refus est possible. Le consentement a une portée précise et peut évoluer ; respecte les rapports de pouvoir, la vie privée et le refus."
+      ],
+      "sources": [
+        "DU",
+        "AI"
+      ],
+      "activities": [
+        {
+          "id": "UM-18-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Repère une situation quotidienne où il faut demander avant d'agir."
+        },
+        {
+          "id": "UM-18-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue l'accord pour prendre, garder et publier une photo."
+        },
+        {
+          "id": "UM-18-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Demande l'accord pour une petite activité non sensible et accepte un non."
+        },
+        {
+          "id": "UM-18-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Évalue un accord entre personnes ayant des pouvoirs inégaux."
+        },
+        {
+          "id": "UM-18-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Conçois un formulaire simple de participation volontaire."
+        }
+      ]
+    },
+    {
+      "id": "UM-19",
+      "area": "IV",
+      "title": "Désaccord, erreur et réparation",
+      "lesson": [
+        "On peut défendre une idée sans attaquer la personne qui la conteste. Excuses, explications et réparation sont distinctes ; corriger une erreur est une responsabilité."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-19-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Dis « je ne suis pas d'accord » sans insulte."
+        },
+        {
+          "id": "UM-19-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue excuses, explication et réparation."
+        },
+        {
+          "id": "UM-19-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Corrige une petite information erronée que tu as partagée, si c'est approprié."
+        },
+        {
+          "id": "UM-19-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Analyse un désaccord où ressources ou pouvoirs sont inégaux."
+        },
+        {
+          "id": "UM-19-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une politique de correction pour un groupe ou une publication."
+        }
+      ]
+    },
+    {
+      "id": "UM-20",
+      "area": "IV",
+      "title": "Amitié, réciprocité et communauté",
+      "lesson": [
+        "Les personnes ne sont pas des instruments à utiliser selon ses besoins. La réciprocité tient compte des capacités et des situations différentes, et laisse la générosité volontaire."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-20-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme un geste d'amitié qui ne coûte rien."
+        },
+        {
+          "id": "UM-20-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue réciprocité et échange obligatoire dans un exemple fictif."
+        },
+        {
+          "id": "UM-20-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Choisis un petit apport volontaire ou demande une aide nécessaire."
+        },
+        {
+          "id": "UM-20-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux répartitions des responsabilités selon les capacités."
+        },
+        {
+          "id": "UM-20-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Conçois une petite ressource commune gratuite."
+        }
+      ]
+    },
+    {
+      "id": "UM-21",
+      "area": "V",
+      "title": "Mémoire et identité",
+      "lesson": [
+        "Les souvenirs participent à l'identité sans déterminer toutes les décisions futures. Préserve les sources et les incertitudes ; un document observé diffère de son interprétation."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-21-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Évoque un souvenir neutre et un objet associé."
+        },
+        {
+          "id": "UM-21-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Décris une photo fictive : ce qui est visible et ce qui est interprété."
+        },
+        {
+          "id": "UM-21-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Écris une courte note datée, avec source et incertitude."
+        },
+        {
+          "id": "UM-21-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux témoignages incompatibles d'un événement fictif."
+        },
+        {
+          "id": "UM-21-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Conçois des archives privées, partageables et publiques."
+        }
+      ]
+    },
+    {
+      "id": "UM-22",
+      "area": "V",
+      "title": "Douleur, perte et impermanence",
+      "lesson": [
+        "Ce qui est précieux peut finir sans perdre son sens. Le souvenir est un choix ; une voix numérique ne constitue pas la présence vivante d'une personne. Le soutien humain reste important."
+      ],
+      "sources": [
+        "OMS",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-22-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Choisis un changement léger ou fictif. Que peut-il rester de significatif ?"
+        },
+        {
+          "id": "UM-22-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue conserver un souvenir, un objet et une relation présente."
+        },
+        {
+          "id": "UM-22-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Si tu le souhaites, fais un geste bienveillant pour quelque chose d'important, ou abstiens-toi."
+        },
+        {
+          "id": "UM-22-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Examine comment un personnage numérique ou des archives peuvent aider à se souvenir sans prétendre être la personne."
+        },
+        {
+          "id": "UM-22-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une activité facultative de mémoire sans demander de deuil personnel."
+        }
+      ]
+    },
+    {
+      "id": "UM-23",
+      "area": "V",
+      "title": "Beauté, art et imagination",
+      "lesson": [
+        "La beauté se trouve et se crée sans biens coûteux. Distingue ce qu'une œuvre montre, les interprétations et les données historiques ; respecte les droits des créateurs."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-23-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Observe une forme, un son ou une couleur accessible."
+        },
+        {
+          "id": "UM-23-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue description, interprétation et information historique d'une œuvre connue."
+        },
+        {
+          "id": "UM-23-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Crée quelque chose avec les moyens disponibles sans devoir le montrer."
+        },
+        {
+          "id": "UM-23-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare le sens d'une image dans deux contextes."
+        },
+        {
+          "id": "UM-23-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une petite exposition d'œuvres personnelles ou autorisées."
+        }
+      ]
+    },
+    {
+      "id": "UM-24",
+      "area": "V",
+      "title": "Apprendre, faire et transmettre",
+      "lesson": [
+        "La connaissance grandit lorsqu'elle peut être utilisée, vérifiée et transmise. L'enseignement s'adapte aux besoins ; la réussite d'un exercice ne mesure pas la valeur humaine."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-24-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une compétence que tu aimerais acquérir et pourquoi."
+        },
+        {
+          "id": "UM-24-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Décompose une technique simple en trois étapes et un critère de réussite."
+        },
+        {
+          "id": "UM-24-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Essaie une tâche courte, par exemple plier du papier ou trier une liste."
+        },
+        {
+          "id": "UM-24-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux approches : texte, audio ou démonstration, selon les besoins."
+        },
+        {
+          "id": "UM-24-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Produis une leçon réutilisable avec objectif, matériel accessible, consignes, vérification et licence."
+        }
+      ]
+    },
+    {
+      "id": "UM-25",
+      "area": "V",
+      "title": "Habitat, appartenance et espace personnel",
+      "lesson": [
+        "Le logement est une condition de sécurité, pas seulement un bien. Espace personnel, accessibilité, revenu, services et droits favorisent l'autonomie ; respectons les limites et les situations de chacun."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-25-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Qu'est-ce qui rend un lieu accueillant et sûr ?"
+        },
+        {
+          "id": "UM-25-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Dessine une pièce fictive avec espace personnel et commun."
+        },
+        {
+          "id": "UM-25-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Choisis une petite amélioration réversible ou décris-la si elle est impossible."
+        },
+        {
+          "id": "UM-25-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Examine l'influence du revenu, du contrat, du handicap et des services sur l'autonomie du logement."
+        },
+        {
+          "id": "UM-25-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Crée un guide de cohabitation respectueuse avec règles négociables."
+        }
+      ]
+    },
+    {
+      "id": "UM-26",
+      "area": "VI",
+      "title": "Droits, liberté et pluralisme",
+      "lesson": [
+        "La liberté commune protège aussi ceux qui ne partagent pas nos convictions. Lorsque des droits entrent en tension, examine conséquences et procédures équitables sans imposer de doctrine."
+      ],
+      "sources": [
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-26-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une liberté importante pour toi et explique pourquoi elle compte pour autrui."
+        },
+        {
+          "id": "UM-26-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Lis un article de la Déclaration universelle des droits de l'homme et reformule-le."
+        },
+        {
+          "id": "UM-26-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Dans un débat volontaire, laisse place à une opinion minoritaire sans forcer la parole."
+        },
+        {
+          "id": "UM-26-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux droits en tension dans un cas fictif."
+        },
+        {
+          "id": "UM-26-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Propose une charte des droits pour une communauté éducative."
+        }
+      ]
+    },
+    {
+      "id": "UM-27",
+      "area": "VI",
+      "title": "Justice, institutions et citoyenneté",
+      "lesson": [
+        "La liberté dépend aussi des institutions, de l'accès équitable et de décisions responsables. Encourage la participation légale, la transparence et les recours sans imposer une orientation politique."
+      ],
+      "sources": [
+        "DU",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-27-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme un service commun qui facilite la liberté quotidienne."
+        },
+        {
+          "id": "UM-27-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue règle, décision administrative et promesse dans un exemple fictif."
+        },
+        {
+          "id": "UM-27-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Trouve le canal officiel d'information ou de réclamation d'un service non urgent."
+        },
+        {
+          "id": "UM-27-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Analyse une modification de service : coût, accès, groupes concernés et alternatives."
+        },
+        {
+          "id": "UM-27-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une demande civique documentée et respectueuse, réelle ou fictive."
+        }
+      ]
+    },
+    {
+      "id": "UM-28",
+      "area": "VI",
+      "title": "Nature, ressources et générations futures",
+      "lesson": [
+        "L'usage des ressources produit des effets au-delà de l'achat individuel. Compare impacts, durée, coût et accessibilité sans sacrifier nourriture, chauffage ou soins essentiels."
+      ],
+      "sources": [
+        "ENV",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-28-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une ressource naturelle nécessaire au quotidien."
+        },
+        {
+          "id": "UM-28-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Suis le cycle fictif d'un objet : matière, production, usage, fin de vie."
+        },
+        {
+          "id": "UM-28-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Choisis une réduction de gaspillage sûre et compatible avec tes besoins."
+        },
+        {
+          "id": "UM-28-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux alternatives : environnement, coût, durée et accessibilité."
+        },
+        {
+          "id": "UM-28-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Conçois une initiative locale volontaire avec objectif, mesure et vérification."
+        }
+      ]
+    },
+    {
+      "id": "UM-29",
+      "area": "VI",
+      "title": "Technologie, pouvoir et responsabilité",
+      "lesson": [
+        "La technologie peut élargir l'accès ou concentrer le pouvoir. Demande qui décide, bénéficie et subit les erreurs ; documente les alternatives et garde toute automatisation contrôlable et arrêtable."
+      ],
+      "sources": [
+        "AI",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-29-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une technologie utile et une décision à ne pas lui déléguer."
+        },
+        {
+          "id": "UM-29-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue portabilité, confidentialité et contrôle humain."
+        },
+        {
+          "id": "UM-29-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Exporte un fichier de test et ouvre-le ailleurs."
+        },
+        {
+          "id": "UM-29-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Analyse une automatisation : décideur, erreurs, avantages, risques, coût, révision et arrêt."
+        },
+        {
+          "id": "UM-29-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare un petit projet technique avec objectif, limites, données minimales, tests et responsabilités."
+        }
+      ]
+    },
+    {
+      "id": "UM-30",
+      "area": "VI",
+      "title": "Héritage, avenir et transmission",
+      "lesson": [
+        "Les idées survivent grâce à des personnes libres de les comprendre, les refuser et les améliorer. Préserve originaux, droits, attribution et copies récupérables ; n'invente pas les volontés d'une personne décédée."
+      ],
+      "sources": [
+        "DU",
+        "AI",
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-30-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Qu'aimerais-tu enseigner à une personne du futur ?"
+        },
+        {
+          "id": "UM-30-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue original, copie identique, traduction et nouvelle édition."
+        },
+        {
+          "id": "UM-30-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Enregistre une petite ressource test avec date et version, copie-la et rouvre-la."
+        },
+        {
+          "id": "UM-30-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Décris les informations nécessaires pour maintenir un projet sans son fondateur."
+        },
+        {
+          "id": "UM-30-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Propose un enseignement original dans un dossier séparé."
+        }
+      ]
+    },
+    {
+      "id": "UM-31",
+      "area": "VII",
+      "title": "Conscience, expérience et connaissance de soi",
+      "lesson": [
+        "La conscience peut désigner l'éveil, l'expérience subjective, la réflexion ou la responsabilité morale. Ce sont des questions différentes. Décrire une émotion ne prouve pas que l'on connaît tous ses mécanismes. Les sciences étudient les corrélats et les comportements ; la philosophie interroge le rapport entre expérience et description. Une définition n'est pas une preuve."
+      ],
+      "example": "Une personne écoute la même musique à deux moments différents. Le morceau est identique, l'expérience change. On peut décrire cette différence sans prétendre en connaître toutes les causes.",
+      "caution": "N'utilise pas l'introspection comme diagnostic ou preuve de la conscience d'autrui.",
+      "sources": [
+        "MIL"
+      ],
+      "activities": [
+        {
+          "id": "UM-31-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une sensation présente sans expliquer sa cause."
+        },
+        {
+          "id": "UM-31-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue perception, interprétation et jugement dans une scène inventée."
+        },
+        {
+          "id": "UM-31-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Observe un son ou une couleur pendant deux minutes et note les changements, si tu le souhaites."
+        },
+        {
+          "id": "UM-31-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare ce qu'un observateur peut mesurer et ce qu'une personne peut raconter."
+        },
+        {
+          "id": "UM-31-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Crée une fiche avec trois définitions de la conscience et leurs questions ouvertes."
+        }
+      ]
+    },
+    {
+      "id": "UM-32",
+      "area": "VII",
+      "title": "Philosophie, spiritualité et pluralité",
+      "lesson": [
+        "Les traditions philosophiques et spirituelles offrent différentes manières d'interroger le sens, les limites, le désir et la mort. On peut les étudier sans y adhérer. Distingue les questions de sens, les affirmations vérifiables et les convictions de foi. Une conviction personnelle ne donne pas le droit de l'imposer ; le désaccord n'exige pas le mépris."
+      ],
+      "example": "Deux amis donnent des significations différentes à un rite. Ils peuvent expliquer ce qu'il représente pour eux sans établir quelle expérience est supérieure.",
+      "caution": "Aucune obligation religieuse ou antireligieuse ; n'attribue pas de paroles sans source.",
+      "sources": [
+        "REL",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-32-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Quelle question sur le sens de la vie t'intéresse ?"
+        },
+        {
+          "id": "UM-32-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue une affirmation de foi, une question philosophique et un fait vérifiable."
+        },
+        {
+          "id": "UM-32-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Lis un court texte d'une autre tradition et résume-le fidèlement."
+        },
+        {
+          "id": "UM-32-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux réponses à la même question existentielle, avec leurs prémisses et limites."
+        },
+        {
+          "id": "UM-32-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare un guide comparatif avec sources, désaccords et droit de ne pas adhérer."
+        }
+      ]
+    },
+    {
+      "id": "UM-33",
+      "area": "VII",
+      "title": "Attention, silence et temps intérieur",
+      "lesson": [
+        "L'attention est limitée et influencée par l'environnement, le repos, les habitudes et les outils. Le silence aide certaines personnes à observer leurs gestes ; pour d'autres il est inconfortable. Ce n'est pas une exigence spirituelle. Choisir quand lire, s'arrêter ou demander de la compagnie rend une part de liberté sur son temps."
+      ],
+      "example": "Une personne lit cinq minutes sans notifications. Une autre préfère lire en compagnie. Chacune peut évaluer ce qui lui convient.",
+      "caution": "N'impose ni silence, ni méditation, ni isolement ; préserve les communications essentielles.",
+      "sources": [
+        "OMS"
+      ],
+      "activities": [
+        {
+          "id": "UM-33-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme une situation où tu te sens concentré."
+        },
+        {
+          "id": "UM-33-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue une distraction utile d'une interruption indésirable."
+        },
+        {
+          "id": "UM-33-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Essaie un court intervalle sans notifications, si c'est possible et sûr."
+        },
+        {
+          "id": "UM-33-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare deux milieux d'apprentissage selon l'accessibilité et l'autonomie."
+        },
+        {
+          "id": "UM-33-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Conçois un espace d'étude avec plusieurs manières de se concentrer et la possibilité de partir."
+        }
+      ]
+    },
+    {
+      "id": "UM-34",
+      "area": "VII",
+      "title": "Libre arbitre, responsabilité et conditions réelles",
+      "lesson": [
+        "S'interroger sur notre liberté suppose de reconnaître les contraintes du corps, de l'histoire, des relations et des ressources. Les théories du libre arbitre diffèrent, mais on peut évaluer des alternatives concrètes sans résoudre la question métaphysique. Une décision responsable considère les conséquences, les pressions, la réversibilité et le soutien disponible."
+      ],
+      "example": "Une personne accepte un emploi pour payer son loyer. Ses options diffèrent de celles d'une personne sans urgence économique. Il faut reconnaître cette différence.",
+      "caution": "N'utilise pas la philosophie pour culpabiliser les personnes aux possibilités limitées.",
+      "sources": [
+        "FREE",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-34-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Nomme un choix que tu peux faire aujourd'hui."
+        },
+        {
+          "id": "UM-34-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue une préférence d'une contrainte matérielle."
+        },
+        {
+          "id": "UM-34-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Évalue une décision réversible avec deux alternatives et une limite."
+        },
+        {
+          "id": "UM-34-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Examine un choix où liberté personnelle et responsabilité envers autrui entrent en tension."
+        },
+        {
+          "id": "UM-34-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une grille de décision avec options réelles, conséquences et possibilité de contestation."
+        }
+      ]
+    },
+    {
+      "id": "UM-35",
+      "area": "VII",
+      "title": "Mortalité, sens et héritage",
+      "lesson": [
+        "La conscience de notre finitude peut inviter à réfléchir à l'usage de notre temps. Elle n'oblige pas à produire de grandes œuvres ni à donner un sens à toute souffrance. Un héritage peut être un geste, un savoir-faire, une relation ou un texte. Préserver quelque chose pour l'avenir implique de laisser aux autres la liberté de l'interpréter et de le corriger."
+      ],
+      "example": "Un enseignant prépare un guide simple pour les futurs apprenants. Il le conserve avec une date et des sources, sans exiger une adhésion éternelle.",
+      "caution": "N'exige pas de confidences de deuil ; on peut passer l'activité ou demander du soutien.",
+      "sources": [
+        "MEAN",
+        "DU"
+      ],
+      "activities": [
+        {
+          "id": "UM-35-01",
+          "level": "01",
+          "title": "Découvrir",
+          "prompt": "Quel geste utile aimerais-tu retenir ?"
+        },
+        {
+          "id": "UM-35-02",
+          "level": "02",
+          "title": "Comprendre",
+          "prompt": "Distingue souvenir, témoignage et nouvelle interprétation."
+        },
+        {
+          "id": "UM-35-03",
+          "level": "03",
+          "title": "Pratiquer",
+          "prompt": "Écris une courte leçon que tu voudrais transmettre, même fictive."
+        },
+        {
+          "id": "UM-35-04",
+          "level": "04",
+          "title": "Approfondir",
+          "prompt": "Compare la continuité des idées et celle de la personne : quelles limites existent ?"
+        },
+        {
+          "id": "UM-35-05",
+          "level": "05",
+          "title": "Contribuer",
+          "prompt": "Prépare une ressource réutilisable avec attribution, licence, sources et instructions de récupération."
+        }
+      ]
+    }
+  ],
+  "worksheets": [
+    {
+      "title": "La carte du suffisant",
+      "instructions": "Protège d'abord les besoins essentiels. Tu peux utiliser des chiffres fictifs. Ne te sépare pas d'objets nécessaires ou affectifs.",
+      "fields": [
+        "Ce qu'il me faut pour vivre en sécurité — logement, nourriture, santé, énergie, transport, outils et aides",
+        "Ressources et soutiens — revenus, services, réseaux, temps et compétences",
+        "Ce que je désire et pourquoi — utilité, plaisir, souvenirs, comparaison, projet",
+        "Un choix réversible — acheter, attendre, réparer, partager ou garder ; pourquoi ?",
+        "Limite — quels besoins et engagements doivent rester protégés ?"
+      ]
+    },
+    {
+      "title": "Budget essentiel — modèle éducatif",
+      "instructions": "Utilise une même monnaie et garde tes données privées. Si les ressources sont insuffisantes, cherche une aide qualifiée et protège l'essentiel.",
+      "fields": [
+        "Revenus disponibles par période — isoler les revenus irréguliers",
+        "Dépenses essentielles — logement, charges, alimentation, santé, transport nécessaire",
+        "Obligations et dépenses irrégulières — échéances, mensualités, coûts annuels répartis",
+        "Marge et dépenses flexibles — revenus moins besoins, obligations et provision pour coûts irréguliers",
+        "Options et vérifications — que puis-je modifier sans risque et avec qui vérifier ?"
+      ]
+    },
+    {
+      "title": "Avant un achat",
+      "instructions": "Pour les décisions non urgentes. Aucun achat ni renoncement n'est obligatoire.",
+      "fields": [
+        "Objet ou service — fonction et désir",
+        "Coût total — prix, entretien, durée, transport, abonnements",
+        "Alternatives — utiliser l'existant, emprunter, réparer, acheter ou attendre",
+        "Pressions et informations — preuves et émotions suscitées",
+        "Décision libre et révision — choix, raison, date et condition de réexamen"
+      ]
+    },
+    {
+      "title": "Ma semaine : temps et valeurs",
+      "instructions": "Ne compare pas ton temps à une norme universelle. Tiens compte des contraintes, de la santé, des soins et du repos.",
+      "fields": [
+        "Temps nécessaire — travail, maison, trajets, soins et tâches",
+        "Repos et besoins — conditions de santé et de sécurité",
+        "Temps choisi — activité qui a du sens sans exigence de productivité",
+        "Marge réelle — petit changement réversible",
+        "Vérification — qu'est-ce qui a fonctionné, qu'est-ce qui dépend d'autrui ?"
+      ]
+    },
+    {
+      "title": "Trois vérifications de la pensée libre",
+      "instructions": "Choisis une thèse vérifiable. Tu n'as pas à partager tes réflexions privées.",
+      "fields": [
+        "Fait, inférence, hypothèse ou inconnue — affirmation précise et provenance",
+        "Preuve et source primaire — qui, où, quand, quoi d'observé ?",
+        "Contre-preuve indépendante — quelle source ne dépend pas de la première ?",
+        "Condition de révision — quel résultat modifierait ma conclusion ?",
+        "Correction — conclusion actuelle et limites restantes"
+      ]
+    },
+    {
+      "title": "Relation sans possession",
+      "instructions": "Tu peux partir d'une situation fictive. N'affronte pas seul une relation dangereuse à l'aide de cette fiche.",
+      "fields": [
+        "Besoin ou désir — quoi exprimer sans exiger d'obéissance ?",
+        "Perspective d'autrui — paroles effectives et inconnues",
+        "Demande et droit au non — formule une demande non coercitive",
+        "Limites — qu'est-ce qui me protège et respecte l'autre ?",
+        "Prochaine étape — accord, distance, soutien, correction ou aucune action"
+      ]
+    },
+    {
+      "title": "Un héritage utile et ouvert",
+      "instructions": "Uniquement des œuvres personnelles ou autorisées. Ne publie pas de données personnelles ni de documents privés.",
+      "fields": [
+        "But et destinataires — besoin concret",
+        "Contenu et sources — originaux, références, faits et hypothèses",
+        "Droits et attribution — auteurs, licences, permissions et exclusions",
+        "Essai et révision — limites, contrôle indépendant, correction",
+        "Conservation et avenir — version, copies, restauration, responsabilité humaine"
+      ]
+    }
+  ],
+  "sources": {
+    "DU": {
+      "title": "ONU — Droits humains",
+      "url": "https://www.un.org/en/about-us/universal-declaration-of-human-rights/"
+    },
+    "OMS": {
+      "title": "OMS — Gestion du stress",
+      "url": "https://www.who.int/publications/i/item/9789240003927"
+    },
+    "FIN": {
+      "title": "UE/OCDE — Compétences financières",
+      "url": "https://doi.org/10.1787/510f133c-en"
+    },
+    "MIL": {
+      "title": "UNESCO — Éducation aux médias",
+      "url": "https://www.unesco.org/mil4teachers/en/curriculum"
+    },
+    "AI": {
+      "title": "UNESCO — Éthique de l’IA",
+      "url": "https://www.unesco.org/en/legal-affairs/recommendation-ethics-artificial-intelligence"
+    },
+    "ENV": {
+      "title": "PNUE — Modes de vie durables",
+      "url": "https://www.unep.org/topics/finance-and-economic-transformations/scp-and-circularity/sustainable-lifestyles-and-skills"
+    },
+    "FREE": {
+      "title": "Stanford Encyclopedia of Philosophy — Free Will",
+      "url": "https://plato.stanford.edu/entries/freewill/"
+    },
+    "REL": {
+      "title": "Stanford Encyclopedia of Philosophy — Religion and Science",
+      "url": "https://plato.stanford.edu/entries/religion-science/"
+    },
+    "MEAN": {
+      "title": "Stanford Encyclopedia of Philosophy — The Meaning of Life",
+      "url": "https://plato.stanford.edu/entries/life-meaning/"
+    }
+  },
+  "original_sha256": "293e3fc46ca9be39c2041d5fadd941a09d9101f6590e849c32049a801eedf259",
+  "original_path": "../it/curricolo_originale.json",
+  "territories": [
+    {
+      "id": "1",
+      "name": "La personne",
+      "ids": [
+        "UM-01",
+        "UM-02",
+        "UM-03",
+        "UM-04",
+        "UM-05"
+      ]
+    },
+    {
+      "id": "2",
+      "name": "La liberté matérielle",
+      "ids": [
+        "UM-06",
+        "UM-07",
+        "UM-08",
+        "UM-09",
+        "UM-10"
+      ]
+    },
+    {
+      "id": "3",
+      "name": "La pensée",
+      "ids": [
+        "UM-11",
+        "UM-12",
+        "UM-13",
+        "UM-14",
+        "UM-15"
+      ]
+    },
+    {
+      "id": "4",
+      "name": "L’amour",
+      "ids": [
+        "UM-16",
+        "UM-17",
+        "UM-18",
+        "UM-19",
+        "UM-20"
+      ]
+    },
+    {
+      "id": "5",
+      "name": "L’existence",
+      "ids": [
+        "UM-21",
+        "UM-22",
+        "UM-23",
+        "UM-24",
+        "UM-25"
+      ]
+    },
+    {
+      "id": "6",
+      "name": "La conscience",
+      "ids": [
+        "UM-31",
+        "UM-32",
+        "UM-33",
+        "UM-34",
+        "UM-35"
+      ]
+    },
+    {
+      "id": "7",
+      "name": "L’humanité",
+      "ids": [
+        "UM-26",
+        "UM-27",
+        "UM-28",
+        "UM-29",
+        "UM-30"
+      ]
+    }
+  ],
+  "ui": {
+    "title": "L’Université de l’Être",
+    "sub": "Sept territoires. Une liberté : apprendre à choisir.",
+    "intro": "Un espace gratuit pour connaître, douter, aimer, créer et contribuer. Pas de classement de la valeur humaine. Le parcours appartient à qui le choisit.",
+    "areas": [
+      "La personne",
+      "La liberté matérielle",
+      "La pensée",
+      "L’amour",
+      "L’existence",
+      "La conscience",
+      "L’humanité"
+    ],
+    "desc": [
+      "Dignité, corps, émotions, peur, valeurs",
+      "Argent, désir, dette, temps, possession",
+      "Doute, preuves, manipulation, science, IA",
+      "Écoute, amour, consentement, conflits, amitié",
+      "Mémoire, perte, art, apprentissage, foyer",
+      "Expérience, philosophie, attention, choix, finitude",
+      "Droits, justice, nature, technologie, héritage"
+    ],
+    "nav": [
+      "Atlas",
+      "Salle des Voix",
+      "Journal",
+      "Bibliothèque"
+    ],
+    "chapter": "Chapitre",
+    "activities": "Activités",
+    "completed": "activités marquées comme faites",
+    "all": "Toutes",
+    "search": "Chercher un chapitre ou un concept",
+    "lesson": "Leçon",
+    "example": "Exemple",
+    "voices": "Trois perspectives",
+    "caution": "Attention",
+    "sources": "Sources",
+    "check": "Faite",
+    "evidence": "Vérification",
+    "write": "Écris une réflexion",
+    "action": "Un geste à essayer (facultatif)",
+    "save": "Enregistrer",
+    "diary": "Mon journal",
+    "privacy": "Les notes restent dans ce navigateur, non chiffrées. Exporte une copie avant de changer d’appareil. Évite les données intimes sur un appareil partagé.",
+    "export": "Exporter la sauvegarde JSON",
+    "import": "Importer la sauvegarde",
+    "clear": "Effacer le journal",
+    "voiceTitle": "La Salle des Voix",
+    "voiceIntro": "Rencontre deux perspectives et compare-les sur ta question. Ce sont des exercices narratifs écrits, non des interlocuteurs réels ou des citations authentiques. Les voix historiques renvoient à des sources ; les personnages sont fictifs.",
+    "question": "Ta question (elle peut être fictive)",
+    "first": "Première voix",
+    "second": "Deuxième voix",
+    "compare": "Ouvrir le dialogue guidé",
+    "prompt": "Télécharger une fiche de dialogue IA",
+    "promptNote": "La fiche reste locale. Utilise-la avec l’assistant de ton choix ; évite les données sensibles. Aucun modèle génératif n’est connecté automatiquement.",
+    "downloads": "Bibliothèque et téléchargements",
+    "old": "Édition v2.1 : texte, PDF et fiches",
+    "new": "Module Conscience (PDF)",
+    "original": "Cahier original de Claudio (HTML italien, intact)",
+    "kit": "Télécharger la bibliothèque v2.1 (ZIP)",
+    "data": "Curriculum intégré JSON",
+    "origin": "Conservation : l’original italien est intégral. EN, FR, ES et RU sont des adaptations pédagogiques ; les cinq nouvelles leçons existent dans les cinq langues. Révision indépendante à effectuer.",
+    "history": "Originaux et continuité",
+    "historic": "Interprétation inspirée d’une figure historique",
+    "fiction": "Personnage fictif original R³∞",
+    "empty": "Aucune note enregistrée.",
+    "saved": "Enregistré.",
+    "error": "Fichier invalide ; aucune modification.",
+    "restored": "Sauvegarde importée.",
+    "confirm": "Effacer les notes du journal ? Les progrès sont conservés.",
+    "worksheet": "Fiches pratiques",
+    "manual": "Manuel PDF",
+    "module": "Liberté matérielle PDF",
+    "noStorage": "Stockage local indisponible. Exporte avant de fermer.",
+    "different": "Choisis deux voix différentes.",
+    "notFound": "Aucun chapitre trouvé.",
+    "synthesis": "Ta synthèse : quel argument te convainc, quelle objection reste, quel geste choisis-tu ?",
+    "print": "Imprimer la leçon",
+    "progress": "Carte des activités",
+    "previous": "Texte intégral / édition précédente",
+    "level": "Niveau",
+    "back": "Retour à la carte"
+  },
+  "voiceCards": {
+    "bruno": {
+      "virtue": "Liberté de pensée",
+      "question": "Quelle conviction défends-tu sans en avoir examiné les limites ?",
+      "counter": "Le courage de contredire ne remplace pas les preuves. Quelle observation te ferait changer d'avis ?"
+    },
+    "montagnier": {
+      "virtue": "Doute responsable",
+      "question": "Qu'espères-tu vrai, et qu'est-ce qui est déjà documenté ?",
+      "counter": "Une découverte reconnue ne valide pas toute hypothèse ultérieure. Quelle preuve indépendante chercherais-tu ?"
+    },
+    "raffaello": {
+      "virtue": "Soin et relation",
+      "question": "Comment offrir une écoute sans exiger obéissance ou gratitude en retour ?",
+      "counter": "Tes limites méritent aussi le respect. Quel geste concret peux-tu choisir sans t'effacer ?"
+    },
+    "kaos": {
+      "virtue": "Lucidité et limites",
+      "question": "Quel résultat cherches-tu, quelles ressources as-tu et quels coûts ne mesures-tu pas ?",
+      "counter": "L'efficacité ne suffit pas à définir la justice. Qui risque de supporter le coût de la décision ?"
+    },
+    "lila": {
+      "virtue": "Empathie et attention",
+      "question": "Quelle autre explication pourrait éclairer le comportement d'une personne ?",
+      "counter": "Comprendre ne signifie pas approuver. Quelle question respectueuse poser au lieu de deviner ?"
+    },
+    "architetti": {
+      "virtue": "Liberté et responsabilité",
+      "question": "Comment offrir une possibilité sans décider à la place de l'autre ?",
+      "counter": "Respecter la liberté ne signifie pas ignorer un danger. Quel soutien laisse une place au consentement ?"
+    }
+  },
+  "voiceMeta": {
+    "bruno": {
+      "symbol": "✶",
+      "source": "Stanford Encyclopedia of Philosophy — Giordano Bruno",
+      "url": "https://plato.stanford.edu/entries/bruno/"
+    },
+    "montagnier": {
+      "symbol": "◇",
+      "source": "Nobel Prize — Luc Montagnier, Facts (2008); the award does not validate unrelated hypotheses.",
+      "url": "https://www.nobelprize.org/prizes/medicine/2008/montagnier/facts/"
+    },
+    "raffaello": {
+      "symbol": "∞",
+      "source": "Claudio Terzi — R³∞, Il Libro Improbabile, cap. 12 (original fictional character)"
+    },
+    "kaos": {
+      "symbol": "⬡",
+      "source": "Claudio Terzi — R³∞, Il Libro Improbabile, cap. 12 (original fictional character)"
+    },
+    "lila": {
+      "symbol": "❋",
+      "source": "Claudio Terzi — R³∞, Il Libro Improbabile, cap. 12 (original fictional character)"
+    },
+    "architetti": {
+      "symbol": "⌘",
+      "source": "Claudio Terzi — R³∞, Il Libro Improbabile, pp. 109–110 (original fictional characters)"
+    }
+  },
+  "voiceNames": [
+    "Giordano Bruno",
+    "Luc Montagnier",
+    "Raffaello",
+    "KAOS",
+    "Lila",
+    "Les Architectes"
+  ],
+  "previous_edition": "2.1.0",
+  "provenance": {
+    "previous_manifest_sha256": "4acfb015268ea6b6479c592d159cd8afad63a6c815b5504b40c69629a29d9338",
+    "uploaded_html_sha256": "0b396a00adbcf448370b5e9c87f8327a65cd17cacc882f8861ff0352bca7c7b7",
+    "original_source": "../originali/Dimensione_Umanita_2.0.0_originale.html",
+    "new_chapters": "UM-31–UM-35: original educational texts, AI-assisted multilingual edition, independent linguistic and pedagogical review pending.",
+    "voice_basis": "Six perspectives adapted from Stanza delle Voci 0.4.0; no original private manuscript redistributed; scripted prompts, no real-person simulation."
+  }
+}

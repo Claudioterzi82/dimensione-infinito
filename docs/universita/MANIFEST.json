@@ -1,7 +1,9 @@
 {
-  "schema": "dimensione-universita/public/3",
-  "version": "3.0.0",
+  "schema": "dimensione-universita/public/4",
+  "version": "4.0.0",
   "author": "Claudio Terzi",
+  "date": "2026-12-09",
+  "previous_commit": "d558d6d484367c5ca015e6cbe4101842bb6b946a",
   "files": [
     {
       "path": "CONTINUITA.md",
@@ -10,33 +12,33 @@
     },
     {
       "path": "dati/en.json",
-      "bytes": 67233,
-      "sha256": "a97cae26215685bba4ec4bae024e933db496dc864720f687a7c9f3a180897360"
+      "bytes": 107388,
+      "sha256": "db139d8f417376882bf4ea3b4b4b96d1cf94af101b3e31ef5c1d190b15effc73"
     },
     {
       "path": "dati/es.json",
-      "bytes": 68322,
-      "sha256": "77f72f47aaf9b182060e3c256d2671ea5d1e94aa171c2b9d8c25e8cc5db8dfff"
+      "bytes": 107691,
+      "sha256": "b66e8a6d224a9a04480d160056ae0aa4b7ba06044b12cf2b518db20c6b17d62e"
     },
     {
       "path": "dati/fr.json",
-      "bytes": 69781,
-      "sha256": "c0f84f4988cd11a3925e880cd30306644da9bda17757a11ef134d23fcc7f809c"
+      "bytes": 110687,
+      "sha256": "125c6fc9b536a1c1022a6d0049db33939742d9724060c3c0fc9324f6594153f0"
     },
     {
       "path": "dati/it.json",
-      "bytes": 133975,
-      "sha256": "951b4ff814a23da8a8b99c5938544f27c0887dedd8fccfdf339a1de5a593d96d"
+      "bytes": 176549,
+      "sha256": "d0db4da02d736894eb2aac59a5e138e5c692726a25e56e346bc51e32f98a83a2"
     },
     {
       "path": "dati/ru.json",
-      "bytes": 94677,
-      "sha256": "47f8d3c00670f10820194c6b72711703c67051cdd147332df4870c2de4cb3f15"
+      "bytes": 152249,
+      "sha256": "82c423ee90d385093480731c554c4a695cef5bb292c7a5b88434565130caca61"
     },
     {
       "path": "index.html",
-      "bytes": 361695,
-      "sha256": "8863c4f5d0a53a5994901e6ac96b2b8a546a67c3a1a15d5819124cb5424cbd9c"
+      "bytes": 551524,
+      "sha256": "71582af882a446121107a2511c9b19c1bd7a52690fbde186a73556acb8af7827"
     },
     {
       "path": "moduli/en.pdf",
@@ -79,9 +81,9 @@
       "sha256": "0b396a00adbcf448370b5e9c87f8327a65cd17cacc882f8861ff0352bca7c7b7"
     },
     {
-      "path": "sorgenti/LEGGIMI.md",
-      "bytes": 535,
-      "sha256": "0d524eeadce2a424da77a4a462cca63ac547538a4bc6dae65c9799eeac5c033c"
+      "path": "REVISIONE_2026-12-09_v4.md",
+      "bytes": 2734,
+      "sha256": "70976aa6be43f22232e31335c7699e4e8c2f4fdb3dc9d07d19da7c95e4265403"
     },
     {
       "path": "sorgenti/app.html",
@@ -89,14 +91,39 @@
       "sha256": "0ccd291e167dc69f4cf4f7d157e7a906550704effd629ce70ac8cf12838349b2"
     },
     {
+      "path": "sorgenti/approfondimenti-v4.tsv",
+      "bytes": 25182,
+      "sha256": "73fe8f3809422659fa696597a1a54ee17e0dd1e5c44082e3685144c1ea7cbf29"
+    },
+    {
+      "path": "sorgenti/approfondimenti-v4b.tsv",
+      "bytes": 46370,
+      "sha256": "fc3f7f232b385a099b48563c8a87f6b74d3b31676308178da2151e6b5a98ecce"
+    },
+    {
       "path": "sorgenti/build.py",
       "bytes": 12679,
       "sha256": "c121327d70c4e59e366de25a425fe963620ef713633d93861afeb3c29a70cde3"
     },
     {
+      "path": "sorgenti/build_approfondimenti_v4.py",
+      "bytes": 20384,
+      "sha256": "17e8ac9c6ff043a173b99d3ba670da50c831eb95aa83f8d30f19c36048ae2208"
+    },
+    {
       "path": "sorgenti/consciousness.tsv",
       "bytes": 28093,
       "sha256": "3f84cb8bf487678f15e96b86633b2bc85338c7205bff481ddba97cc2d320d6f2"
+    },
+    {
+      "path": "sorgenti/LEGGIMI.md",
+      "bytes": 535,
+      "sha256": "0d524eeadce2a424da77a4a462cca63ac547538a4bc6dae65c9799eeac5c033c"
+    },
+    {
+      "path": "sorgenti/test_approfondimenti_v4.py",
+      "bytes": 8205,
+      "sha256": "1d9e48d0affb97dec8713a1e62b643bbdff04634c8c960a8dd58a90aea4d3ba5"
     },
     {
       "path": "sorgenti/test_browser.py",
@@ -112,6 +139,51 @@
       "path": "sorgenti/voices.tsv",
       "bytes": 6856,
       "sha256": "b4989c76a1c5ec986995b6bc5dc9c6e1749bb7b1b5bf7d7e1a4557d44e708b0b"
+    },
+    {
+      "path": "versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/CONTINUITA.md",
+      "bytes": 2837,
+      "sha256": "ed08ec71a5f9e22cd797b9d38e93630e81d2d848426b46af115ad883ad2a83a7"
+    },
+    {
+      "path": "versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/en.json",
+      "bytes": 67233,
+      "sha256": "a97cae26215685bba4ec4bae024e933db496dc864720f687a7c9f3a180897360"
+    },
+    {
+      "path": "versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/es.json",
+      "bytes": 68322,
+      "sha256": "77f72f47aaf9b182060e3c256d2671ea5d1e94aa171c2b9d8c25e8cc5db8dfff"
+    },
+    {
+      "path": "versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/fr.json",
+      "bytes": 69781,
+      "sha256": "c0f84f4988cd11a3925e880cd30306644da9bda17757a11ef134d23fcc7f809c"
+    },
+    {
+      "path": "versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/it.json",
+      "bytes": 133975,
+      "sha256": "951b4ff814a23da8a8b99c5938544f27c0887dedd8fccfdf339a1de5a593d96d"
+    },
+    {
+      "path": "versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/ru.json",
+      "bytes": 94677,
+      "sha256": "47f8d3c00670f10820194c6b72711703c67051cdd147332df4870c2de4cb3f15"
+    },
+    {
+      "path": "versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/MANIFEST.json",
+      "bytes": 3551,
+      "sha256": "263396efd5870976fa8e309bc547d745fc27789150b2f594c629557381761653"
+    },
+    {
+      "path": "versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/README.md",
+      "bytes": 357,
+      "sha256": "79920f17bb945771a8b973b537341ad25e37e31c10b0d969fe5c0d2b46728e17"
+    },
+    {
+      "path": "ZZ_SUPERATO_2026-12-09_index_v3.0.0.html",
+      "bytes": 361695,
+      "sha256": "8863c4f5d0a53a5994901e6ac96b2b8a546a67c3a1a15d5819124cb5424cbd9c"
     }
   ]
 }
