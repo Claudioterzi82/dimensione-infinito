@@ -32,6 +32,12 @@ Stato: fondazione pubblica v0.1.0; prototipo statico. Non rivendichiamo coscienz
 
 [Five-language library](docs/biblioteca/index.html) | [Complete offline ZIP](docs/downloads/Dimensione_Infinito_Biblioteca_5_Lingue_v2.1.0.zip). Italian original preserved; English, French, Spanish and Russian are educational adaptations with 30 chapters, 150 activities and 7 worksheets each, not full translations.
 
-## Universita dell'Essere 3.0.0
+## Università dell’Essere — versione corrente 4.0.0
 
-[Open the University of Being](docs/universita/index.html) | [Complete offline archive](docs/downloads/Dimensione_Infinito_Universita_dell_Essere_v3.0.0.zip). Seven territories, 35 chapters, 175 activities per language, five languages, six scripted narrative perspectives and local journal. The original workbook and prior public library are preserved. Independent language and pedagogical review pending; no accredited degree or therapeutic claim.
+[Apri l’Università](docs/universita/index.html) · [Manifesto della 4.0.0](docs/universita/MANIFEST.json) · [Nota di revisione](docs/universita/REVISIONE_2026-12-09_v4.md). La 4.0.0 aggiunge fonti guidate, studio critico e laboratori in cinque lingue. È la versione corrente nel repository.
+
+### Versione storica 3.0.0
+
+[Archivio offline 3.0.0](docs/downloads/Dimensione_Infinito_Universita_dell_Essere_v3.0.0.zip). Seven territories, 35 chapters, 175 activities per language, five languages, six scripted narrative perspectives and local journal. The original workbook and prior public library are preserved. Independent language and pedagogical review pending; no accredited degree or therapeutic claim.
+
+[Mappa dei progetti di Claudio Terzi](https://github.com/claudioterzi/Claudio/blob/main/docs/MAPPA_PROGETTI.md)
