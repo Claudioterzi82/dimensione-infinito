@@ -1,10 +1,10 @@
 {
   "schema": "dimensione-infinito/public-release/1",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "author": "Claudio Terzi",
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "scope": "public education only; earlier library preserved",
-  "previous_commit": "f62b785a014d236ee0f6ad65f8a5c13723ac551c",
+  "previous_commit": "d558d6d484367c5ca015e6cbe4101842bb6b946a",
   "files": [
     {
       "path": ".gitignore",
@@ -48,8 +48,8 @@
     },
     {
       "path": "README.md",
-      "sha256": "e9ff5243739cafa5ec284dd54b343f555141dc7c3828be24f53a7a173b2f4fd4",
-      "bytes": 2920
+      "sha256": "1c33af57c6af36775694f014ba1f56e3620c73b9c57d37f1bc595549057f76c9",
+      "bytes": 3320
     },
     {
       "path": "ROADMAP.md",
@@ -298,38 +298,38 @@
     },
     {
       "path": "docs/universita/MANIFEST.json",
-      "sha256": "263396efd5870976fa8e309bc547d745fc27789150b2f594c629557381761653",
-      "bytes": 3551
+      "sha256": "0211931805a2331e8693d76d8ad599fae7f12b09f4033b026782528ba8319286",
+      "bytes": 6151
     },
     {
       "path": "docs/universita/dati/en.json",
-      "sha256": "a97cae26215685bba4ec4bae024e933db496dc864720f687a7c9f3a180897360",
-      "bytes": 67233
+      "sha256": "db139d8f417376882bf4ea3b4b4b96d1cf94af101b3e31ef5c1d190b15effc73",
+      "bytes": 107388
     },
     {
       "path": "docs/universita/dati/es.json",
-      "sha256": "77f72f47aaf9b182060e3c256d2671ea5d1e94aa171c2b9d8c25e8cc5db8dfff",
-      "bytes": 68322
+      "sha256": "b66e8a6d224a9a04480d160056ae0aa4b7ba06044b12cf2b518db20c6b17d62e",
+      "bytes": 107691
     },
     {
       "path": "docs/universita/dati/fr.json",
-      "sha256": "c0f84f4988cd11a3925e880cd30306644da9bda17757a11ef134d23fcc7f809c",
-      "bytes": 69781
+      "sha256": "125c6fc9b536a1c1022a6d0049db33939742d9724060c3c0fc9324f6594153f0",
+      "bytes": 110687
     },
     {
       "path": "docs/universita/dati/it.json",
-      "sha256": "951b4ff814a23da8a8b99c5938544f27c0887dedd8fccfdf339a1de5a593d96d",
-      "bytes": 133975
+      "sha256": "d0db4da02d736894eb2aac59a5e138e5c692726a25e56e346bc51e32f98a83a2",
+      "bytes": 176549
     },
     {
       "path": "docs/universita/dati/ru.json",
-      "sha256": "47f8d3c00670f10820194c6b72711703c67051cdd147332df4870c2de4cb3f15",
-      "bytes": 94677
+      "sha256": "82c423ee90d385093480731c554c4a695cef5bb292c7a5b88434565130caca61",
+      "bytes": 152249
     },
     {
       "path": "docs/universita/index.html",
-      "sha256": "8863c4f5d0a53a5994901e6ac96b2b8a546a67c3a1a15d5819124cb5424cbd9c",
-      "bytes": 361695
+      "sha256": "71582af882a446121107a2511c9b19c1bd7a52690fbde186a73556acb8af7827",
+      "bytes": 551524
     },
     {
       "path": "docs/universita/moduli/en.pdf",
@@ -405,6 +405,76 @@
       "path": "docs/universita/sorgenti/voices.tsv",
       "sha256": "b4989c76a1c5ec986995b6bc5dc9c6e1749bb7b1b5bf7d7e1a4557d44e708b0b",
       "bytes": 6856
+    },
+    {
+      "path": "docs/universita/REVISIONE_2026-12-09_v4.md",
+      "sha256": "70976aa6be43f22232e31335c7699e4e8c2f4fdb3dc9d07d19da7c95e4265403",
+      "bytes": 2734
+    },
+    {
+      "path": "docs/universita/sorgenti/approfondimenti-v4.tsv",
+      "sha256": "73fe8f3809422659fa696597a1a54ee17e0dd1e5c44082e3685144c1ea7cbf29",
+      "bytes": 25182
+    },
+    {
+      "path": "docs/universita/sorgenti/approfondimenti-v4b.tsv",
+      "sha256": "fc3f7f232b385a099b48563c8a87f6b74d3b31676308178da2151e6b5a98ecce",
+      "bytes": 46370
+    },
+    {
+      "path": "docs/universita/sorgenti/build_approfondimenti_v4.py",
+      "sha256": "17e8ac9c6ff043a173b99d3ba670da50c831eb95aa83f8d30f19c36048ae2208",
+      "bytes": 20384
+    },
+    {
+      "path": "docs/universita/sorgenti/test_approfondimenti_v4.py",
+      "sha256": "1d9e48d0affb97dec8713a1e62b643bbdff04634c8c960a8dd58a90aea4d3ba5",
+      "bytes": 8205
+    },
+    {
+      "path": "docs/universita/versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/CONTINUITA.md",
+      "sha256": "ed08ec71a5f9e22cd797b9d38e93630e81d2d848426b46af115ad883ad2a83a7",
+      "bytes": 2837
+    },
+    {
+      "path": "docs/universita/versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/en.json",
+      "sha256": "a97cae26215685bba4ec4bae024e933db496dc864720f687a7c9f3a180897360",
+      "bytes": 67233
+    },
+    {
+      "path": "docs/universita/versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/es.json",
+      "sha256": "77f72f47aaf9b182060e3c256d2671ea5d1e94aa171c2b9d8c25e8cc5db8dfff",
+      "bytes": 68322
+    },
+    {
+      "path": "docs/universita/versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/fr.json",
+      "sha256": "c0f84f4988cd11a3925e880cd30306644da9bda17757a11ef134d23fcc7f809c",
+      "bytes": 69781
+    },
+    {
+      "path": "docs/universita/versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/it.json",
+      "sha256": "951b4ff814a23da8a8b99c5938544f27c0887dedd8fccfdf339a1de5a593d96d",
+      "bytes": 133975
+    },
+    {
+      "path": "docs/universita/versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/dati/ru.json",
+      "sha256": "47f8d3c00670f10820194c6b72711703c67051cdd147332df4870c2de4cb3f15",
+      "bytes": 94677
+    },
+    {
+      "path": "docs/universita/versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/MANIFEST.json",
+      "sha256": "263396efd5870976fa8e309bc547d745fc27789150b2f594c629557381761653",
+      "bytes": 3551
+    },
+    {
+      "path": "docs/universita/versioni/ZZ_SUPERATO_2026-12-09_v3.0.0/README.md",
+      "sha256": "79920f17bb945771a8b973b537341ad25e37e31c10b0d969fe5c0d2b46728e17",
+      "bytes": 357
+    },
+    {
+      "path": "docs/universita/ZZ_SUPERATO_2026-12-09_index_v3.0.0.html",
+      "sha256": "8863c4f5d0a53a5994901e6ac96b2b8a546a67c3a1a15d5819124cb5424cbd9c",
+      "bytes": 361695
     }
   ]
 }
